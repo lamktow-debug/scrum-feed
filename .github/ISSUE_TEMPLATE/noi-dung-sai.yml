@@ -1,0 +1,22 @@
+name: Nội dung sai hoặc gây hiểu lầm
+description: Một thẻ (khái niệm, hiểu lầm, quiz, tình huống) có thông tin sai, đáp án tranh cãi hoặc khó hiểu
+labels: ['nội dung']
+body:
+  - type: input
+    id: card
+    attributes:
+      label: Mã thẻ (id)
+      description: Ví dụ q-sprint-002. Xem trong src/content/*.json hoặc tìm bằng ⌘K / Ctrl+K trong app.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Vấn đề là gì?
+      description: Sai ở đâu, vì sao. Nếu được, trích câu trong Hướng Dẫn Scrum làm căn cứ (kèm trang).
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Bạn đề xuất sửa thế nào?

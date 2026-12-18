@@ -1,0 +1,21 @@
+// Tạo assets/icon.icns từ assets/icon.svg. Chạy: npx electron scripts/make-icon.cjs
+const { app, BrowserWindow } = require('electron')
+const { readFileSync, writeFileSync, mkdirSync, rmSync } = require('node:fs')
+const { execFileSync } = require('node:child_process')
+
+app.whenReady().then(async () => {
+  const svg = readFileSync('assets/icon.svg', 'utf8')
+  const win = new BrowserWindow({ width: 1024, height: 1024, show: false, transparent: true, frame: false, useContentSize: true, webPreferences: { offscreen: true } })
+  await win.loadURL('data:text/html;charset=utf-8,' + encodeURIComponent(`<body style="margin:0;background:transparent">${svg}</body>`))
+  await new Promise((r) => setTimeout(r, 400))
+  const img = (await win.webContents.capturePage()).resize({ width: 1024, height: 1024 })
+  writeFileSync('assets/icon-1024.png', img.toPNG())
+  rmSync('build/icon.iconset', { recursive: true, force: true })
+  mkdirSync('build/icon.iconset', { recursive: true })
+  for (const [n, s] of [['16x16', 16], ['16x16@2x', 32], ['32x32', 32], ['32x32@2x', 64], ['128x128', 128], ['128x128@2x', 256], ['256x256', 256], ['256x256@2x', 512], ['512x512', 512], ['512x512@2x', 1024]])
+    execFileSync('sips', ['-z', String(s), String(s), 'assets/icon-1024.png', '--out', `build/icon.iconset/icon_${n}.png`], { stdio: 'ignore' })
+  execFileSync('iconutil', ['-c', 'icns', 'build/icon.iconset', '-o', 'assets/icon.icns'])
+  rmSync('build/icon.iconset', { recursive: true, force: true })
+  console.log('ok assets/icon.icns')
+  app.quit()
+})

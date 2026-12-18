@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Giá trị mặc định (ghi đè lúc chạy bởi lib/appearance.ts) */
+:root {
+  --radius: 0.75rem;
+  --background: #ffffff;
+  --foreground: #18181b;
+  --card: #ffffff;
+  --card-foreground: #18181b;
+  --popover: #ffffff;
+  --popover-foreground: #18181b;
+  --primary: #18181b;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f0f2;
+  --secondary-foreground: #18181b;
+  --muted: #f0f0f2;
+  --muted-foreground: #62626b;
+  --accent: #f0f0f2;
+  --accent-foreground: #18181b;
+  --destructive: #dc2626;
+  --border: #e7e7ea;
+  --input: #e7e7ea;
+  --ring: #18181b;
+  --brand: #18181b;
+  --brand-tint: #f0f0f2;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #62626b;
+  --sidebar-accent: #f0f0f2;
+  --sidebar-accent-foreground: #18181b;
+  --topbar: #ffffff;
+  --topbar-foreground: #18181b;
+  --card-fs: 21px;
+  --d: 1;
+  --sep: #e7e7ea;
+  --ok: #dff5e4;
+  --ok-line: #5db97a;
+  --ok-text: #14703a;
+  --bad: #fde4e4;
+  --bad-line: #ee8e8e;
+  --bad-text: #b42323;
+  --c1: #2563eb;
+  --c2: #0f766e;
+  --c3: #b45309;
+  --c4: #be185d;
+  color-scheme: light;
+}
+.dark {
+  --ok: #17301f;
+  --ok-line: #3f8a5a;
+  --ok-text: #8fdca8;
+  --bad: #3a1a1d;
+  --bad-line: #9a4a4f;
+  --bad-text: #f5a3a3;
+  --c1: #7aa7ff;
+  --c2: #2dd4bf;
+  --c3: #f5a524;
+  --c4: #f472b6;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, -apple-system, system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", "Source Serif 4", Georgia, serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-tint: var(--brand-tint);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-topbar: var(--topbar);
+  --color-topbar-foreground: var(--topbar-foreground);
+  --color-ok: var(--ok);
+  --color-ok-line: var(--ok-line);
+  --color-ok-text: var(--ok-text);
+  --color-bad: var(--bad);
+  --color-bad-line: var(--bad-line);
+  --color-bad-text: var(--bad-text);
+  --color-c1: var(--c1);
+  --color-c2: var(--c2);
+  --color-c3: var(--c3);
+  --color-c4: var(--c4);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html, body, #root { height: 100%; }
+  body { @apply bg-background text-foreground font-sans antialiased; margin: 0; overflow: hidden; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+}
+
+/* Cuộn từng thẻ */
+.feed-snap { scroll-snap-type: y mandatory; }
+.feed-snap > section { scroll-snap-align: start; }
+
+html[data-motion='off'] *, html[data-motion='off'] *::before, html[data-motion='off'] *::after {
+  transition-duration: 0s !important;
+  animation-duration: 0s !important;
+}
+html[data-motion='reduced'] * { transition-duration: 80ms !important; }
+@media (prefers-reduced-motion: reduce) { html * { transition-duration: 0s !important; animation-duration: 0s !important; } }
+
+/* Thanh trên là vùng kéo cửa sổ (kiểu macOS); nút bấm bên trong không kéo */
+.drag { -webkit-app-region: drag; user-select: none; }
+.drag button, .drag input, .drag select, .drag a, .drag [role='switch'], .drag [role='button'], .no-drag { -webkit-app-region: no-drag; }

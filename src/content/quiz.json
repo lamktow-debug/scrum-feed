@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "q-purpose-001",
+  "type": "quiz",
+  "conceptId": "purpose",
+  "difficulty": 1,
+  "question": "Theo Hướng Dẫn, chuyện gì xảy ra khi bỏ bớt yếu tố hoặc không tuân thủ quy tắc của Scrum?",
+  "options": [
+   {
+    "text": "Che đậy các vấn đề và hạn chế lợi ích của Scrum, thậm chí khiến nó vô dụng",
+    "correct": true
+   },
+   {
+    "text": "Team linh hoạt hơn vì bớt nghi thức không cần thiết",
+    "correct": false,
+    "why": "Sách nói ngược lại: mỗi yếu tố đều phục vụ một mục đích, bỏ đi là che đậy vấn đề."
+   },
+   {
+    "text": "Không sao, miễn là vẫn giữ Sprint và Daily Scrum",
+    "correct": false,
+    "why": "Sách không cho phép giữ một phần rồi coi là đủ; bỏ yếu tố nào cũng hạn chế lợi ích."
+   },
+   {
+    "text": "Chỉ làm chậm tốc độ, còn kết quả vẫn như cũ",
+    "correct": false,
+    "why": "Sách nói hậu quả là che đậy vấn đề, có thể khiến Scrum vô dụng, không chỉ chậm hơn."
+   }
+  ],
+  "explanation": "Sách nói mỗi yếu tố của Scrum phục vụ một mục đích cụ thể. Thay đổi thiết kế, loại bỏ yếu tố hay không tuân thủ quy tắc sẽ che đậy vấn đề và hạn chế lợi ích của Scrum.",
+  "source": {
+   "page": 2,
+   "quote": "loại bỏ các yếu tố hoặc không tuân thủ các quy tắc của Scrum sẽ che đậy các vấn đề và hạn chế lợi ích của Scrum"
+  }
+ },
+ {
+  "id": "q-purpose-002",
+  "type": "quiz",
+  "conceptId": "purpose",
+  "difficulty": 2,
+  "question": "Vì sao Hướng Dẫn Scrum dùng chữ “developers” cho người làm việc?",
+  "options": [
+   {
+    "text": "Vì Scrum chỉ dành cho lập trình viên phần mềm",
+    "correct": false,
+    "why": "Sách nói Scrum đã lan ra nhiều lĩnh vực phức tạp ngoài phần mềm."
+   },
+   {
+    "text": "Để đơn giản hoá, không phải để loại trừ ai",
+    "correct": true
+   },
+   {
+    "text": "Để phân biệt người làm kỹ thuật với người làm nghiệp vụ",
+    "correct": false,
+    "why": "Sách nói rõ không dùng chữ này để loại trừ; nhà phân tích, nhà khoa học... đều được bao gồm."
+   },
+   {
+    "text": "Để thay thế hẳn vai trò Product Owner",
+    "correct": false,
+    "why": "Product Owner vẫn là một trách nhiệm riêng trong Scrum Team, không bị thay thế."
+   }
+  ],
+  "explanation": "Sách nói dùng chữ “developers” không phải để loại trừ mà để đơn giản hoá. Vai trò nào được hưởng giá trị từ Scrum thì được bao gồm.",
+  "source": {
+   "page": 2,
+   "quote": "Chúng tôi sử dụng vai trò “developers” trong Scrum không phải để loại trừ mà để đơn giản hóa."
+  }
+ },
+ {
+  "id": "q-purpose-003",
+  "type": "quiz",
+  "conceptId": "purpose",
+  "difficulty": 2,
+  "question": "Hướng Dẫn Scrum có mô tả chi tiết các khuôn mẫu, quy trình, chiến thuật dùng kèm Scrum không?",
+  "options": [
+   {
+    "text": "Có, ở phần phụ lục cuối tài liệu",
+    "correct": false,
+    "why": "Không có phụ lục như vậy; sách nói chúng được mô tả ở tài liệu khác."
+   },
+   {
+    "text": "Có, nhưng chỉ cho lĩnh vực phần mềm",
+    "correct": false,
+    "why": "Sách không mô tả chiến thuật cho lĩnh vực nào cả."
+   },
+   {
+    "text": "Không, vì chúng mang tính ngữ cảnh nên nằm ngoài mục đích của Hướng Dẫn",
+    "correct": true
+   },
+   {
+    "text": "Không, vì Scrum cấm dùng thêm bất kỳ kỹ thuật nào",
+    "correct": false,
+    "why": "Scrum không cấm; sách nói nhiều quy trình, kỹ thuật có thể được dùng trong Scrum."
+   }
+  ],
+  "explanation": "Sách nói mô tả các khuôn mẫu, quy trình đó nằm ngoài mục đích của Hướng Dẫn vì nó mang tính ngữ cảnh, khác nhau nhiều giữa các cách dùng Scrum.",
+  "source": {
+   "page": 2,
+   "quote": "Mô tả về những mục đó nằm ngoài mục đích của Hướng dẫn Scrum vì nó mang tính ngữ cảnh"
+  }
+ },
+ {
+  "id": "q-definition-001",
+  "type": "quiz",
+  "conceptId": "definition",
+  "difficulty": 1,
+  "question": "Hướng Dẫn định nghĩa Scrum là gì?",
+  "options": [
+   {
+    "text": "Một phương pháp quản lý dự án phần mềm có hướng dẫn chi tiết từng bước",
+    "correct": false,
+    "why": "Sách nói Scrum được để mở có chủ đích, không đưa chỉ dẫn chi tiết."
+   },
+   {
+    "text": "Một bộ quy trình kiểm soát tiến độ theo kế hoạch cố định từ đầu",
+    "correct": false,
+    "why": "Scrum dựa trên thực nghiệm và thích ứng, không bám kế hoạch cố định."
+   },
+   {
+    "text": "Một công cụ quản lý task cho đội kỹ thuật",
+    "correct": false,
+    "why": "Scrum không phải công cụ; sách gọi nó là cơ cấu tổ chức công việc."
+   },
+   {
+    "text": "Một cơ cấu tổ chức công việc tinh gọn, giúp tạo giá trị qua giải pháp thích ứng trước vấn đề phức tạp",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách định nghĩa Scrum là cơ cấu tổ chức công việc tinh gọn giúp mọi người, các nhóm và tổ chức tạo ra giá trị qua các giải pháp thích ứng trước vấn đề phức tạp.",
+  "source": {
+   "page": 4,
+   "quote": "Scrum là một cơ cấu tổ chức công việc tinh gọn giúp mọi người, các nhóm và tổ chức tạo ra giá trị thông qua các giải pháp thích ứng trước các vấn đề phức tạp."
+  }
+ },
+ {
+  "id": "q-definition-002",
+  "type": "quiz",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "question": "Scrum được sáng lập dựa trên hai nền tảng nào?",
+  "options": [
+   {
+    "text": "Tư duy tinh gọn và chủ nghĩa thực nghiệm",
+    "correct": true
+   },
+   {
+    "text": "Lập kế hoạch chi tiết và kiểm soát thay đổi",
+    "correct": false,
+    "why": "Thực nghiệm ra quyết định dựa trên những gì quan sát được, không dựa vào kế hoạch chi tiết từ trước."
+   },
+   {
+    "text": "Quản trị theo cấp bậc và đo KPI cá nhân",
+    "correct": false,
+    "why": "Sách không nhắc tới nền tảng này; Scrum Team còn không có phân cấp."
+   },
+   {
+    "text": "Sự minh bạch và sự tôn trọng",
+    "correct": false,
+    "why": "Đó là một trụ cột và một giá trị, không phải hai nền tảng sáng lập."
+   }
+  ],
+  "explanation": "Sách nói Scrum dựa trên tư duy tinh gọn (bỏ thứ vô giá trị) và chủ nghĩa thực nghiệm (tri thức đến từ kinh nghiệm, quyết định dựa trên quan sát).",
+  "source": {
+   "page": 4,
+   "quote": "Scrum được sáng lập dựa trên tư duy tinh gọn và chủ nghĩa thực nghiệm."
+  }
+ },
+ {
+  "id": "q-definition-003",
+  "type": "quiz",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "question": "Thay vì đưa chỉ dẫn chi tiết, các quy tắc của Scrum hướng dẫn điều gì?",
+  "options": [
+   {
+    "text": "Các biểu mẫu báo cáo cần nộp mỗi tuần",
+    "correct": false,
+    "why": "Sách không quy định biểu mẫu báo cáo nào."
+   },
+   {
+    "text": "Các mối quan hệ và sự tương tác",
+    "correct": true
+   },
+   {
+    "text": "Công cụ phần mềm nên dùng để quản lý công việc",
+    "correct": false,
+    "why": "Sách không chỉ định công cụ; Scrum là cơ cấu tổ chức công việc."
+   },
+   {
+    "text": "Thứ tự các bước kỹ thuật để làm ra sản phẩm",
+    "correct": false,
+    "why": "Đó chính là kiểu chỉ dẫn chi tiết mà sách nói Scrum không cung cấp."
+   }
+  ],
+  "explanation": "Sách nói cơ cấu Scrum được để mở có chủ đích; thay vì chỉ dẫn chi tiết, các quy tắc của Scrum hướng dẫn mối quan hệ và sự tương tác.",
+  "source": {
+   "page": 4,
+   "quote": "Thay vì cung cấp cho người sử dụng những chỉ dẫn chi tiết, các quy tắc của Scrum hướng dẫn các mối quan hệ và sự tương tác."
+  }
+ },
+ {
+  "id": "q-transparency-001",
+  "type": "quiz",
+  "conceptId": "transparency",
+  "difficulty": 1,
+  "question": "Trụ cột nào là tiền đề của Sự kiểm tra?",
+  "options": [
+   {
+    "text": "Sự thích ứng",
+    "correct": false,
+    "why": "Thích ứng đến sau kiểm tra, không phải trước."
+   },
+   {
+    "text": "Sự cam kết",
+    "correct": false,
+    "why": "Cam kết là một trong năm giá trị, không phải trụ cột."
+   },
+   {
+    "text": "Sự minh bạch",
+    "correct": true
+   },
+   {
+    "text": "Sự tự quản",
+    "correct": false,
+    "why": "Tự quản là đặc điểm của Scrum Team, không phải một trụ cột thực nghiệm."
+   }
+  ],
+  "explanation": "Sách nói sự minh bạch là tiền đề của sự kiểm tra; kiểm tra mà không minh bạch thì sai lầm và phí phạm.",
+  "source": {
+   "page": 5,
+   "quote": "Sự minh bạch là tiền đề của Sự kiểm tra. Kiểm tra mà không có sự minh bạch thì sẽ là sai lầm và phí phạm."
+  }
+ },
+ {
+  "id": "q-transparency-002",
+  "type": "quiz",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "question": "Nếu các tạo phẩm có độ minh bạch thấp, sách nói hậu quả là gì?",
+  "options": [
+   {
+    "text": "Sprint phải bị huỷ ngay",
+    "correct": false,
+    "why": "Sprint chỉ bị huỷ khi Sprint Goal lỗi thời, không phải vì minh bạch thấp."
+   },
+   {
+    "text": "Chỉ ảnh hưởng tới báo cáo, không ảnh hưởng quyết định",
+    "correct": false,
+    "why": "Sách nói ngược lại: quyết định quan trọng dựa trên các tạo phẩm này."
+   },
+   {
+    "text": "Scrum Master phải tự viết lại tạo phẩm",
+    "correct": false,
+    "why": "Sách không giao việc này cho Scrum Master."
+   },
+   {
+    "text": "Dẫn đến quyết định làm giới hạn giá trị và tăng rủi ro",
+    "correct": true
+   }
+  ],
+  "explanation": "Với Scrum, quyết định quan trọng dựa trên trạng thái nhận biết từ ba tạo phẩm. Minh bạch thấp dẫn tới quyết định làm giới hạn giá trị và tăng rủi ro.",
+  "source": {
+   "page": 5,
+   "quote": "Nếu các tạo phẩm này có sự minh bạch thấp sẽ dẫn đến những quyết định làm giới hạn giá trị và tăng rủi ro."
+  }
+ },
+ {
+  "id": "q-transparency-003",
+  "type": "quiz",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "question": "Cách làm và công việc phải tường minh với ai?",
+  "options": [
+   {
+    "text": "Với cả người thực hiện công việc và người nhận kết quả",
+    "correct": true
+   },
+   {
+    "text": "Chỉ với Scrum Master để theo dõi",
+    "correct": false,
+    "why": "Sách không giới hạn minh bạch cho riêng Scrum Master."
+   },
+   {
+    "text": "Chỉ với Product Owner và ban quản lý",
+    "correct": false,
+    "why": "Sách nói cả người làm việc cũng phải thấy rõ, không chỉ người quản lý."
+   },
+   {
+    "text": "Chỉ với Developers trong đội",
+    "correct": false,
+    "why": "Người nhận kết quả cũng phải thấy rõ, không chỉ người trong đội."
+   }
+  ],
+  "explanation": "Sách nói cách thực hiện và công việc phải tường minh với người thực hiện cũng như người nhận kết quả.",
+  "source": {
+   "page": 4,
+   "quote": "Cách thực hiện và công việc xuất hiện trong quá trình phải tường minh với những người thực hiện công việc cũng như với những người nhận kết quả."
+  }
+ },
+ {
+  "id": "q-inspection-001",
+  "type": "quiz",
+  "conceptId": "inspection",
+  "difficulty": 1,
+  "question": "Scrum hỗ trợ sự kiểm tra bằng cách nào?",
+  "options": [
+   {
+    "text": "Báo cáo tuần gửi cho cấp quản lý",
+    "correct": false,
+    "why": "Sách không nhắc tới báo cáo tuần; nhịp kiểm tra đến từ các sự kiện."
+   },
+   {
+    "text": "Tạo nhịp nhàng thông qua năm sự kiện",
+    "correct": true
+   },
+   {
+    "text": "Một đợt kiểm toán ở cuối dự án",
+    "correct": false,
+    "why": "Kiểm tra phải thường xuyên, đều đặn, không dồn về cuối."
+   },
+   {
+    "text": "Ba buổi họp cố định mỗi Sprint",
+    "correct": false,
+    "why": "Sách nói năm sự kiện, không phải ba."
+   }
+  ],
+  "explanation": "Sách nói để hỗ trợ sự kiểm tra, Scrum tạo sự nhịp nhàng qua năm sự kiện của nó.",
+  "source": {
+   "page": 5,
+   "quote": "Để hỗ trợ sự kiểm tra, Scrum cung cấp sự nhịp nhàng thông qua năm sự kiện của nó."
+  }
+ },
+ {
+  "id": "q-inspection-002",
+  "type": "quiz",
+  "conceptId": "inspection",
+  "difficulty": 2,
+  "question": "Theo sách, cái gì phải được kiểm tra thường xuyên và đều đặn?",
+  "options": [
+   {
+    "text": "Hiệu suất của từng cá nhân để xếp loại",
+    "correct": false,
+    "why": "Sách không nói kiểm tra để chấm điểm cá nhân."
+   },
+   {
+    "text": "Chỉ chất lượng mã nguồn",
+    "correct": false,
+    "why": "Quá hẹp; sách nói các tạo phẩm và tiến độ hướng tới mục tiêu."
+   },
+   {
+    "text": "Các tạo phẩm và tiến độ hướng tới mục tiêu đã thống nhất",
+    "correct": true
+   },
+   {
+    "text": "Chỉ ngân sách và chi phí dự án",
+    "correct": false,
+    "why": "Sách không giới hạn kiểm tra ở ngân sách."
+   }
+  ],
+  "explanation": "Sách nói tạo phẩm và tiến độ hướng tới mục tiêu đã thống nhất phải được kiểm tra thường xuyên để phát hiện sai khác và vấn đề tiềm ẩn.",
+  "source": {
+   "page": 5,
+   "quote": "Các tạo phẩm của Scrum và tiến độ công việc hướng tới những mục tiêu đã thống nhất phải được kiểm tra thường xuyên và đều đặn"
+  }
+ },
+ {
+  "id": "q-inspection-003",
+  "type": "quiz",
+  "conceptId": "inspection",
+  "difficulty": 1,
+  "question": "Sự kiểm tra là tiền đề cho trụ cột nào?",
+  "options": [
+   {
+    "text": "Sự minh bạch",
+    "correct": false,
+    "why": "Minh bạch là tiền đề của kiểm tra, chứ không phải ngược lại."
+   },
+   {
+    "text": "Sự tập trung",
+    "correct": false,
+    "why": "Tập trung là một giá trị, không phải trụ cột."
+   },
+   {
+    "text": "Sự cởi mở",
+    "correct": false,
+    "why": "Cởi mở là một giá trị, không phải trụ cột."
+   },
+   {
+    "text": "Sự thích ứng",
+    "correct": true
+   }
+  ],
+  "explanation": "Thứ tự ba trụ cột: minh bạch là tiền đề của kiểm tra, kiểm tra là tiền đề cho thích ứng.",
+  "source": {
+   "page": 5,
+   "quote": "Sự kiểm tra là tiền đề cho sự thích ứng."
+  }
+ },
+ {
+  "id": "q-adaptation-001",
+  "type": "quiz",
+  "conceptId": "adaptation",
+  "difficulty": 1,
+  "question": "Khi tiến trình chệch khỏi giới hạn cho phép, nên điều chỉnh khi nào?",
+  "options": [
+   {
+    "text": "Càng sớm càng tốt",
+    "correct": true
+   },
+   {
+    "text": "Đợi tới Sprint Retrospective rồi bàn",
+    "correct": false,
+    "why": "Sách nói càng sớm càng tốt, không chờ tới cuối Sprint."
+   },
+   {
+    "text": "Sau khi có phê duyệt bằng văn bản của Product Owner",
+    "correct": false,
+    "why": "Sách không đặt điều kiện phê duyệt; nhấn mạnh điều chỉnh sớm."
+   },
+   {
+    "text": "Khi kết thúc dự án, để rút kinh nghiệm",
+    "correct": false,
+    "why": "Lúc đó đã quá muộn; sách nói điều chỉnh sớm để tránh chệch hướng nặng hơn."
+   }
+  ],
+  "explanation": "Sách nói sự điều chỉnh phải diễn ra càng sớm càng tốt để giảm thiểu chệch hướng nghiêm trọng hơn.",
+  "source": {
+   "page": 5,
+   "quote": "Sự điều chỉnh phải được diễn ra càng sớm càng tốt để giảm thiểu việc chệch hướng nghiêm trọng hơn."
+  }
+ },
+ {
+  "id": "q-adaptation-002",
+  "type": "quiz",
+  "conceptId": "adaptation",
+  "difficulty": 2,
+  "question": "Theo sách, điều gì khiến sự thích ứng trở nên khó khăn?",
+  "options": [
+   {
+    "text": "Sprint quá ngắn",
+    "correct": false,
+    "why": "Sách nói Sprint ngắn còn tạo thêm chu kỳ học hỏi."
+   },
+   {
+    "text": "Người liên quan không được trao quyền tự quản",
+    "correct": true
+   },
+   {
+    "text": "Product Backlog có quá nhiều hạng mục",
+    "correct": false,
+    "why": "Sách không nêu điều này là nguyên nhân."
+   },
+   {
+    "text": "Không có Scrum Master toàn thời gian",
+    "correct": false,
+    "why": "Sách không bàn chuyện toàn thời gian; nguyên nhân sách nêu là thiếu quyền tự quản."
+   }
+  ],
+  "explanation": "Sách nói sự thích ứng khó khăn khi những người liên quan không được trao quyền tự quản.",
+  "source": {
+   "page": 5,
+   "quote": "Sự thích ứng trở nên khó khăn khi những người liên quan không được trao quyền tự quản."
+  }
+ },
+ {
+  "id": "q-adaptation-003",
+  "type": "quiz",
+  "conceptId": "adaptation",
+  "difficulty": 2,
+  "question": "Scrum Team được đòi hỏi phải thích ứng vào lúc nào?",
+  "options": [
+   {
+    "text": "Chỉ trong Sprint Retrospective, khi cả đội nhìn lại Sprint",
+    "correct": false,
+    "why": "Retro là một cơ hội, nhưng sách đòi hỏi thích ứng ngay khi phát hiện."
+   },
+   {
+    "text": "Chỉ khi các bên liên quan yêu cầu trong Sprint Review",
+    "correct": false,
+    "why": "Thích ứng xuất phát từ kết quả kiểm tra, không chỉ từ yêu cầu bên ngoài."
+   },
+   {
+    "text": "Ngay khi phát hiện bất cứ điều gì từ quá trình kiểm tra",
+    "correct": true
+   },
+   {
+    "text": "Sau khi Scrum Master xem xét và cho phép điều chỉnh",
+    "correct": false,
+    "why": "Sách không đặt điều kiện này; Scrum Team tự quản."
+   }
+  ],
+  "explanation": "Sách nói Scrum Team được đòi hỏi phải thích ứng ngay khi phát hiện bất cứ điều gì từ kiểm tra.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team được đòi hỏi phải thích ứng ngay khi phát hiện bất cứ điều gì từ quá trình kiểm tra."
+  }
+ },
+ {
+  "id": "q-values-001",
+  "type": "quiz",
+  "conceptId": "values",
+  "difficulty": 1,
+  "question": "Đâu KHÔNG phải một trong năm giá trị của Scrum?",
+  "options": [
+   {
+    "text": "Sự can đảm",
+    "correct": false,
+    "why": "Đây là một trong năm giá trị."
+   },
+   {
+    "text": "Sự tôn trọng",
+    "correct": false,
+    "why": "Đây là một trong năm giá trị."
+   },
+   {
+    "text": "Sự tập trung",
+    "correct": false,
+    "why": "Đây là một trong năm giá trị."
+   },
+   {
+    "text": "Sự minh bạch",
+    "correct": true
+   }
+  ],
+  "explanation": "Năm giá trị là cam kết, tập trung, cởi mở, tôn trọng và can đảm. Minh bạch là trụ cột thực nghiệm, không phải giá trị.",
+  "source": {
+   "page": 5,
+   "quote": "Sự cam kết, Sự tập trung, Sự cởi mở, Sự tôn trọng và Sự can đảm"
+  }
+ },
+ {
+  "id": "q-values-002",
+  "type": "quiz",
+  "conceptId": "values",
+  "difficulty": 2,
+  "question": "Scrum Team và các bên liên quan nói rõ về công việc và các thách thức. Đó là giá trị nào?",
+  "options": [
+   {
+    "text": "Sự cởi mở",
+    "correct": true
+   },
+   {
+    "text": "Sự tôn trọng",
+    "correct": false,
+    "why": "Tôn trọng là coi nhau như cá nhân độc lập, đủ năng lực."
+   },
+   {
+    "text": "Sự cam kết",
+    "correct": false,
+    "why": "Cam kết là đạt mục tiêu và hỗ trợ lẫn nhau."
+   },
+   {
+    "text": "Sự can đảm",
+    "correct": false,
+    "why": "Can đảm là làm điều đúng, xử lý việc khó; gần nhưng sách gắn chuyện này với cởi mở."
+   }
+  ],
+  "explanation": "Sách viết: Scrum Team và các bên liên quan cởi mở về công việc và các thách thức.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team và các bên liên quan cởi mở về công việc và các thách thức."
+  }
+ },
+ {
+  "id": "q-values-003",
+  "type": "quiz",
+  "conceptId": "values",
+  "difficulty": 2,
+  "question": "Theo sách, thành viên Scrum Team can đảm để làm gì?",
+  "options": [
+   {
+    "text": "Dám từ chối mọi yêu cầu thay đổi giữa Sprint",
+    "correct": false,
+    "why": "Sách không nói vậy; phạm vi còn có thể thảo luận lại với Product Owner."
+   },
+   {
+    "text": "Làm điều đúng đắn, xử lý những vấn đề khó khăn",
+    "correct": true
+   },
+   {
+    "text": "Dám bỏ qua Định Nghĩa về Sự Hoàn Tất (DoD) khi gấp",
+    "correct": false,
+    "why": "Trong Sprint chất lượng không được giảm sút; bỏ DoD đi ngược sách."
+   },
+   {
+    "text": "Dám tranh luận đến khi thắng",
+    "correct": false,
+    "why": "Sách gắn can đảm với làm điều đúng, không phải thắng tranh luận."
+   }
+  ],
+  "explanation": "Sách viết các thành viên Scrum Team can đảm để làm điều đúng đắn và xử lý những vấn đề khó khăn.",
+  "source": {
+   "page": 5,
+   "quote": "Các thành viên trong Scrum Team can đảm để làm điều đúng đắn, xử lý những vấn đề khó khăn."
+  }
+ },
+ {
+  "id": "q-scrum-team-001",
+  "type": "quiz",
+  "conceptId": "scrum-team",
+  "difficulty": 1,
+  "question": "Scrum Team thường có bao nhiêu người?",
+  "options": [
+   {
+    "text": "3 đến 9 Developers, chưa tính PO và SM",
+    "correct": false,
+    "why": "Đây là con số của bản cũ; bản 2020 nói cả Scrum Team thường 10 người hoặc ít hơn."
+   },
+   {
+    "text": "Không giới hạn, miễn chung một Product Owner",
+    "correct": false,
+    "why": "Sách khuyên đội quá lớn nên tách thành nhiều Scrum Team nhỏ."
+   },
+   {
+    "text": "Đúng 7 người",
+    "correct": false,
+    "why": "Sách không đặt con số cố định."
+   },
+   {
+    "text": "Thường là 10 người hoặc ít hơn",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Scrum Team nhỏ vừa để linh hoạt, lớn vừa để làm được việc có ý nghĩa trong một Sprint, thường là 10 người hoặc ít hơn.",
+  "source": {
+   "page": 6,
+   "quote": "nghĩa trong một Sprint, thường là 10 người hoặc ít hơn."
+  }
+ },
+ {
+  "id": "q-scrum-team-002",
+  "type": "quiz",
+  "conceptId": "scrum-team",
+  "difficulty": 1,
+  "question": "Trong Scrum Team có phân cấp hay đội con không?",
+  "options": [
+   {
+    "text": "Có, Scrum Master đứng đầu đội",
+    "correct": false,
+    "why": "Scrum Master là người phục vụ, không đứng trên đội."
+   },
+   {
+    "text": "Không, Scrum Team không có phân cấp hay tổ chức con",
+    "correct": true
+   },
+   {
+    "text": "Có, Developers là một đội con riêng",
+    "correct": false,
+    "why": "Bản 2020 bỏ khái niệm đội con; chỉ còn một Scrum Team."
+   },
+   {
+    "text": "Có, Product Owner quản lý Developers",
+    "correct": false,
+    "why": "Product Owner quản lý Product Backlog, không quản lý con người."
+   }
+  ],
+  "explanation": "Sách nói trong Scrum Team không có phân cấp hay tổ chức con; đây là một đơn vị cùng tập trung vào Product Goal.",
+  "source": {
+   "page": 6,
+   "quote": "Trong Scrum Team không có phân cấp hay tổ chức con."
+  }
+ },
+ {
+  "id": "q-scrum-team-003",
+  "type": "quiz",
+  "conceptId": "scrum-team",
+  "difficulty": 3,
+  "question": "Ai chịu trách nhiệm tạo ra một Increment có giá trị, sử dụng được sau mỗi Sprint?",
+  "options": [
+   {
+    "text": "Chỉ Developers",
+    "correct": false,
+    "why": "Developers cam kết tạo các thành phần của Increment, nhưng sách giao trách nhiệm tạo Increment có giá trị cho toàn đội."
+   },
+   {
+    "text": "Product Owner",
+    "correct": false,
+    "why": "Product Owner tối đa hoá giá trị, nhưng không một mình chịu trách nhiệm này."
+   },
+   {
+    "text": "Toàn bộ Scrum Team",
+    "correct": true
+   },
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master chịu trách nhiệm về hiệu quả của đội, không phải người tạo Increment."
+   }
+  ],
+  "explanation": "Sách viết: toàn bộ Scrum Team chịu trách nhiệm tạo ra một Increment có giá trị, sử dụng được sau mỗi Sprint.",
+  "source": {
+   "page": 6,
+   "quote": "Toàn bộ Scrum Team chịu trách nhiệm tạo ra một Increment có giá trị, sử dụng được sau mỗi Sprint."
+  }
+ },
+ {
+  "id": "q-scrum-team-004",
+  "type": "quiz",
+  "conceptId": "scrum-team",
+  "difficulty": 2,
+  "question": "Scrum Team trở nên quá lớn thì sách khuyên gì?",
+  "options": [
+   {
+    "text": "Bổ sung một Product Owner phụ để chia bớt việc quản lý Product Backlog",
+    "correct": false,
+    "why": "Product Owner là một người; các đội nhỏ còn chia sẻ chung một Product Owner."
+   },
+   {
+    "text": "Tái cấu trúc thành các Scrum Team nhỏ hơn, cùng tập trung vào một sản phẩm",
+    "correct": true
+   },
+   {
+    "text": "Chia thành các đội con bên trong cùng một Scrum Team",
+    "correct": false,
+    "why": "Scrum Team không có tổ chức con."
+   },
+   {
+    "text": "Thêm Scrum Master để quản lý riêng từng nhóm nhỏ trong đội",
+    "correct": false,
+    "why": "Sách không khuyên vậy; vấn đề là kích thước đội."
+   }
+  ],
+  "explanation": "Sách nói đội quá lớn nên tái cấu trúc thành các Scrum Team nhỏ hơn cùng tập trung một sản phẩm, chia sẻ cùng Product Goal, Product Backlog và Product Owner.",
+  "source": {
+   "page": 6,
+   "quote": "Nếu Scrum Team trở nên quá lớn, họ nên nghĩ tới việc tái cấu trúc thành các Scrum Teams nhỏ hơn, cùng tập trung vào một sản phẩm."
+  }
+ },
+ {
+  "id": "q-developers-001",
+  "type": "quiz",
+  "conceptId": "developers",
+  "difficulty": 1,
+  "question": "Ai tạo ra kế hoạch cho Sprint, tức Sprint Backlog?",
+  "options": [
+   {
+    "text": "Developers",
+    "correct": true
+   },
+   {
+    "text": "Product Owner",
+    "correct": false,
+    "why": "Product Owner đề xuất giá trị và thảo luận hạng mục, nhưng kế hoạch là của Developers."
+   },
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master hỗ trợ, không lập kế hoạch thay đội."
+   },
+   {
+    "text": "Trưởng phòng của đội",
+    "correct": false,
+    "why": "Scrum Team tự quản; sách không giao việc này cho người ngoài đội."
+   }
+  ],
+  "explanation": "Một trong các trách nhiệm luôn luôn của Developers là tạo ra kế hoạch cho Sprint, gọi là Sprint Backlog.",
+  "source": {
+   "page": 6,
+   "quote": "Tạo ra kế hoạch cho Sprint, gọi là Sprint Backlog;"
+  }
+ },
+ {
+  "id": "q-developers-002",
+  "type": "quiz",
+  "conceptId": "developers",
+  "difficulty": 2,
+  "question": "Developers nâng cao chất lượng bằng cách nào?",
+  "options": [
+   {
+    "text": "Để Scrum Master duyệt sản phẩm cuối Sprint",
+    "correct": false,
+    "why": "Scrum Master không phải người kiểm duyệt chất lượng."
+   },
+   {
+    "text": "Thêm một vòng nghiệm thu riêng của Product Owner",
+    "correct": false,
+    "why": "Sách không nêu cách này; chuẩn chất lượng là DoD."
+   },
+   {
+    "text": "Tăng giờ làm khi gần hết Sprint",
+    "correct": false,
+    "why": "Sách nói về nhịp điệu bền vững, không phải tăng ca để có chất lượng."
+   },
+   {
+    "text": "Tuân thủ Định Nghĩa về Sự Hoàn Tất (DoD)",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách liệt kê trách nhiệm của Developers: nâng cao chất lượng bằng việc tuân thủ Định Nghĩa về Sự Hoàn Tất.",
+  "source": {
+   "page": 6,
+   "quote": "Nâng cao chất lượng bằng việc tuân thủ Định Nghĩa về Sự Hoàn Tất;"
+  }
+ },
+ {
+  "id": "q-developers-003",
+  "type": "quiz",
+  "conceptId": "developers",
+  "difficulty": 2,
+  "question": "Ai được bảo Developers cách biến hạng mục Product Backlog thành Increment?",
+  "options": [
+   {
+    "text": "Product Owner, vì chịu trách nhiệm về giá trị",
+    "correct": false,
+    "why": "Product Owner lo cái gì và vì sao, không chỉ đạo cách làm."
+   },
+   {
+    "text": "Không ai ngoài chính Developers",
+    "correct": true
+   },
+   {
+    "text": "Scrum Master, vì chịu trách nhiệm hiệu quả của đội",
+    "correct": false,
+    "why": "Scrum Master giúp đội tự quản, không quyết cách làm thay đội."
+   },
+   {
+    "text": "Trưởng nhóm kỹ thuật bên ngoài đội",
+    "correct": false,
+    "why": "Sách nói rõ không ai ngoài Developers."
+   }
+  ],
+  "explanation": "Sách viết: không ai ngoài Developers có thể bảo họ cách chuyển hạng mục Product Backlog thành Increment của giá trị.",
+  "source": {
+   "page": 10,
+   "quote": "Không ai ngoài Developers có thể bảo họ cách chuyển các hạng mục trong Product Backlog thành phần Increment của giá trị."
+  }
+ },
+ {
+  "id": "q-product-owner-001",
+  "type": "quiz",
+  "conceptId": "product-owner",
+  "difficulty": 1,
+  "question": "Product Owner chịu trách nhiệm chính về điều gì?",
+  "options": [
+   {
+    "text": "Sự hiệu quả của Scrum Team",
+    "correct": false,
+    "why": "Đó là trách nhiệm của Scrum Master."
+   },
+   {
+    "text": "Tạo ra Sprint Backlog",
+    "correct": false,
+    "why": "Đó là trách nhiệm của Developers."
+   },
+   {
+    "text": "Tối đa hoá giá trị của thành phẩm từ kết quả làm việc của Scrum Team",
+    "correct": true
+   },
+   {
+    "text": "Đảm bảo các sự kiện diễn ra đúng thời lượng",
+    "correct": false,
+    "why": "Đó là một cách Scrum Master phục vụ Scrum Team."
+   }
+  ],
+  "explanation": "Sách nói Product Owner chịu trách nhiệm tối đa hoá giá trị của thành phẩm; làm thế nào thì tuỳ tổ chức, đội và cá nhân.",
+  "source": {
+   "page": 6,
+   "quote": "Product Owner chịu trách nhiệm tối đa hoá giá trị của thành phẩm từ kết quả làm việc của Scrum Team."
+  }
+ },
+ {
+  "id": "q-product-owner-002",
+  "type": "quiz",
+  "conceptId": "product-owner",
+  "difficulty": 1,
+  "question": "Product Owner có thể là một hội đồng không?",
+  "options": [
+   {
+    "text": "Có, nếu sản phẩm có nhiều bên liên quan",
+    "correct": false,
+    "why": "Product Owner đại diện được nhu cầu nhiều bên, nhưng vẫn là một người."
+   },
+   {
+    "text": "Có, nếu các thành viên hội đồng thống nhất ý kiến trước khi quyết",
+    "correct": false,
+    "why": "Sách nói Product Owner là một người, không phải một hội đồng, dù hội đồng có thống nhất ý kiến."
+   },
+   {
+    "text": "Tuỳ tổ chức quyết định",
+    "correct": false,
+    "why": "Đây là điểm sách nói rõ, không để tuỳ tổ chức."
+   },
+   {
+    "text": "Không, Product Owner là một người",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách viết: Product Owner là một người, không phải một hội đồng.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner là một người, không phải một hội đồng."
+  }
+ },
+ {
+  "id": "q-product-owner-003",
+  "type": "quiz",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "question": "Product Owner uỷ quyền việc viết hạng mục Product Backlog cho người khác. Ai vẫn chịu trách nhiệm?",
+  "options": [
+   {
+    "text": "Người được uỷ quyền",
+    "correct": false,
+    "why": "Sách nói dù uỷ quyền, Product Owner vẫn là người chịu trách nhiệm."
+   },
+   {
+    "text": "Product Owner",
+    "correct": true
+   },
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master hỗ trợ quản lý Product Backlog nhưng không chịu trách nhiệm thay."
+   },
+   {
+    "text": "Cả Scrum Team chia đều",
+    "correct": false,
+    "why": "Quản lý Product Backlog là trách nhiệm của Product Owner."
+   }
+  ],
+  "explanation": "Sách nói Product Owner có thể tự làm hoặc uỷ quyền, nhưng vẫn là người chịu trách nhiệm.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner có thể thực hiện các công việc trên hoặc uỷ quyền cho những người khác. Cho dù vậy, Product Owner vẫn là người chịu trách nhiệm."
+  }
+ },
+ {
+  "id": "q-product-owner-004",
+  "type": "quiz",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "question": "Một trưởng phòng muốn đổi thứ tự Product Backlog. Theo sách, cách đúng là gì?",
+  "options": [
+   {
+    "text": "Tự sửa thẳng vào Product Backlog",
+    "correct": false,
+    "why": "Product Backlog do Product Owner quản lý; người khác không tự sửa."
+   },
+   {
+    "text": "Thuyết phục Product Owner",
+    "correct": true
+   },
+   {
+    "text": "Bảo Developers đưa ngay vào Sprint hiện tại",
+    "correct": false,
+    "why": "Không được thay đổi làm tổn hại Sprint Goal, và thứ tự là việc của Product Owner."
+   },
+   {
+    "text": "Nhờ Scrum Master chen hạng mục lên đầu",
+    "correct": false,
+    "why": "Scrum Master không sắp thứ tự Product Backlog."
+   }
+  ],
+  "explanation": "Sách nói nhu cầu thay đổi Product Backlog có thể được thực hiện thông qua việc thuyết phục Product Owner.",
+  "source": {
+   "page": 7,
+   "quote": "Những nhu cầu thay đổi Product Backlog có thể được thực hiện thông qua việc thuyết phục Product Owner."
+  }
+ },
+ {
+  "id": "q-scrum-master-001",
+  "type": "quiz",
+  "conceptId": "scrum-master",
+  "difficulty": 1,
+  "question": "Scrum Master chịu trách nhiệm về điều gì?",
+  "options": [
+   {
+    "text": "Sự hiệu quả của Scrum Team",
+    "correct": true
+   },
+   {
+    "text": "Tối đa hoá giá trị sản phẩm",
+    "correct": false,
+    "why": "Đó là trách nhiệm của Product Owner."
+   },
+   {
+    "text": "Giao việc cho từng Developer",
+    "correct": false,
+    "why": "Scrum Team tự quản, tự quyết ai làm gì."
+   },
+   {
+    "text": "Ước lượng độ lớn hạng mục",
+    "correct": false,
+    "why": "Developers chịu trách nhiệm ước lượng."
+   }
+  ],
+  "explanation": "Sách nói Scrum Master chịu trách nhiệm về sự hiệu quả của Scrum Team, bằng cách giúp đội cải tiến thực hành trong Scrum.",
+  "source": {
+   "page": 7,
+   "quote": "Scrum Master chịu trách nhiệm về sự hiệu quả của Scrum Team."
+  }
+ },
+ {
+  "id": "q-scrum-master-002",
+  "type": "quiz",
+  "conceptId": "scrum-master",
+  "difficulty": 2,
+  "question": "Sách mô tả Scrum Master là kiểu người nào?",
+  "options": [
+   {
+    "text": "Quản lý dự án, phân công và theo dõi tiến độ",
+    "correct": false,
+    "why": "Sách không mô tả Scrum Master là người phân công."
+   },
+   {
+    "text": "Thư ký ghi biên bản các buổi họp",
+    "correct": false,
+    "why": "Sách không giao vai này cho Scrum Master."
+   },
+   {
+    "text": "Nhà lãnh đạo thực thụ, phục vụ Scrum Team và tổ chức",
+    "correct": true
+   },
+   {
+    "text": "Trưởng nhóm kỹ thuật quyết định giải pháp",
+    "correct": false,
+    "why": "Cách làm là do Developers quyết."
+   }
+  ],
+  "explanation": "Sách viết: Scrum Masters là những nhà lãnh đạo thực thụ, họ phục vụ cho Scrum Team và cho tổ chức.",
+  "source": {
+   "page": 7,
+   "quote": "Những Scrum Masters là những nhà lãnh đạo thực thụ, họ phục vụ cho Scrum Team và cho tổ chức."
+  }
+ },
+ {
+  "id": "q-scrum-master-003",
+  "type": "quiz",
+  "conceptId": "scrum-master",
+  "difficulty": 3,
+  "question": "Với những cản trở tiến độ của Scrum Team, sách nói Scrum Master làm gì?",
+  "options": [
+   {
+    "text": "Tự tay giải quyết mọi cản trở thay đội",
+    "correct": false,
+    "why": "Sách dùng chữ “kích hoạt việc tháo gỡ”, không phải làm thay; đội vẫn tự quản."
+   },
+   {
+    "text": "Báo cáo lên cấp trên để xử lý thành viên",
+    "correct": false,
+    "why": "Sách không nói Scrum Master làm việc này."
+   },
+   {
+    "text": "Ghi lại để bàn trong Sprint Retrospective",
+    "correct": false,
+    "why": "Không cần đợi; Scrum Master kích hoạt tháo gỡ cản trở."
+   },
+   {
+    "text": "Kích hoạt việc tháo gỡ những cản trở đó",
+    "correct": true
+   }
+  ],
+  "explanation": "Một cách Scrum Master phục vụ Scrum Team là kích hoạt việc tháo gỡ những cản trở đến tiến độ của đội.",
+  "source": {
+   "page": 7,
+   "quote": "Kích hoạt việc tháo gỡ những cản trở đến tiến độ của Scrum Team"
+  }
+ },
+ {
+  "id": "q-events-general-001",
+  "type": "quiz",
+  "conceptId": "events-general",
+  "difficulty": 1,
+  "question": "Sự kiện nào chứa tất cả các sự kiện khác?",
+  "options": [
+   {
+    "text": "Sprint Planning",
+    "correct": false,
+    "why": "Sprint Planning khởi đầu Sprint, là một sự kiện nằm trong Sprint."
+   },
+   {
+    "text": "Sprint",
+    "correct": true
+   },
+   {
+    "text": "Sprint Review",
+    "correct": false,
+    "why": "Sprint Review là sự kiện kế cuối bên trong Sprint."
+   },
+   {
+    "text": "Sprint Retrospective",
+    "correct": false,
+    "why": "Retrospective kết thúc Sprint, vẫn nằm trong Sprint."
+   }
+  ],
+  "explanation": "Sách viết: Sprint là một sự kiện chứa tất cả các sự kiện khác.",
+  "source": {
+   "page": 8,
+   "quote": "Sprint là một sự kiện chứa tất cả các sự kiện khác."
+  }
+ },
+ {
+  "id": "q-events-general-002",
+  "type": "quiz",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "question": "Tốt nhất, các sự kiện Scrum nên được tổ chức thế nào?",
+  "options": [
+   {
+    "text": "Linh hoạt theo lịch của từng người cho tiện",
+    "correct": false,
+    "why": "Sách khuyên cố định giờ và địa điểm để giảm phức tạp."
+   },
+   {
+    "text": "Gộp chung vào một buổi họp lớn cuối Sprint",
+    "correct": false,
+    "why": "Mỗi sự kiện có mục đích riêng; gộp lại làm mất cơ hội kiểm tra và thích ứng."
+   },
+   {
+    "text": "Vào thời gian và địa điểm cố định",
+    "correct": true
+   },
+   {
+    "text": "Chỉ khi có vấn đề phát sinh",
+    "correct": false,
+    "why": "Sự kiện tạo nhịp đều đặn, không phải họp khi có chuyện."
+   }
+  ],
+  "explanation": "Sách nói tốt nhất tất cả sự kiện nên được tổ chức vào thời gian và địa điểm cố định để giảm sự phức tạp.",
+  "source": {
+   "page": 8,
+   "quote": "Tốt nhất, tất cả các sự kiện nên được tổ chức vào thời gian và địa điểm cố định để giảm sự phức tạp."
+  }
+ },
+ {
+  "id": "q-events-general-003",
+  "type": "quiz",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "question": "Scrum có bao nhiêu sự kiện chính thức nằm trong Sprint?",
+  "options": [
+   {
+    "text": "Bốn",
+    "correct": true
+   },
+   {
+    "text": "Ba",
+    "correct": false,
+    "why": "Thiếu; có Sprint Planning, Daily Scrum, Sprint Review và Sprint Retrospective."
+   },
+   {
+    "text": "Năm",
+    "correct": false,
+    "why": "Năm là tính cả chính Sprint; số sự kiện nằm trong Sprint là bốn."
+   },
+   {
+    "text": "Sáu, tính cả buổi tinh chỉnh Product Backlog",
+    "correct": false,
+    "why": "Tinh chỉnh là hoạt động liên tục, không phải sự kiện chính thức."
+   }
+  ],
+  "explanation": "Sách nói Scrum có bốn sự kiện chính thức để kiểm tra và thích ứng, nằm trong một sự kiện chứa chúng là Sprint.",
+  "source": {
+   "page": 4,
+   "quote": "Scrum bao gồm bốn sự kiện chính thức để thực hiện kiểm tra và thích ứng trong một sự kiện chứa chúng, đó là Sprint."
+  }
+ },
+ {
+  "id": "q-sprint-001",
+  "type": "quiz",
+  "conceptId": "sprint",
+  "difficulty": 1,
+  "question": "Một Sprint dài tối đa bao lâu?",
+  "options": [
+   {
+    "text": "Hai tuần",
+    "correct": false,
+    "why": "Nhiều đội chọn vậy, nhưng sách chỉ đặt giới hạn là một tháng hoặc ngắn hơn."
+   },
+   {
+    "text": "Sáu tuần",
+    "correct": false,
+    "why": "Vượt quá giới hạn một tháng."
+   },
+   {
+    "text": "Tuỳ đội, không giới hạn",
+    "correct": false,
+    "why": "Sách có giới hạn rõ: một tháng hoặc ngắn hơn."
+   },
+   {
+    "text": "Một tháng",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Sprint có độ dài nhất định, trong khoảng một tháng hoặc ngắn hơn, để tạo sự nhất quán.",
+  "source": {
+   "page": 8,
+   "quote": "Chúng là những sự kiện có độ dài nhất định trong khoảng một tháng hoặc ngắn hơn để tạo ra sự nhất quán."
+  }
+ },
+ {
+  "id": "q-sprint-002",
+  "type": "quiz",
+  "conceptId": "sprint",
+  "difficulty": 1,
+  "question": "Sprint mới bắt đầu khi nào?",
+  "options": [
+   {
+    "text": "Sau vài ngày nghỉ để chuẩn bị",
+    "correct": false,
+    "why": "Sách nói Sprint mới bắt đầu ngay sau khi Sprint trước kết thúc, không chờ thêm."
+   },
+   {
+    "text": "Ngay sau khi Sprint trước kết thúc",
+    "correct": true
+   },
+   {
+    "text": "Khi Product Owner duyệt xong toàn bộ Product Backlog",
+    "correct": false,
+    "why": "Product Backlog luôn tiến triển, không cần xong hết mới bắt đầu."
+   },
+   {
+    "text": "Sau khi phát hành Increment",
+    "correct": false,
+    "why": "Sprint mới bắt đầu ngay khi Sprint trước kết thúc; việc chuyển giao Increment không quyết định thời điểm này."
+   }
+  ],
+  "explanation": "Sách viết: một Sprint mới sẽ bắt đầu ngay sau khi Sprint trước kết thúc.",
+  "source": {
+   "page": 8,
+   "quote": "Một Sprint mới sẽ bắt đầu ngay sau khi Sprint trước kết thúc."
+  }
+ },
+ {
+  "id": "q-sprint-003",
+  "type": "quiz",
+  "conceptId": "sprint",
+  "difficulty": 2,
+  "question": "Điều nào đúng trong một Sprint?",
+  "options": [
+   {
+    "text": "Có thể giảm chất lượng để kịp tiến độ",
+    "correct": false,
+    "why": "Sách nói trong Sprint chất lượng không giảm sút."
+   },
+   {
+    "text": "Sprint Goal được đổi thoải mái khi cần",
+    "correct": false,
+    "why": "Không được thay đổi làm tổn hại Sprint Goal."
+   },
+   {
+    "text": "Phạm vi có thể được làm rõ và thảo luận lại với Product Owner",
+    "correct": true
+   },
+   {
+    "text": "Product Backlog bị đóng băng, không được tinh chỉnh",
+    "correct": false,
+    "why": "Sách nói Product Backlog được tinh chỉnh nếu cần."
+   }
+  ],
+  "explanation": "Trong Sprint: không thay đổi làm tổn hại Sprint Goal, chất lượng không giảm, Product Backlog được tinh chỉnh nếu cần, và phạm vi có thể làm rõ, thảo luận lại với Product Owner.",
+  "source": {
+   "page": 8,
+   "quote": "Phạm vi công việc có thể được làm rõ thêm và thảo luận lại với Product Owner khi một số thông tin trở nên rõ ràng hơn."
+  }
+ },
+ {
+  "id": "q-sprint-004",
+  "type": "quiz",
+  "conceptId": "sprint",
+  "difficulty": 3,
+  "question": "Burn-down, burn-up có thay thế được chủ nghĩa thực nghiệm không?",
+  "options": [
+   {
+    "text": "Có, Scrum bắt buộc dùng burn-down để dự báo tiến độ mỗi Sprint",
+    "correct": false,
+    "why": "Sách chỉ nêu ví dụ, không bắt buộc dùng."
+   },
+   {
+    "text": "Có, vì chúng đã được chứng minh hữu dụng nên đủ để ra quyết định",
+    "correct": false,
+    "why": "Sách thừa nhận hữu dụng nhưng nói chúng không thay thế thực nghiệm."
+   },
+   {
+    "text": "Không, vì Scrum cấm dùng các biểu đồ dự báo tiến độ này",
+    "correct": false,
+    "why": "Sách không cấm; chỉ nói chúng không thay thế thực nghiệm."
+   },
+   {
+    "text": "Không, chúng hữu dụng nhưng không thay thế sự quan trọng của thực nghiệm",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói burn-down, burn-up, cumulative flow hữu dụng nhưng không thay thế chủ nghĩa thực nghiệm; trong môi trường phức tạp chỉ dùng được những gì đã xảy ra để quyết định.",
+  "source": {
+   "page": 9,
+   "quote": "Mặc dù được chứng minh tính hữu dụng, những thực hành đó không thay thế sự quan trọng của chủ nghĩa thực nghiệm."
+  }
+ },
+ {
+  "id": "q-cancel-sprint-001",
+  "type": "quiz",
+  "conceptId": "cancel-sprint",
+  "difficulty": 1,
+  "question": "Ai có quyền huỷ một Sprint?",
+  "options": [
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master không có quyền này."
+   },
+   {
+    "text": "Developers",
+    "correct": false,
+    "why": "Developers thương lượng phạm vi với Product Owner, nhưng không huỷ Sprint."
+   },
+   {
+    "text": "Chỉ Product Owner",
+    "correct": true
+   },
+   {
+    "text": "Ban giám đốc",
+    "correct": false,
+    "why": "Họ có thể tác động tới Product Owner, nhưng quyền huỷ chỉ thuộc về Product Owner."
+   }
+  ],
+  "explanation": "Sách viết: chỉ có Product Owner có quyền huỷ Sprint.",
+  "source": {
+   "page": 9,
+   "quote": "Chỉ có Product Owner có quyền huỷ Sprint."
+  }
+ },
+ {
+  "id": "q-cancel-sprint-002",
+  "type": "quiz",
+  "conceptId": "cancel-sprint",
+  "difficulty": 2,
+  "question": "Sprint có thể bị huỷ trong trường hợp nào?",
+  "options": [
+   {
+    "text": "Khi Sprint Goal trở nên lỗi thời",
+    "correct": true
+   },
+   {
+    "text": "Khi đội chậm tiến độ so với dự kiến",
+    "correct": false,
+    "why": "Chậm tiến độ thì thương lượng phạm vi với Product Owner, không phải lý do huỷ."
+   },
+   {
+    "text": "Khi có một lỗi gấp cần sửa",
+    "correct": false,
+    "why": "Sách không nêu lý do này; điều kiện duy nhất sách nói là Sprint Goal lỗi thời."
+   },
+   {
+    "text": "Khi một thành viên nghỉ phép dài",
+    "correct": false,
+    "why": "Không phải lý do sách nêu."
+   }
+  ],
+  "explanation": "Sách nói một Sprint có thể bị huỷ nếu Sprint Goal trở nên lỗi thời.",
+  "source": {
+   "page": 9,
+   "quote": "Một Sprint có thể bị huỷ bỏ nếu Sprint Goal trở nên lỗi thời."
+  }
+ },
+ {
+  "id": "q-cancel-sprint-003",
+  "type": "quiz",
+  "conceptId": "cancel-sprint",
+  "difficulty": 3,
+  "question": "Bản 2020 đã làm gì với phần huỷ bỏ Sprint?",
+  "options": [
+   {
+    "text": "Thêm quy trình phê duyệt nhiều bước",
+    "correct": false,
+    "why": "Ngược hướng; bản 2020 bớt tính quy tắc."
+   },
+   {
+    "text": "Cho phép cả Scrum Master huỷ Sprint",
+    "correct": false,
+    "why": "Vẫn chỉ Product Owner có quyền huỷ."
+   },
+   {
+    "text": "Bỏ hẳn khả năng huỷ Sprint",
+    "correct": false,
+    "why": "Sprint vẫn có thể bị huỷ khi Sprint Goal lỗi thời."
+   },
+   {
+    "text": "Rút ngắn phần này",
+    "correct": true
+   }
+  ],
+  "explanation": "Trong phần thay đổi, sách nêu bản 2020 bớt tính quy tắc, ví dụ rút ngắn phần huỷ bỏ Sprint.",
+  "source": {
+   "page": 15,
+   "quote": "làm nhẹ ngôn ngữ về việc đưa các hạng mục từ Retrospective vào Sprint Backlog, rút ngắn phần huỷ bỏ Sprint"
+  }
+ },
+ {
+  "id": "q-sprint-planning-001",
+  "type": "quiz",
+  "conceptId": "sprint-planning",
+  "difficulty": 1,
+  "question": "Sprint Planning tối đa bao lâu cho Sprint một tháng?",
+  "options": [
+   {
+    "text": "4 tiếng",
+    "correct": false,
+    "why": "Đó là giới hạn của Sprint Review."
+   },
+   {
+    "text": "8 tiếng",
+    "correct": true
+   },
+   {
+    "text": "3 tiếng",
+    "correct": false,
+    "why": "Đó là giới hạn của Sprint Retrospective."
+   },
+   {
+    "text": "2 tiếng",
+    "correct": false,
+    "why": "Sách không nêu con số này."
+   }
+  ],
+  "explanation": "Sách nói Sprint Planning giới hạn tối đa tám tiếng cho Sprint một tháng; Sprint ngắn hơn thì thường ngắn hơn.",
+  "source": {
+   "page": 10,
+   "quote": "Sprint Planning được giới hạn thời gian tối đa tám tiếng cho Sprint một tháng."
+  }
+ },
+ {
+  "id": "q-sprint-planning-002",
+  "type": "quiz",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "question": "Sprint Planning bàn ba chủ đề nào?",
+  "options": [
+   {
+    "text": "What, How, Who",
+    "correct": false,
+    "why": "Không có chủ đề Who; chủ đề còn lại là Why."
+   },
+   {
+    "text": "Who, When, How",
+    "correct": false,
+    "why": "Sách không nêu Who và When."
+   },
+   {
+    "text": "Why, What, How",
+    "correct": true
+   },
+   {
+    "text": "Why, What, When",
+    "correct": false,
+    "why": "Chủ đề thứ ba là How: làm thế nào để hoàn tất việc đã chọn."
+   }
+  ],
+  "explanation": "Ba chủ đề: Why (vì sao Sprint có giá trị), What (làm được gì), How (làm thế nào). Bản 2020 thêm Why, gắn với Sprint Goal.",
+  "source": {
+   "page": 15,
+   "quote": "Bổ sung vào các chủ đề “What” và “How”, Hướng Dẫn Scrum 2020 nhấn mạnh thêm chủ đề thứ ba, “Why”, liên quan tới Sprint Goal."
+  }
+ },
+ {
+  "id": "q-sprint-planning-003",
+  "type": "quiz",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "question": "Ai chọn hạng mục Product Backlog để đưa vào Sprint?",
+  "options": [
+   {
+    "text": "Product Owner chọn một mình",
+    "correct": false,
+    "why": "Product Owner tham gia thảo luận, nhưng Developers là người chọn."
+   },
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master không chọn việc cho đội."
+   },
+   {
+    "text": "Các bên liên quan bỏ phiếu",
+    "correct": false,
+    "why": "Sách không nêu cách này."
+   },
+   {
+    "text": "Developers, qua thảo luận với Product Owner",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói thông qua thảo luận với Product Owner, các Developers chọn hạng mục Product Backlog đưa vào Sprint hiện tại.",
+  "source": {
+   "page": 9,
+   "quote": "Thông qua thảo luận với Product Owner, các Developers chọn những hạng mục trong Product Backlog để đưa vào Sprint hiện tại."
+  }
+ },
+ {
+  "id": "q-sprint-planning-004",
+  "type": "quiz",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "question": "Sprint Goal phải được thông qua khi nào?",
+  "options": [
+   {
+    "text": "Trước khi kết thúc Sprint Planning",
+    "correct": true
+   },
+   {
+    "text": "Trong Daily Scrum đầu tiên",
+    "correct": false,
+    "why": "Quá muộn; Sprint Goal phải có trước khi Sprint Planning kết thúc."
+   },
+   {
+    "text": "Ở Sprint Review",
+    "correct": false,
+    "why": "Sprint Review diễn ra gần cuối Sprint (sự kiện kế cuối); Sprint Goal phải có từ Sprint Planning."
+   },
+   {
+    "text": "Trước Sprint Planning, do Product Owner tự chốt",
+    "correct": false,
+    "why": "Cả Scrum Team cùng xác định Sprint Goal trong Sprint Planning."
+   }
+  ],
+  "explanation": "Sách nói cả Scrum Team cùng xác định Sprint Goal, và nó phải được thông qua trước khi kết thúc Sprint Planning.",
+  "source": {
+   "page": 9,
+   "quote": "Sprint Goal phải được thông qua trước khi kết thúc Sprint Planning"
+  }
+ },
+ {
+  "id": "q-sprint-planning-005",
+  "type": "quiz",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "question": "Khi lập kế hoạch How, Developers thường chia hạng mục thành phần nhỏ cỡ nào?",
+  "options": [
+   {
+    "text": "Mỗi phần khoảng một tuần làm việc",
+    "correct": false,
+    "why": "Sách nói một ngày hoặc nhanh hơn."
+   },
+   {
+    "text": "Hoàn thành được trong một ngày hoặc nhanh hơn",
+    "correct": true
+   },
+   {
+    "text": "Đúng 8 tiếng làm việc cho mỗi phần",
+    "correct": false,
+    "why": "8 tiếng là giới hạn Sprint Planning, không phải kích cỡ hạng mục."
+   },
+   {
+    "text": "Mỗi phần bằng khoảng nửa Sprint",
+    "correct": false,
+    "why": "Quá lớn so với điều sách nêu."
+   }
+  ],
+  "explanation": "Sách nói việc này thường được làm bằng cách phân tách hạng mục thành những phần nhỏ có thể hoàn thành trong một ngày hoặc nhanh hơn.",
+  "source": {
+   "page": 9,
+   "quote": "phân tách các hạng mục trong Product Backlog thành những hạng mục nhỏ có thể hoàn thành trong một ngày hoặc nhanh hơn."
+  }
+ },
+ {
+  "id": "q-daily-scrum-001",
+  "type": "quiz",
+  "conceptId": "daily-scrum",
+  "difficulty": 1,
+  "question": "Daily Scrum kéo dài bao lâu?",
+  "options": [
+   {
+    "text": "30 phút",
+    "correct": false,
+    "why": "Sách nói 15 phút."
+   },
+   {
+    "text": "15 phút",
+    "correct": true
+   },
+   {
+    "text": "15 phút cho mỗi người",
+    "correct": false,
+    "why": "15 phút là cho cả sự kiện, không phải mỗi người."
+   },
+   {
+    "text": "1 tiếng",
+    "correct": false,
+    "why": "Quá dài; sách nói 15 phút."
+   }
+  ],
+  "explanation": "Sách nói Daily Scrum là sự kiện 15 phút dành cho các Developers.",
+  "source": {
+   "page": 10,
+   "quote": "Daily Scrum là sự kiện 15-phút dành cho các Developers của Scrum Team."
+  }
+ },
+ {
+  "id": "q-daily-scrum-002",
+  "type": "quiz",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "question": "Mục đích của Daily Scrum là gì?",
+  "options": [
+   {
+    "text": "Mỗi người báo cáo tiến độ cho Scrum Master",
+    "correct": false,
+    "why": "Daily Scrum dành cho Developers tự kiểm tra, không phải báo cáo lên ai."
+   },
+   {
+    "text": "Trả lời ba câu hỏi chuẩn: hôm qua, hôm nay, trở ngại",
+    "correct": false,
+    "why": "Bản 2020 đã bỏ ba câu hỏi; Developers tự chọn hình thức."
+   },
+   {
+    "text": "Kiểm tra tiến độ hoàn thành Sprint Goal và điều chỉnh Sprint Backlog nếu cần",
+    "correct": true
+   },
+   {
+    "text": "Cập nhật cho Product Owner để duyệt việc",
+    "correct": false,
+    "why": "Sách không nói Daily Scrum để Product Owner duyệt."
+   }
+  ],
+  "explanation": "Sách nói mục đích Daily Scrum là kiểm tra tiến độ hoàn thành Sprint Goal và thay đổi Sprint Backlog nếu cần.",
+  "source": {
+   "page": 10,
+   "quote": "Mục đích của Daily Scrum là để kiểm tra tiến độ hoàn thành Sprint Goal và thay đổi Sprint Backlog nếu cần thiết"
+  }
+ },
+ {
+  "id": "q-daily-scrum-003",
+  "type": "quiz",
+  "conceptId": "daily-scrum",
+  "difficulty": 3,
+  "question": "Product Owner cũng làm hạng mục trong Sprint Backlog. Họ dự Daily Scrum thế nào?",
+  "options": [
+   {
+    "text": "Không được dự vì Daily Scrum chỉ cho Developers",
+    "correct": false,
+    "why": "Sách nói họ dự, với tư cách Developers."
+   },
+   {
+    "text": "Dự với tư cách người điều phối buổi họp",
+    "correct": false,
+    "why": "Sách không giao vai điều phối cho Product Owner."
+   },
+   {
+    "text": "Dự để nghe báo cáo và chốt ưu tiên",
+    "correct": false,
+    "why": "Daily Scrum không phải buổi báo cáo cho Product Owner."
+   },
+   {
+    "text": "Dự với tư cách Developers",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói nếu Product Owner hoặc Scrum Master cũng làm hạng mục trong Sprint Backlog, họ tham dự với tư cách Developers.",
+  "source": {
+   "page": 10,
+   "quote": "Nếu Product Owner hoặc Scrum Master cũng thực hiện các hạng mục trong Sprint Backlog, họ sẽ tham dự với tư cách Developers."
+  }
+ },
+ {
+  "id": "q-daily-scrum-004",
+  "type": "quiz",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "question": "Daily Scrum có phải dịp duy nhất Developers được điều chỉnh kế hoạch?",
+  "options": [
+   {
+    "text": "Không, họ thường gặp nhau trong ngày để thảo luận thêm",
+    "correct": true
+   },
+   {
+    "text": "Đúng, ngoài Daily Scrum không được đổi kế hoạch",
+    "correct": false,
+    "why": "Sách nói rõ Daily Scrum không phải cơ hội duy nhất."
+   },
+   {
+    "text": "Đúng, trừ khi Product Owner cho phép",
+    "correct": false,
+    "why": "Sách không đặt điều kiện này."
+   },
+   {
+    "text": "Không, nhưng chỉ được đổi ở Sprint Review",
+    "correct": false,
+    "why": "Sách nói Developers thường gặp nhau trong ngày để thích ứng kế hoạch."
+   }
+  ],
+  "explanation": "Sách nói Daily Scrum không phải cơ hội duy nhất để điều chỉnh kế hoạch; Developers thường gặp nhau trong ngày để thảo luận chi tiết hơn.",
+  "source": {
+   "page": 10,
+   "quote": "Daily Scrum không phải là cơ hội duy nhất Developers được phép điều chỉnh kế hoạch."
+  }
+ },
+ {
+  "id": "q-sprint-review-001",
+  "type": "quiz",
+  "conceptId": "sprint-review",
+  "difficulty": 1,
+  "question": "Sprint Review tối đa bao lâu cho Sprint một tháng?",
+  "options": [
+   {
+    "text": "8 tiếng",
+    "correct": false,
+    "why": "Đó là giới hạn của Sprint Planning."
+   },
+   {
+    "text": "3 tiếng",
+    "correct": false,
+    "why": "Đó là giới hạn của Sprint Retrospective."
+   },
+   {
+    "text": "4 tiếng",
+    "correct": true
+   },
+   {
+    "text": "1 tiếng",
+    "correct": false,
+    "why": "Sách không nêu con số này."
+   }
+  ],
+  "explanation": "Sách nói Sprint Review giới hạn tối đa bốn tiếng cho Sprint một tháng.",
+  "source": {
+   "page": 11,
+   "quote": "nó được giới hạn thời gian tối đa trong bốn tiếng cho Sprint một tháng."
+  }
+ },
+ {
+  "id": "q-sprint-review-002",
+  "type": "quiz",
+  "conceptId": "sprint-review",
+  "difficulty": 2,
+  "question": "Sách nói Sprint Review nên là kiểu buổi gì?",
+  "options": [
+   {
+    "text": "Buổi trình bày demo cho sếp xem",
+    "correct": false,
+    "why": "Sách nói nên tránh hạn chế nó thành buổi trình bày."
+   },
+   {
+    "text": "Buổi nghiệm thu để Product Owner ký duyệt",
+    "correct": false,
+    "why": "Sách không mô tả Review như buổi ký duyệt; Review cũng không phải chốt chặn phát hành."
+   },
+   {
+    "text": "Buổi đánh giá hiệu suất từng thành viên",
+    "correct": false,
+    "why": "Review kiểm tra kết quả Sprint, không chấm điểm cá nhân."
+   },
+   {
+    "text": "Một buổi làm việc",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách viết Sprint Review là một buổi làm việc và Scrum Team nên tránh hạn chế nó thành một buổi trình bày.",
+  "source": {
+   "page": 10,
+   "quote": "Sprint Review là một buổi làm việc và Scrum Team nên tránh hạn chế nó thành một buổi trình bày."
+  }
+ },
+ {
+  "id": "q-sprint-review-003",
+  "type": "quiz",
+  "conceptId": "sprint-review",
+  "difficulty": 2,
+  "question": "Sprint Review nằm ở vị trí nào trong Sprint?",
+  "options": [
+   {
+    "text": "Sự kiện kế cuối",
+    "correct": true
+   },
+   {
+    "text": "Sự kiện cuối cùng",
+    "correct": false,
+    "why": "Sự kiện kết thúc Sprint là Sprint Retrospective."
+   },
+   {
+    "text": "Giữa Sprint",
+    "correct": false,
+    "why": "Sách nói Review là kế cuối."
+   },
+   {
+    "text": "Đầu Sprint tiếp theo",
+    "correct": false,
+    "why": "Review nằm trong Sprint hiện tại, không sang Sprint sau."
+   }
+  ],
+  "explanation": "Sách nói Sprint Review là sự kiện kế cuối của một Sprint, sau đó là Sprint Retrospective.",
+  "source": {
+   "page": 11,
+   "quote": "Sprint Review là sự kiện kế cuối của một Sprint"
+  }
+ },
+ {
+  "id": "q-sprint-review-004",
+  "type": "quiz",
+  "conceptId": "sprint-review",
+  "difficulty": 2,
+  "question": "Mục đích của Sprint Review là gì?",
+  "options": [
+   {
+    "text": "Lập kế hoạch tăng chất lượng và hiệu quả làm việc",
+    "correct": false,
+    "why": "Đó là mục đích của Sprint Retrospective."
+   },
+   {
+    "text": "Kiểm tra kết quả của Sprint và xác định những thích ứng trong tương lai",
+    "correct": true
+   },
+   {
+    "text": "Chốt Sprint Goal cho Sprint tiếp theo",
+    "correct": false,
+    "why": "Sprint Goal được xác định ở Sprint Planning."
+   },
+   {
+    "text": "Kiểm tra tiến độ Sprint Goal mỗi ngày",
+    "correct": false,
+    "why": "Đó là Daily Scrum."
+   }
+  ],
+  "explanation": "Sách nói mục đích Sprint Review là kiểm tra kết quả Sprint và xác định thích ứng trong tương lai; Product Backlog có thể được điều chỉnh.",
+  "source": {
+   "page": 10,
+   "quote": "Mục đích của Sprint Review là để kiểm tra kết quả của Sprint và xác định những thích ứng trong tương lai."
+  }
+ },
+ {
+  "id": "q-sprint-retro-001",
+  "type": "quiz",
+  "conceptId": "sprint-retro",
+  "difficulty": 1,
+  "question": "Sprint Retrospective tối đa bao lâu cho Sprint một tháng?",
+  "options": [
+   {
+    "text": "4 tiếng",
+    "correct": false,
+    "why": "Đó là giới hạn của Sprint Review."
+   },
+   {
+    "text": "8 tiếng",
+    "correct": false,
+    "why": "Đó là giới hạn của Sprint Planning."
+   },
+   {
+    "text": "1 tiếng",
+    "correct": false,
+    "why": "Sách không nêu con số này."
+   },
+   {
+    "text": "3 tiếng",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Sprint Retrospective kết thúc Sprint và giới hạn tối đa ba tiếng cho Sprint một tháng.",
+  "source": {
+   "page": 11,
+   "quote": "Nó được giới hạn tối đa trong ba tiếng cho Sprint một tháng."
+  }
+ },
+ {
+  "id": "q-sprint-retro-002",
+  "type": "quiz",
+  "conceptId": "sprint-retro",
+  "difficulty": 1,
+  "question": "Mục đích của Sprint Retrospective là gì?",
+  "options": [
+   {
+    "text": "Kiểm tra Increment với các bên liên quan",
+    "correct": false,
+    "why": "Đó là Sprint Review."
+   },
+   {
+    "text": "Lập kế hoạch những cách tăng chất lượng và hiệu quả",
+    "correct": true
+   },
+   {
+    "text": "Tìm người chịu trách nhiệm cho lỗi trong Sprint",
+    "correct": false,
+    "why": "Sách không nói Retro để tìm lỗi cá nhân."
+   },
+   {
+    "text": "Sắp xếp lại Product Backlog",
+    "correct": false,
+    "why": "Đó là việc của Product Owner, có thể bàn ở Sprint Review."
+   }
+  ],
+  "explanation": "Sách viết: mục đích của Sprint Retrospective là lập kế hoạch những cách tăng chất lượng và hiệu quả.",
+  "source": {
+   "page": 11,
+   "quote": "Mục đích của Sprint Retrospective là để lập kế hoạch những cách tăng chất lượng và hiệu quả."
+  }
+ },
+ {
+  "id": "q-sprint-retro-003",
+  "type": "quiz",
+  "conceptId": "sprint-retro",
+  "difficulty": 2,
+  "question": "Trong Retrospective, Scrum Team xem lại Sprint qua những yếu tố nào?",
+  "options": [
+   {
+    "text": "Chỉ quy trình và công cụ đội đang dùng trong Sprint",
+    "correct": false,
+    "why": "Thiếu; sách còn nêu con người, tương tác và DoD."
+   },
+   {
+    "text": "Increment vừa làm xong và thứ tự các hạng mục Product Backlog",
+    "correct": false,
+    "why": "Đó là chuyện của Sprint Review."
+   },
+   {
+    "text": "Con người, tương tác, quy trình, công cụ và Định Nghĩa về Sự Hoàn Tất (DoD)",
+    "correct": true
+   },
+   {
+    "text": "Điểm hiệu suất và mức hoàn thành việc của từng thành viên",
+    "correct": false,
+    "why": "Sách không nói chấm điểm cá nhân."
+   }
+  ],
+  "explanation": "Sách nói Scrum Team kiểm tra Sprint qua con người, tương tác, quy trình, công cụ và Định Nghĩa về Sự Hoàn Tất.",
+  "source": {
+   "page": 11,
+   "quote": "Scrum Team kiểm tra Sprint đã diễn ra như thế nào qua các yếu tố như con người, tương tác, quy trình, công cụ và Định Nghĩa về Sự Hoàn Tất."
+  }
+ },
+ {
+  "id": "q-sprint-retro-004",
+  "type": "quiz",
+  "conceptId": "sprint-retro",
+  "difficulty": 3,
+  "question": "Cải tiến rút ra từ Retrospective có bắt buộc phải đưa vào Sprint Backlog không?",
+  "options": [
+   {
+    "text": "Có, mỗi Sprint Backlog phải có ít nhất một cải tiến từ Retrospective",
+    "correct": false,
+    "why": "Đây là cách nói của bản cũ; bản 2020 đã làm nhẹ, chỉ nói “có thể”."
+   },
+   {
+    "text": "Không, chúng chỉ được ghi vào biên bản để tham khảo về sau",
+    "correct": false,
+    "why": "Sách nói cải tiến được xử lý càng sớm càng tốt, có thể vào Sprint Backlog."
+   },
+   {
+    "text": "Không bắt buộc, nhưng có thể đưa vào Sprint Backlog cho Sprint tiếp theo",
+    "correct": true
+   },
+   {
+    "text": "Chỉ khi Product Owner đồng ý đưa cải tiến vào Sprint Backlog",
+    "correct": false,
+    "why": "Sách không đặt điều kiện này."
+   }
+  ],
+  "explanation": "Sách nói cải tiến ảnh hưởng nhiều nhất được xử lý càng sớm càng tốt và thậm chí có thể được đưa vào Sprint Backlog cho Sprint tiếp theo.",
+  "source": {
+   "page": 11,
+   "quote": "Chúng thậm chí có thể được đưa vào Sprint Backlog cho Sprint tiếp theo."
+  }
+ },
+ {
+  "id": "q-product-backlog-001",
+  "type": "quiz",
+  "conceptId": "product-backlog",
+  "difficulty": 1,
+  "question": "Câu nào mô tả đúng Product Backlog?",
+  "options": [
+   {
+    "text": "Danh sách yêu cầu cố định, được chốt một lần từ đầu dự án",
+    "correct": false,
+    "why": "Sách nói nó luôn tiến triển."
+   },
+   {
+    "text": "Danh sách việc của riêng Developers, lập ra trong Sprint Planning",
+    "correct": false,
+    "why": "Đó là Sprint Backlog."
+   },
+   {
+    "text": "Một trong nhiều nguồn công việc của đội, bên cạnh các yêu cầu trực tiếp",
+    "correct": false,
+    "why": "Sách nói nó là nguồn duy nhất."
+   },
+   {
+    "text": "Danh sách có thứ tự, luôn tiến triển, là nguồn duy nhất công việc của Scrum Team",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Product Backlog là danh sách có thứ tự, luôn tiến triển của những gì cần để cải tiến sản phẩm, và là nguồn duy nhất công việc Scrum Team thực hiện.",
+  "source": {
+   "page": 11,
+   "quote": "Product Backlog là một danh sách có thứ tự, luôn tiến triển của những gì cần để cải tiến sản phẩm. Nó là nguồn duy nhất các công việc được Scrum Team thực hiện."
+  }
+ },
+ {
+  "id": "q-product-backlog-002",
+  "type": "quiz",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "question": "Ai chịu trách nhiệm ước lượng độ lớn các hạng mục Product Backlog?",
+  "options": [
+   {
+    "text": "Product Owner",
+    "correct": false,
+    "why": "Product Owner chỉ có thể ảnh hưởng bằng cách giúp Developers hiểu và cân nhắc."
+   },
+   {
+    "text": "Các Developers trực tiếp làm việc",
+    "correct": true
+   },
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master không ước lượng thay đội."
+   },
+   {
+    "text": "Bên liên quan đặt hàng tính năng",
+    "correct": false,
+    "why": "Sách giao việc này cho người trực tiếp làm."
+   }
+  ],
+  "explanation": "Sách nói các Developers trực tiếp thực hiện công việc chịu trách nhiệm ước lượng độ lớn; Product Owner có thể ảnh hưởng bằng cách giúp họ hiểu.",
+  "source": {
+   "page": 12,
+   "quote": "Các Developers trực tiếp thực hiện công việc sẽ chịu trách nhiệm ước lượng độ lớn"
+  }
+ },
+ {
+  "id": "q-product-backlog-003",
+  "type": "quiz",
+  "conceptId": "product-backlog",
+  "difficulty": 3,
+  "question": "Tinh chỉnh Product Backlog là gì theo sách?",
+  "options": [
+   {
+    "text": "Một sự kiện chính thức thứ sáu, có khung thời gian riêng",
+    "correct": false,
+    "why": "Không phải sự kiện; sách gọi là hoạt động có tính liên tục."
+   },
+   {
+    "text": "Hoạt động chia nhỏ và định nghĩa rõ thêm hạng mục, diễn ra liên tục",
+    "correct": true
+   },
+   {
+    "text": "Việc chỉ làm trong Sprint Planning, trước khi chọn hạng mục",
+    "correct": false,
+    "why": "Sách nói tinh chỉnh là hoạt động liên tục, không gói trong một sự kiện."
+   },
+   {
+    "text": "Việc riêng của Scrum Master để chuẩn bị sẵn cho đội",
+    "correct": false,
+    "why": "Sách không giao tinh chỉnh cho Scrum Master."
+   }
+  ],
+  "explanation": "Sách nói tinh chỉnh là chia nhỏ, định nghĩa rõ hạng mục thành phần nhỏ, rõ hơn; là hoạt động liên tục bổ sung mô tả, thứ tự, độ lớn.",
+  "source": {
+   "page": 12,
+   "quote": "Việc tinh chỉnh Product Backlog là hoạt động chia nhỏ và định nghĩa rõ thêm những hạng mục trong Product Backlog thành những hạng mục nhỏ và rõ ràng hơn."
+  }
+ },
+ {
+  "id": "q-product-goal-001",
+  "type": "quiz",
+  "conceptId": "product-goal",
+  "difficulty": 1,
+  "question": "Product Goal là ràng buộc của tạo phẩm nào?",
+  "options": [
+   {
+    "text": "Sprint Backlog",
+    "correct": false,
+    "why": "Ràng buộc của Sprint Backlog là Sprint Goal."
+   },
+   {
+    "text": "Product Backlog",
+    "correct": true
+   },
+   {
+    "text": "Increment",
+    "correct": false,
+    "why": "Ràng buộc của Increment là Định Nghĩa về Sự Hoàn Tất."
+   },
+   {
+    "text": "Không gắn với tạo phẩm nào",
+    "correct": false,
+    "why": "Bản 2020 gắn mỗi tạo phẩm với một ràng buộc."
+   }
+  ],
+  "explanation": "Sách nói mỗi tạo phẩm có một ràng buộc: Product Backlog có Product Goal, Sprint Backlog có Sprint Goal, Increment có DoD.",
+  "source": {
+   "page": 11,
+   "quote": "Đối với Product Backlog là Product Goal."
+  }
+ },
+ {
+  "id": "q-product-goal-002",
+  "type": "quiz",
+  "conceptId": "product-goal",
+  "difficulty": 2,
+  "question": "Product Goal nằm ở đâu?",
+  "options": [
+   {
+    "text": "Trong Sprint Backlog",
+    "correct": false,
+    "why": "Sprint Backlog chứa Sprint Goal, không chứa Product Goal."
+   },
+   {
+    "text": "Trong một tài liệu chiến lược riêng ngoài Scrum",
+    "correct": false,
+    "why": "Sách nói Product Goal nằm trong Product Backlog."
+   },
+   {
+    "text": "Trong Product Backlog",
+    "correct": true
+   },
+   {
+    "text": "Trong Định Nghĩa về Sự Hoàn Tất",
+    "correct": false,
+    "why": "DoD mô tả chuẩn chất lượng của Increment."
+   }
+  ],
+  "explanation": "Sách viết Product Goal nằm trong Product Backlog; phần còn lại của Product Backlog định nghĩa những gì có thể thoả Product Goal.",
+  "source": {
+   "page": 12,
+   "quote": "Product Goal nằm trong Product Backlog."
+  }
+ },
+ {
+  "id": "q-product-goal-003",
+  "type": "quiz",
+  "conceptId": "product-goal",
+  "difficulty": 3,
+  "question": "Scrum Team có theo đuổi nhiều Product Goal cùng lúc không?",
+  "options": [
+   {
+    "text": "Có, mỗi Sprint đặt một Product Goal mới cho phù hợp",
+    "correct": false,
+    "why": "Mỗi Sprint có Sprint Goal; Product Goal là mục tiêu dài hạn."
+   },
+   {
+    "text": "Có, mỗi nhóm bên liên quan có thể có một Product Goal riêng",
+    "correct": false,
+    "why": "Sách không nói vậy; phải xong hoặc bỏ một mục tiêu rồi mới chọn tiếp."
+   },
+   {
+    "text": "Tuỳ Product Owner quyết định số lượng Product Goal cùng lúc",
+    "correct": false,
+    "why": "Sách nêu quy tắc rõ ràng ở điểm này."
+   },
+   {
+    "text": "Không, phải hoàn thành (hay từ bỏ) một mục tiêu trước khi chọn mục tiêu tiếp",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Product Goal là mục tiêu dài hạn; Scrum Team phải hoàn thành hoặc từ bỏ một mục tiêu trước khi chọn mục tiêu tiếp theo.",
+  "source": {
+   "page": 12,
+   "quote": "Họ phải hoàn thành (hay từ bỏ) một mục tiêu trước khi chọn mục tiêu tiếp theo."
+  }
+ },
+ {
+  "id": "q-sprint-backlog-001",
+  "type": "quiz",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "question": "Sprint Backlog gồm những gì?",
+  "options": [
+   {
+    "text": "Sprint Goal, hạng mục được chọn và kế hoạch hành động",
+    "correct": true
+   },
+   {
+    "text": "Chỉ danh sách hạng mục được chọn",
+    "correct": false,
+    "why": "Thiếu Sprint Goal (why) và kế hoạch (how)."
+   },
+   {
+    "text": "Hạng mục được chọn và Định Nghĩa về Sự Hoàn Tất",
+    "correct": false,
+    "why": "DoD là ràng buộc của Increment, không phải phần của Sprint Backlog."
+   },
+   {
+    "text": "Sprint Goal và Product Goal",
+    "correct": false,
+    "why": "Product Goal nằm trong Product Backlog."
+   }
+  ],
+  "explanation": "Sách nói Sprint Backlog gồm Sprint Goal (why), hạng mục chọn từ Product Backlog (what) và kế hoạch tạo Increment (how).",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog bao gồm Sprint Goal (why), tập các hạng mục được chọn từ Product Backlog vào Sprint (what), cũng như kế hoạch hành động để tạo nên Increment (how)."
+  }
+ },
+ {
+  "id": "q-sprint-backlog-002",
+  "type": "quiz",
+  "conceptId": "sprint-backlog",
+  "difficulty": 1,
+  "question": "Sprint Backlog là kế hoạch của ai?",
+  "options": [
+   {
+    "text": "Của Product Owner, để theo dõi đội",
+    "correct": false,
+    "why": "Product Owner quản lý Product Backlog, không phải Sprint Backlog."
+   },
+   {
+    "text": "Của Developers và cho Developers",
+    "correct": true
+   },
+   {
+    "text": "Của Scrum Master",
+    "correct": false,
+    "why": "Scrum Master không sở hữu kế hoạch Sprint."
+   },
+   {
+    "text": "Của ban quản lý dự án",
+    "correct": false,
+    "why": "Sách nói rõ đây là kế hoạch của Developers."
+   }
+  ],
+  "explanation": "Sách viết Sprint Backlog là kế hoạch của Developers và cho Developers.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog là kế hoạch của Developers và cho Developers."
+  }
+ },
+ {
+  "id": "q-sprint-backlog-003",
+  "type": "quiz",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "question": "Sprint Backlog được cập nhật khi nào?",
+  "options": [
+   {
+    "text": "Chỉ trong Sprint Planning, sau đó đóng băng",
+    "correct": false,
+    "why": "Sách nói cập nhật xuyên suốt Sprint."
+   },
+   {
+    "text": "Chỉ trong Daily Scrum",
+    "correct": false,
+    "why": "Daily Scrum là một dịp, nhưng cập nhật diễn ra mỗi khi có thông tin mới."
+   },
+   {
+    "text": "Chỉ khi Product Owner đồng ý",
+    "correct": false,
+    "why": "Sprint Backlog là của Developers; sách không đặt điều kiện này."
+   },
+   {
+    "text": "Xuyên suốt Sprint, mỗi khi có thêm thông tin",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Sprint Backlog được cập nhật xuyên suốt Sprint mỗi khi có thêm thông tin, đủ chi tiết để kiểm tra tiến độ trong Daily Scrum.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog được cập nhật xuyên suốt Sprint mỗi khi có thêm thông tin."
+  }
+ },
+ {
+  "id": "q-sprint-goal-001",
+  "type": "quiz",
+  "conceptId": "sprint-goal",
+  "difficulty": 1,
+  "question": "Một Sprint có bao nhiêu Sprint Goal?",
+  "options": [
+   {
+    "text": "Mỗi Developer một Sprint Goal",
+    "correct": false,
+    "why": "Sprint Goal khuyến khích làm cùng nhau, không riêng lẻ."
+   },
+   {
+    "text": "Một, là mục tiêu duy nhất của Sprint",
+    "correct": true
+   },
+   {
+    "text": "Tuỳ số hạng mục được chọn",
+    "correct": false,
+    "why": "Hạng mục có thể nhiều, nhưng Sprint Goal là duy nhất."
+   },
+   {
+    "text": "Hai: một kỹ thuật, một kinh doanh",
+    "correct": false,
+    "why": "Sách không chia như vậy."
+   }
+  ],
+  "explanation": "Sách viết Sprint Goal là mục tiêu duy nhất của Sprint, tạo sự gắn kết và tập trung.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Goal là mục tiêu duy nhất của Sprint."
+  }
+ },
+ {
+  "id": "q-sprint-goal-002",
+  "type": "quiz",
+  "conceptId": "sprint-goal",
+  "difficulty": 3,
+  "question": "Giữa Sprint, công việc không như mong đợi. Sách nói Developers làm gì?",
+  "options": [
+   {
+    "text": "Đổi Sprint Goal cho vừa với khối lượng còn làm được",
+    "correct": false,
+    "why": "Không được thay đổi làm tổn hại Sprint Goal."
+   },
+   {
+    "text": "Đề nghị huỷ Sprint ngay và lập kế hoạch lại từ đầu",
+    "correct": false,
+    "why": "Huỷ chỉ khi Sprint Goal lỗi thời, và chỉ Product Owner có quyền."
+   },
+   {
+    "text": "Cùng Product Owner thương lượng phạm vi Sprint Backlog mà không ảnh hưởng Sprint Goal",
+    "correct": true
+   },
+   {
+    "text": "Làm thêm giờ để giữ nguyên toàn bộ phạm vi đã chọn",
+    "correct": false,
+    "why": "Sách cho phép thương lượng phạm vi; không yêu cầu tăng ca."
+   }
+  ],
+  "explanation": "Sách nói nếu công việc không như mong đợi, Developers cùng Product Owner thương lượng phạm vi Sprint Backlog mà không ảnh hưởng Sprint Goal.",
+  "source": {
+   "page": 12,
+   "quote": "họ cùng với Product Owner thương lượng về phạm vi của Sprint Backlog trong Sprint mà không làm ảnh hưởng đến Sprint Goal."
+  }
+ },
+ {
+  "id": "q-sprint-goal-003",
+  "type": "quiz",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "question": "Sprint Goal là sự cam kết của ai?",
+  "options": [
+   {
+    "text": "Product Owner",
+    "correct": false,
+    "why": "Product Owner đề xuất cách tăng giá trị, nhưng sách nói Sprint Goal là cam kết của Developers."
+   },
+   {
+    "text": "Scrum Master",
+    "correct": false,
+    "why": "Scrum Master không cam kết Sprint Goal."
+   },
+   {
+    "text": "Các bên liên quan",
+    "correct": false,
+    "why": "Sprint Goal truyền đạt giá trị tới họ, nhưng họ không phải người cam kết."
+   },
+   {
+    "text": "Developers",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói Sprint Goal là sự cam kết của Developers, nhưng vẫn linh hoạt về chính xác cần làm gì để đạt nó.",
+  "source": {
+   "page": 12,
+   "quote": "Mặc dù Sprint Goal là sự cam kết của Developers, nó cho phép một sự linh hoạt về những gì chính xác cần thực hiện để đạt được nó."
+  }
+ },
+ {
+  "id": "q-increment-001",
+  "type": "quiz",
+  "conceptId": "increment",
+  "difficulty": 1,
+  "question": "Một Sprint có thể tạo ra bao nhiêu Increment?",
+  "options": [
+   {
+    "text": "Nhiều Increment",
+    "correct": true
+   },
+   {
+    "text": "Đúng một, vào cuối Sprint",
+    "correct": false,
+    "why": "Sách nói nhiều Increment có thể được tạo trong một Sprint."
+   },
+   {
+    "text": "Tối đa hai",
+    "correct": false,
+    "why": "Sách không giới hạn con số."
+   },
+   {
+    "text": "Không có, Increment chỉ có khi phát hành",
+    "correct": false,
+    "why": "Increment hình thành khi hạng mục thoả DoD, không phụ thuộc phát hành."
+   }
+  ],
+  "explanation": "Sách viết nhiều Increments có thể được tạo ra trong một Sprint, và tất cả được trình bày ở Sprint Review.",
+  "source": {
+   "page": 13,
+   "quote": "Nhiều Increments có thể được tạo ra trong một Sprint."
+  }
+ },
+ {
+  "id": "q-increment-002",
+  "type": "quiz",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "question": "Có được giao Increment cho bên liên quan trước khi Sprint kết thúc không?",
+  "options": [
+   {
+    "text": "Không, phải đợi Sprint Review duyệt",
+    "correct": false,
+    "why": "Sách nói Sprint Review không bao giờ là chốt chặn phát hành giá trị."
+   },
+   {
+    "text": "Có, Increment có thể được chuyển giao trước khi kết thúc Sprint",
+    "correct": true
+   },
+   {
+    "text": "Chỉ khi Scrum Master đồng ý",
+    "correct": false,
+    "why": "Sách không đặt điều kiện này."
+   },
+   {
+    "text": "Không, chỉ được giao sau Sprint Retrospective",
+    "correct": false,
+    "why": "Sách cho phép giao trước khi kết thúc Sprint."
+   }
+  ],
+  "explanation": "Sách nói Increment có thể được chuyển giao cho bên liên quan trước khi kết thúc Sprint; Sprint Review không phải chốt chặn phát hành.",
+  "source": {
+   "page": 13,
+   "quote": "Tuy nhiên, Increment có thể được chuyển giao cho các bên liên quan trước khi kết thúc Sprint."
+  }
+ },
+ {
+  "id": "q-increment-003",
+  "type": "quiz",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "question": "Để cung cấp được giá trị, Increment phải thế nào?",
+  "options": [
+   {
+    "text": "Có chữ ký của Product Owner",
+    "correct": false,
+    "why": "Sách không đặt điều kiện ký duyệt."
+   },
+   {
+    "text": "Có tài liệu hướng dẫn đầy đủ",
+    "correct": false,
+    "why": "Sách không nêu điều này."
+   },
+   {
+    "text": "Sử dụng được",
+    "correct": true
+   },
+   {
+    "text": "Đã được trình bày ở Sprint Review",
+    "correct": false,
+    "why": "Increment có thể giao trước Review; điều kiện sách nêu là sử dụng được."
+   }
+  ],
+  "explanation": "Sách viết: để cung cấp được giá trị, Increment phải sử dụng được.",
+  "source": {
+   "page": 13,
+   "quote": "Để cung cấp được giá trị, Increment phải sử dụng được."
+  }
+ },
+ {
+  "id": "q-dod-001",
+  "type": "quiz",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "question": "Một hạng mục chưa thoả Định Nghĩa về Sự Hoàn Tất (DoD) thì sao?",
+  "options": [
+   {
+    "text": "Vẫn trình bày ở Sprint Review để các bên liên quan góp ý",
+    "correct": false,
+    "why": "Sách nói nó thậm chí không được trình bày ở Sprint Review."
+   },
+   {
+    "text": "Phát hành tạm cho người dùng rồi sửa tiếp ở Sprint sau",
+    "correct": false,
+    "why": "Sách nói nó không thể được phát hành."
+   },
+   {
+    "text": "Tính là một nửa Increment, phần còn lại làm nốt sau",
+    "correct": false,
+    "why": "Không có nửa Increment; chưa thoả DoD thì không phải Increment."
+   },
+   {
+    "text": "Không được phát hành, không trình bày ở Sprint Review, quay về Product Backlog",
+    "correct": true
+   }
+  ],
+  "explanation": "Sách nói hạng mục không thoả DoD không thể phát hành, không được trình bày ở Sprint Review, mà quay về Product Backlog.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu một hạng mục trong Product Backlog không thoả Định Nghĩa về Sự Hoàn Tất, nó không thể được phát hành và thậm chí không được trình bày trong Sprint Review."
+  }
+ },
+ {
+  "id": "q-dod-002",
+  "type": "quiz",
+  "conceptId": "dod",
+  "difficulty": 3,
+  "question": "Nhiều Scrum Team cùng làm một sản phẩm thì Định Nghĩa về Sự Hoàn Tất (DoD) thế nào?",
+  "options": [
+   {
+    "text": "Mỗi đội tự có DoD riêng",
+    "correct": false,
+    "why": "Sách nói các đội phải cùng định ra và tuân thủ một DoD chung."
+   },
+   {
+    "text": "Cùng nhau định ra và cùng tuân thủ một DoD chung",
+    "correct": true
+   },
+   {
+    "text": "Product Owner viết DoD cho tất cả",
+    "correct": false,
+    "why": "Sách nói các Scrum Team cùng nhau định ra."
+   },
+   {
+    "text": "Dùng DoD của đội lớn nhất",
+    "correct": false,
+    "why": "Sách không nói vậy."
+   }
+  ],
+  "explanation": "Sách nói nếu nhiều Scrum Teams cùng thực hiện một sản phẩm, họ phải cùng định ra và cùng tuân thủ một DoD chung.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu có nhiều Scrum Teams cùng thực hiện một sản phẩm, họ phải cùng nhau định ra và cùng tuân thủ một Định Nghĩa về Sự Hoàn Tất chung."
+  }
+ },
+ {
+  "id": "q-dod-003",
+  "type": "quiz",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "question": "Increment được hình thành vào lúc nào?",
+  "options": [
+   {
+    "text": "Vào cuối mỗi Sprint, khi gom lại mọi việc đã làm",
+    "correct": false,
+    "why": "Không cần đợi cuối Sprint; một Sprint có thể có nhiều Increment."
+   },
+   {
+    "text": "Khi Product Owner duyệt và ký nghiệm thu hạng mục",
+    "correct": false,
+    "why": "Sách gắn thời điểm này với DoD, không phải việc duyệt."
+   },
+   {
+    "text": "Khi một hạng mục Product Backlog thoả Định Nghĩa về Sự Hoàn Tất (DoD)",
+    "correct": true
+   },
+   {
+    "text": "Khi hạng mục được đưa lên môi trường thật cho người dùng",
+    "correct": false,
+    "why": "Phát hành là chuyện khác; Increment có trước khi phát hành."
+   }
+  ],
+  "explanation": "Sách viết: tại thời điểm một hạng mục Product Backlog thoả DoD, một Increment được hình thành.",
+  "source": {
+   "page": 13,
+   "quote": "Tại thời điểm một hạng mục trong Product Backlog thoả Định Nghĩa về Sự Hoàn Tất, một Increment được hình thành."
+  }
+ },
+ {
+  "id": "q-changes-2020-001",
+  "type": "quiz",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "question": "Bản 2020 đã bỏ gì khỏi Daily Scrum?",
+  "options": [
+   {
+    "text": "Ba câu hỏi",
+    "correct": true
+   },
+   {
+    "text": "Giới hạn 15 phút",
+    "correct": false,
+    "why": "Daily Scrum vẫn là sự kiện 15 phút."
+   },
+   {
+    "text": "Yêu cầu tổ chức mỗi ngày",
+    "correct": false,
+    "why": "Daily Scrum vẫn diễn ra mỗi ngày trong Sprint."
+   },
+   {
+    "text": "Sự tham gia của Developers",
+    "correct": false,
+    "why": "Daily Scrum vẫn dành cho Developers."
+   }
+  ],
+  "explanation": "Để bớt tính quy tắc, bản 2020 bỏ ba câu hỏi trong Daily Scrum; Developers tự chọn hình thức.",
+  "source": {
+   "page": 15,
+   "quote": "Ví dụ như bỏ đi ba câu hỏi trong Daily Scrum"
+  }
+ },
+ {
+  "id": "q-changes-2020-002",
+  "type": "quiz",
+  "conceptId": "changes-2020",
+  "difficulty": 3,
+  "question": "Bản 2020 nói Scrum Team “tự quản” thay vì “tự tổ chức”. Khác nhau ở đâu?",
+  "options": [
+   {
+    "text": "Tự quản nghĩa là đội có trưởng nhóm đứng ra quản lý",
+    "correct": false,
+    "why": "Scrum Team không có phân cấp."
+   },
+   {
+    "text": "Tự quản là đội tự chọn ai, làm thế nào và cả những gì cần thực hiện",
+    "correct": true
+   },
+   {
+    "text": "Tự quản chỉ áp dụng cho Developers, không gồm PO và SM",
+    "correct": false,
+    "why": "Bản 2020 nhấn mạnh cả Scrum Team là đội tự quản."
+   },
+   {
+    "text": "Tự quản là đội tự chọn ai làm việc và làm việc đó thế nào",
+    "correct": false,
+    "why": "Đó là mô tả “tự tổ chức” của bản cũ; tự quản thêm cả “những gì”."
+   }
+  ],
+  "explanation": "Bản cũ nói Development Team tự tổ chức (chọn ai và làm thế nào). Bản 2020 nói Scrum Team tự quản: tự chọn ai, làm thế nào và những gì cần làm.",
+  "source": {
+   "page": 15,
+   "quote": "phiên bản 2020 nhấn mạnh Scrum Team là đội tự quản, tự chọn ra ai, làm thế nào và những gì cần thực hiện."
+  }
+ },
+ {
+  "id": "q-changes-2020-003",
+  "type": "quiz",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "question": "Khái niệm nào được bản 2020 giới thiệu mới?",
+  "options": [
+   {
+    "text": "Sprint Goal",
+    "correct": false,
+    "why": "Sprint Goal đã có từ bản trước, chỉ chưa được định danh là ràng buộc."
+   },
+   {
+    "text": "Định Nghĩa về Sự Hoàn Tất",
+    "correct": false,
+    "why": "DoD đã có từ bản trước."
+   },
+   {
+    "text": "Product Goal",
+    "correct": true
+   },
+   {
+    "text": "Sprint Retrospective",
+    "correct": false,
+    "why": "Retrospective đã có từ trước."
+   }
+  ],
+  "explanation": "Sách nói bản 2020 giới thiệu khái niệm Product Goal để hướng sự tập trung của Scrum Team vào mục tiêu giá trị lớn hơn.",
+  "source": {
+   "page": 15,
+   "quote": "Hướng Dẫn Scrum 2020 giới thiệu khái niệm Product Goal để hướng sự tập trung của Scrum Team vào mục tiêu giá trị lớn hơn."
+  }
+ }
+]

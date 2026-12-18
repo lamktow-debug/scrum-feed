@@ -1,0 +1,13 @@
+node_modules/
+out/
+release/
+dist/
+test-results/
+playwright-report/
+.DS_Store
+*.log
+# sản phẩm trích/ảnh chụp cục bộ (tạo lại bằng npm run extract:pdf, node scripts/shots.mjs)
+build/
+# ghi chú làm việc riêng, không công khai
+docs-private/
+.claude/

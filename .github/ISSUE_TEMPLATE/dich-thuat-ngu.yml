@@ -1,0 +1,14 @@
+name: Bản dịch / thuật ngữ
+description: Thuật ngữ lạ, lỗi chính tả của bản dịch, cách gọi quen thuộc hơn
+labels: ['dịch/thuật ngữ']
+body:
+  - type: textarea
+    id: term
+    attributes:
+      label: Thuật ngữ hoặc câu cần xem lại
+    validations:
+      required: true
+  - type: textarea
+    id: suggest
+    attributes:
+      label: Đề xuất

@@ -1,0 +1,1822 @@
+[
+ {
+  "id": "s-product-backlog-053",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 1,
+  "title": "Yêu cầu từ mọi phòng, một nơi chứa",
+  "situation": "Kho, mua hàng, nhân sự và kế toán đều gửi yêu cầu cho ERP qua email, chat và cả nhắn miệng. Sếp bảo bạn: \"Gom lại cho gọn, đừng để dev nhận việc từ năm nơi.\"",
+  "options": [
+   {
+    "text": "Gom mọi yêu cầu về một Product Backlog duy nhất của sản phẩm; dev chỉ nhận việc từ đó, còn thứ tự do Product Owner sắp.",
+    "feedback": "Đúng. Sách coi Product Backlog là nguồn duy nhất các công việc Scrum Team thực hiện, nên yêu cầu từ mọi phòng đều đi qua một danh sách có thứ tự.",
+    "best": true
+   },
+   {
+    "text": "Mỗi phòng giữ một danh sách riêng, dev tự chọn việc từ danh sách nào cũng được.",
+    "feedback": "Như vậy có nhiều nguồn việc, không ai thấy được thứ tự chung. Sách nói Product Backlog là nguồn duy nhất.",
+    "best": false
+   },
+   {
+    "text": "Cho dev nhận việc trực tiếp từ phòng ban khi họ rảnh, Product Backlog chỉ để tham khảo.",
+    "feedback": "Việc nhận trực tiếp bỏ qua Product Backlog, nên công việc không minh bạch và không có thứ tự.",
+    "best": false
+   },
+   {
+    "text": "Chỉ ghi vào Product Backlog những việc lớn, việc nhỏ cứ xử lý ngoài luồng.",
+    "feedback": "Việc ngoài luồng làm Product Backlog không còn đầy đủ. Sách nói đó là nguồn duy nhất các công việc được thực hiện.",
+    "best": false
+   }
+  ],
+  "bookSays": "Product Backlog là danh sách có thứ tự những gì cần để cải tiến sản phẩm và là nguồn duy nhất các công việc của Scrum Team.",
+  "source": {
+   "page": 11,
+   "quote": "Nó là nguồn duy nhất các công việc được Scrum Team thực hiện."
+  }
+ },
+ {
+  "id": "s-product-backlog-054",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Kế toán và kho cùng đòi ưu tiên",
+  "situation": "Kế toán muốn làm trước màn hình đối chiếu công nợ, kho muốn làm trước phiếu nhập kho. Sếp đề nghị lập một hội đồng gồm các trưởng phòng bỏ phiếu quyết định thứ tự trong Product Backlog.",
+  "options": [
+   {
+    "text": "Lập hội đồng trưởng phòng bỏ phiếu theo đa số cho từng hạng mục.",
+    "feedback": "Sách nói rõ Product Owner là một người, không phải một hội đồng.",
+    "best": false
+   },
+   {
+    "text": "Để một Product Owner (một người) quyết định thứ tự; các phòng trình bày nhu cầu để thuyết phục họ.",
+    "feedback": "Đúng. Sách nói Product Owner là một người, không phải hội đồng, và nhu cầu được đưa vào bằng cách thuyết phục họ.",
+    "best": true
+   },
+   {
+    "text": "Để dev tự quyết thứ tự vì họ hiểu kỹ thuật nhất.",
+    "feedback": "Developers lo ước lượng độ lớn và kế hoạch làm, còn thứ tự hạng mục thuộc trách nhiệm Product Owner.",
+    "best": false
+   },
+   {
+    "text": "Phòng nào gửi yêu cầu trước thì làm trước.",
+    "feedback": "Thứ tự theo giờ gửi không phản ánh giá trị. Sắp thứ tự là việc của Product Owner.",
+    "best": false
+   }
+  ],
+  "bookSays": "Product Owner là một người, không phải một hội đồng; họ đại diện nhu cầu nhiều bên liên quan trong Product Backlog.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner là một người, không phải một hội đồng."
+  }
+ },
+ {
+  "id": "s-product-backlog-055",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Nhân sự nhắn thẳng dev senior",
+  "situation": "Trưởng phòng nhân sự nhắn riêng cho dev senior mới vào: \"Em thêm giúp chị cột phụ cấp vào bảng lương nhé\". Dev hỏi bạn có làm luôn không.",
+  "options": [
+   {
+    "text": "Cho dev làm luôn, việc nhỏ không cần qua ai.",
+    "feedback": "Làm âm thầm né Product Owner và làm Product Backlog thiếu minh bạch.",
+    "best": false
+   },
+   {
+    "text": "Từ chối thẳng và bảo nhân sự đừng gửi yêu cầu nữa.",
+    "feedback": "Không cần chặn nhu cầu của các phòng. Sách nói Product Owner có thể đại diện cho nhu cầu của nhiều bên liên quan; chỉ cần đưa nhu cầu đó qua Product Owner.",
+    "best": false
+   },
+   {
+    "text": "Nhờ phòng nhân sự trình bày nhu cầu với Product Owner để họ cân nhắc đưa vào Product Backlog.",
+    "feedback": "Đúng. Sách nói nhu cầu thay đổi Product Backlog được thực hiện qua việc thuyết phục Product Owner.",
+    "best": true
+   },
+   {
+    "text": "Tự bạn sắp thứ tự cho việc này vào Sprint hiện tại.",
+    "feedback": "Bạn không phải Product Owner. Thứ tự do Product Owner quyết, kể cả khi họ uỷ quyền thì họ vẫn chịu trách nhiệm.",
+    "best": false
+   }
+  ],
+  "bookSays": "Những nhu cầu thay đổi Product Backlog được thực hiện thông qua việc thuyết phục Product Owner.",
+  "source": {
+   "page": 7,
+   "quote": "Những nhu cầu thay đổi Product Backlog có thể được thực hiện thông qua việc thuyết phục Product Owner."
+  }
+ },
+ {
+  "id": "s-product-backlog-056",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Hạng mục \"Làm báo cáo tồn kho\" quá to",
+  "situation": "Product Backlog có dòng \"Làm báo cáo tồn kho\". Dev senior mới vào hỏi: \"Chưa biết lọc theo kho nào, theo mã nào, xuất Excel hay xem trên web. Em chưa dám đưa vào Sprint.\"",
+  "options": [
+   {
+    "text": "Cứ đưa nguyên vào Sprint, làm đến đâu biết đến đó.",
+    "feedback": "Hạng mục mơ hồ khó chọn vào Sprint Planning. Sách nói hạng mục sẵn sàng thường đạt được qua tinh chỉnh.",
+    "best": false
+   },
+   {
+    "text": "Xoá hạng mục khỏi Product Backlog cho đến khi sếp viết rõ.",
+    "feedback": "Hạng mục có giá trị thì nên giữ và tinh chỉnh, không cần xoá.",
+    "best": false
+   },
+   {
+    "text": "Chờ đến ngày Sprint Planning mới bắt đầu làm rõ.",
+    "feedback": "Tinh chỉnh là hoạt động liên tục, không dồn vào một buổi.",
+    "best": false
+   },
+   {
+    "text": "Tinh chỉnh Product Backlog: chia hạng mục thành những hạng mục nhỏ và rõ hơn, bổ sung mô tả, thứ tự và độ lớn.",
+    "feedback": "Đúng. Đó chính là hoạt động tinh chỉnh theo sách, diễn ra liên tục.",
+    "best": true
+   }
+  ],
+  "bookSays": "Tinh chỉnh là hoạt động liên tục chia nhỏ và định nghĩa rõ thêm các hạng mục của Product Backlog.",
+  "source": {
+   "page": 12,
+   "quote": "Việc tinh chỉnh Product Backlog là hoạt động chia nhỏ và định nghĩa rõ thêm những hạng mục trong Product Backlog thành những hạng mục nhỏ và rõ ràng hơn."
+  }
+ },
+ {
+  "id": "s-product-backlog-057",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 1,
+  "title": "Sếp tự ghi số ngày công",
+  "situation": "Sếp xem Product Backlog và ghi bên cạnh mục import danh mục sản phẩm: \"2 ngày là xong\". Dev senior nhíu mày vì họ thấy phải cả tuần.",
+  "options": [
+   {
+    "text": "Developers là người trực tiếp làm nên họ ước lượng độ lớn; Product Owner giúp họ hiểu và cân nhắc các yếu tố.",
+    "feedback": "Đúng. Sách giao việc ước lượng cho Developers, còn Product Owner chỉ ảnh hưởng bằng cách giúp họ cân nhắc.",
+    "best": true
+   },
+   {
+    "text": "Giữ số của sếp vì sếp trả lương cho dev.",
+    "feedback": "Người trực tiếp làm công việc ước lượng, không phải người giao việc.",
+    "best": false
+   },
+   {
+    "text": "Lấy trung bình giữa số của sếp và của dev cho công bằng.",
+    "feedback": "Sách không có cơ chế trung bình; ước lượng là của Developers.",
+    "best": false
+   },
+   {
+    "text": "Để Scrum Master chốt con số cuối cùng.",
+    "feedback": "Scrum Master không ước lượng thay Developers.",
+    "best": false
+   }
+  ],
+  "bookSays": "Các Developers trực tiếp thực hiện công việc chịu trách nhiệm ước lượng độ lớn của hạng mục.",
+  "source": {
+   "page": 12,
+   "quote": "Các Developers trực tiếp thực hiện công việc sẽ chịu trách nhiệm ước lượng độ lớn"
+  }
+ },
+ {
+  "id": "s-product-backlog-058",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Chốt Backlog một lần cho cả dự án",
+  "situation": "Đầu dự án ERP, sếp muốn chốt trọn bộ danh sách yêu cầu: \"Sau hôm nay không ai được thêm, bớt, đổi thứ tự.\"",
+  "options": [
+   {
+    "text": "Đồng ý đóng băng để dev yên tâm làm.",
+    "feedback": "Đóng băng đi ngược bản chất luôn tiến triển và làm mất khả năng thích ứng.",
+    "best": false
+   },
+   {
+    "text": "Giải thích Product Backlog luôn tiến triển: danh sách có thứ tự, được cập nhật khi hiểu thêm.",
+    "feedback": "Đúng. Sách mô tả Product Backlog là danh sách có thứ tự, luôn tiến triển.",
+    "best": true
+   },
+   {
+    "text": "Cho thêm bớt tự do nhưng không cần theo thứ tự nào.",
+    "feedback": "Sách nói đây là danh sách có thứ tự.",
+    "best": false
+   },
+   {
+    "text": "Chia làm hai: phần chốt cứng, phần để sau không cần ghi.",
+    "feedback": "Sách không chia kiểu đó; Product Backlog chứa mọi thứ cần để cải tiến sản phẩm và vẫn được tinh chỉnh.",
+    "best": false
+   }
+  ],
+  "bookSays": "Product Backlog là danh sách có thứ tự, luôn tiến triển.",
+  "source": {
+   "page": 11,
+   "quote": "Product Backlog là một danh sách có thứ tự, luôn tiến triển của những gì cần để cải tiến sản phẩm."
+  }
+ },
+ {
+  "id": "s-product-backlog-059",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 3,
+  "title": "Giữa Sprint, hạng mục chưa rõ",
+  "situation": "Sprint đang chạy. Dev thấy hạng mục phân quyền xem lương còn mơ hồ. Sếp bảo: \"Để Sprint sau tinh chỉnh, giờ cứ làm theo mô tả cũ.\"",
+  "options": [
+   {
+    "text": "Chờ Sprint sau mới được đụng đến Product Backlog.",
+    "feedback": "Sách cho phép tinh chỉnh ngay trong Sprint.",
+    "best": false
+   },
+   {
+    "text": "Cho dev tự đổi phạm vi mà không nói với ai, miễn nhanh.",
+    "feedback": "Phạm vi được làm rõ và thảo luận lại cùng Product Owner.",
+    "best": false
+   },
+   {
+    "text": "Tinh chỉnh ngay trong Sprint: làm rõ phạm vi với Product Owner khi thông tin trở nên rõ hơn.",
+    "feedback": "Đúng. Sách nói trong Sprint Product Backlog được tinh chỉnh nếu cần và phạm vi có thể được thảo luận lại với Product Owner.",
+    "best": true
+   },
+   {
+    "text": "Huỷ Sprint để lập lại kế hoạch.",
+    "feedback": "Huỷ Sprint là quá tay. Sách nêu Sprint có thể bị huỷ khi Sprint Goal trở nên lỗi thời; ở đây Sprint Goal vẫn còn, chỉ cần làm rõ phạm vi với Product Owner.",
+    "best": false
+   }
+  ],
+  "bookSays": "Trong Sprint, Product Backlog được tinh chỉnh nếu cần thiết.",
+  "source": {
+   "page": 8,
+   "quote": "Product Backlog được tinh chỉnh nếu cần thiết; và,"
+  }
+ },
+ {
+  "id": "s-product-backlog-060",
+  "type": "scenario",
+  "conceptId": "product-backlog",
+  "difficulty": 3,
+  "title": "Product Owner bận, trợ lý sắp xếp thay",
+  "situation": "Product Owner nhờ bạn cập nhật thứ tự Product Backlog trong tuần họ đi công tác. Một trưởng phòng hỏi: \"Vậy giờ ai chịu trách nhiệm nếu thứ tự sai?\"",
+  "options": [
+   {
+    "text": "Bạn chịu trách nhiệm, vì bạn là người thực hiện.",
+    "feedback": "Bạn chỉ làm thay phần việc. Sách nói Product Owner có thể uỷ quyền cho người khác, nhưng vẫn là người chịu trách nhiệm.",
+    "best": false
+   },
+   {
+    "text": "Cả nhóm cùng chịu để công bằng.",
+    "feedback": "Sách quy trách nhiệm cho Product Owner chứ không chia chung.",
+    "best": false
+   },
+   {
+    "text": "Không ai cả, vì thứ tự chỉ là gợi ý.",
+    "feedback": "Quyết định của Product Owner thể hiện qua nội dung và thứ tự, cả tổ chức phải tôn trọng.",
+    "best": false
+   },
+   {
+    "text": "Product Owner vẫn là người chịu trách nhiệm dù đã uỷ quyền cho bạn.",
+    "feedback": "Đúng. Sách cho uỷ quyền công việc, nhưng trách nhiệm vẫn thuộc Product Owner.",
+    "best": true
+   }
+  ],
+  "bookSays": "Product Owner có thể uỷ quyền các công việc quản lý Product Backlog nhưng vẫn là người chịu trách nhiệm.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner có thể thực hiện các công việc trên hoặc uỷ quyền cho những người khác. Cho dù vậy, Product Owner vẫn là người chịu trách nhiệm."
+  }
+ },
+ {
+  "id": "s-product-goal-061",
+  "type": "scenario",
+  "conceptId": "product-goal",
+  "difficulty": 1,
+  "title": "Năm mục tiêu cùng lúc",
+  "situation": "Sếp muốn ERP \"xong kho, mua hàng, nhân sự, kế toán và báo cáo trong quý này\". Dev hỏi: \"Em nên nhắm mục tiêu nào trước?\"",
+  "options": [
+   {
+    "text": "Chọn một Product Goal và hoàn thành (hoặc từ bỏ) nó trước khi chọn mục tiêu tiếp theo.",
+    "feedback": "Đúng. Sách nói Scrum Team phải hoàn thành hay từ bỏ một mục tiêu trước khi chọn cái tiếp theo.",
+    "best": true
+   },
+   {
+    "text": "Chạy cả năm mục tiêu song song để không phòng nào thiệt.",
+    "feedback": "Sách yêu cầu xong hoặc bỏ một mục tiêu rồi mới chọn mục tiêu mới.",
+    "best": false
+   },
+   {
+    "text": "Mỗi Sprint đổi một Product Goal cho linh hoạt.",
+    "feedback": "Product Goal là mục tiêu dài hạn, đổi liên tục thì mất định hướng.",
+    "best": false
+   },
+   {
+    "text": "Không đặt Product Goal, cứ làm theo thứ tự yêu cầu.",
+    "feedback": "Product Goal giúp Scrum Team có mục tiêu để lập kế hoạch.",
+    "best": false
+   }
+  ],
+  "bookSays": "Product Goal là mục tiêu dài hạn; hoàn thành hoặc từ bỏ một mục tiêu trước khi chọn mục tiêu tiếp theo.",
+  "source": {
+   "page": 12,
+   "quote": "Họ phải hoàn thành (hay từ bỏ) một mục tiêu trước khi chọn mục tiêu tiếp theo."
+  }
+ },
+ {
+  "id": "s-product-goal-062",
+  "type": "scenario",
+  "conceptId": "product-goal",
+  "difficulty": 1,
+  "title": "Product Goal viết ở đâu?",
+  "situation": "Sếp viết Product Goal \"ERP mua hàng chạy ổn định\" lên một slide treo ở phòng họp. Dev hỏi: \"Có phải ghi vào đâu đó trong Scrum không?\"",
+  "options": [
+   {
+    "text": "Chỉ cần slide là đủ, Scrum không quy định.",
+    "feedback": "Sách đặt Product Goal trong Product Backlog.",
+    "best": false
+   },
+   {
+    "text": "Product Goal nằm trong Product Backlog, phần còn lại của Product Backlog định nghĩa những gì thoả Product Goal đó.",
+    "feedback": "Đúng. Theo sách, Product Goal nằm trong Product Backlog.",
+    "best": true
+   },
+   {
+    "text": "Ghi vào Sprint Backlog.",
+    "feedback": "Sprint Backlog chứa Sprint Goal, không phải Product Goal.",
+    "best": false
+   },
+   {
+    "text": "Ghi vào Định Nghĩa về Sự Hoàn Tất (DoD).",
+    "feedback": "DoD là ràng buộc của Increment, không phải nơi ghi Product Goal. Product Goal nằm trong Product Backlog.",
+    "best": false
+   }
+  ],
+  "bookSays": "Product Goal nằm trong Product Backlog; phần còn lại của Product Backlog định nghĩa các điều có thể thoả nó.",
+  "source": {
+   "page": 12,
+   "quote": "Product Goal nằm trong Product Backlog."
+  }
+ },
+ {
+  "id": "s-product-goal-063",
+  "type": "scenario",
+  "conceptId": "product-goal",
+  "difficulty": 2,
+  "title": "\"ERP chạy tốt\" có phải mục tiêu không?",
+  "situation": "Sếp đề xuất Product Goal: \"Làm ERP cho tốt\". Dev senior thấy mơ hồ nhưng không biết phản biện thế nào.",
+  "options": [
+   {
+    "text": "Giữ nguyên, càng chung chung càng ít phải sửa.",
+    "feedback": "Mục tiêu mơ hồ không giúp Scrum Team lập kế hoạch.",
+    "best": false
+   },
+   {
+    "text": "Viết thành danh sách 20 việc cần làm.",
+    "feedback": "Danh sách việc thuộc về các hạng mục trong Product Backlog, còn Product Goal mô tả trạng thái tương lai.",
+    "best": false
+   },
+   {
+    "text": "Đề nghị viết thành trạng thái tương lai của sản phẩm, ví dụ \"kho nhập xuất không cần Excel nữa\" để Scrum Team có thể lập kế hoạch.",
+    "feedback": "Đúng. Sách nói Product Goal mô tả trạng thái tương lai của sản phẩm làm mục tiêu để lập kế hoạch.",
+    "best": true
+   },
+   {
+    "text": "Để dev tự quyết toàn bộ mục tiêu, sếp không can thiệp.",
+    "feedback": "Product Owner chịu trách nhiệm phát triển và truyền đạt Product Goal.",
+    "best": false
+   }
+  ],
+  "bookSays": "Product Goal mô tả trạng thái tương lai của sản phẩm và là mục tiêu cho Scrum Team lập kế hoạch.",
+  "source": {
+   "page": 12,
+   "quote": "Product Goal mô tả trạng thái tương lai của sản phẩm và đóng vai trò như mục tiêu cho Scrum Team dựa vào để lập kế hoạch."
+  }
+ },
+ {
+  "id": "s-product-goal-064",
+  "type": "scenario",
+  "conceptId": "product-goal",
+  "difficulty": 3,
+  "title": "Công ty bỏ module mua hàng",
+  "situation": "Giữa chừng, công ty quyết định thuê ngoài việc mua hàng. Product Goal hiện tại là \"ERP mua hàng chạy ổn định\". Scrum Team đã làm được một phần.",
+  "options": [
+   {
+    "text": "Cố làm cho xong dù không ai dùng.",
+    "feedback": "Sách cho phép từ bỏ khi mục tiêu không còn đáng theo.",
+    "best": false
+   },
+   {
+    "text": "Giữ cả hai mục tiêu cũ và mới để phòng hờ.",
+    "feedback": "Sách yêu cầu xong hoặc bỏ mục tiêu trước khi chọn mục tiêu mới.",
+    "best": false
+   },
+   {
+    "text": "Âm thầm đổi hướng, không cần cập nhật Product Backlog.",
+    "feedback": "Product Goal nằm trong Product Backlog nên cần được cập nhật minh bạch.",
+    "best": false
+   },
+   {
+    "text": "Từ bỏ Product Goal đó và chọn mục tiêu mới; sách cho phép hoàn thành hoặc từ bỏ một mục tiêu.",
+    "feedback": "Đúng. Sách nói hoàn thành (hay từ bỏ) một mục tiêu trước khi chọn mục tiêu tiếp theo.",
+    "best": true
+   }
+  ],
+  "bookSays": "Scrum Team phải hoàn thành hoặc từ bỏ Product Goal hiện tại trước khi chọn mục tiêu tiếp theo.",
+  "source": {
+   "page": 12,
+   "quote": "Họ phải hoàn thành (hay từ bỏ) một mục tiêu trước khi chọn mục tiêu tiếp theo."
+  }
+ },
+ {
+  "id": "s-sprint-backlog-065",
+  "type": "scenario",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "title": "Sếp muốn tự chỉnh Sprint Backlog",
+  "situation": "Sếp thích mở Sprint Backlog mỗi sáng để dời việc và đổi người làm cho \"hợp lý hơn\".",
+  "options": [
+   {
+    "text": "Giải thích Sprint Backlog là kế hoạch của Developers và cho Developers, họ tự cập nhật; sếp góp ý qua Product Owner.",
+    "feedback": "Đúng. Sách nói Sprint Backlog là kế hoạch của Developers và cho Developers.",
+    "best": true
+   },
+   {
+    "text": "Cứ để sếp chỉnh, dev làm theo.",
+    "feedback": "Chỉ Developers có quyền quyết định cách làm trong Sprint Backlog.",
+    "best": false
+   },
+   {
+    "text": "Khoá Sprint Backlog, không ai được đổi cả Developers.",
+    "feedback": "Sách yêu cầu Sprint Backlog được cập nhật xuyên suốt Sprint.",
+    "best": false
+   },
+   {
+    "text": "Giao cho Scrum Master chỉnh thay Developers.",
+    "feedback": "Sprint Backlog là kế hoạch của Developers và cho Developers, nên Developers tự cập nhật, Scrum Master không chỉnh thay.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sprint Backlog là kế hoạch của Developers và cho Developers.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog là kế hoạch của Developers và cho Developers."
+  }
+ },
+ {
+  "id": "s-sprint-backlog-066",
+  "type": "scenario",
+  "conceptId": "sprint-backlog",
+  "difficulty": 1,
+  "title": "Danh sách việc có đủ là Sprint Backlog?",
+  "situation": "Dev gửi bạn một danh sách 12 việc cho Sprint tới và nói đó là Sprint Backlog.",
+  "options": [
+   {
+    "text": "Đủ rồi, Sprint Backlog chính là danh sách việc.",
+    "feedback": "Danh sách việc mới là phần what. Sprint Backlog còn cần Sprint Goal (why) và kế hoạch hành động (how).",
+    "best": false
+   },
+   {
+    "text": "Hỏi thêm Sprint Goal (why) và kế hoạch hành động (how), vì Sprint Backlog gồm cả ba phần.",
+    "feedback": "Đúng. Sprint Backlog gồm Sprint Goal, các hạng mục được chọn và kế hoạch để tạo Increment.",
+    "best": true
+   },
+   {
+    "text": "Chỉ cần thêm tên người phụ trách từng việc.",
+    "feedback": "Vẫn thiếu Sprint Goal và kế hoạch hành động.",
+    "best": false
+   },
+   {
+    "text": "Thêm deadline cho từng việc là đủ.",
+    "feedback": "Deadline không phải thành phần nêu trong sách.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sprint Backlog gồm Sprint Goal (why), các hạng mục được chọn (what) và kế hoạch hành động (how).",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog bao gồm Sprint Goal (why), tập các hạng mục được chọn từ Product Backlog vào Sprint (what), cũng như kế hoạch hành động để tạo nên Increment (how)."
+  }
+ },
+ {
+  "id": "s-sprint-backlog-067",
+  "type": "scenario",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "title": "\"Đã chốt thì không được sửa\"",
+  "situation": "Sau hai ngày, dev thấy cách import dữ liệu nhân sự phải làm khác. Sếp nói: \"Sprint Backlog đã chốt hôm lập kế hoạch, đừng đổi.\"",
+  "options": [
+   {
+    "text": "Giữ nguyên kế hoạch cũ dù biết sai hướng.",
+    "feedback": "Sách nói Sprint Backlog được cập nhật khi có thêm thông tin.",
+    "best": false
+   },
+   {
+    "text": "Bỏ Sprint Backlog và làm theo cảm tính.",
+    "feedback": "Bỏ Sprint Backlog thì mất bức tranh công việc, không kiểm tra được tiến độ trong Daily Scrum. Cái cần là cập nhật nó, không phải bỏ nó.",
+    "best": false
+   },
+   {
+    "text": "Cập nhật Sprint Backlog: sách nói nó được cập nhật xuyên suốt Sprint mỗi khi có thêm thông tin.",
+    "feedback": "Đúng. Nó là bức tranh cập nhật của công việc Developers dự định làm.",
+    "best": true
+   },
+   {
+    "text": "Chờ Sprint Review rồi đổi.",
+    "feedback": "Thích ứng nên diễn ra sớm, không cần chờ Sprint Review.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sprint Backlog được cập nhật xuyên suốt Sprint mỗi khi có thêm thông tin.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog được cập nhật xuyên suốt Sprint mỗi khi có thêm thông tin."
+  }
+ },
+ {
+  "id": "s-sprint-backlog-068",
+  "type": "scenario",
+  "conceptId": "sprint-backlog",
+  "difficulty": 3,
+  "title": "Một dòng \"Làm module kho\"",
+  "situation": "Sprint Backlog của team chỉ có một dòng \"Làm module kho\". Trong Daily Scrum, ai cũng nói \"đang làm\" nên không biết tiến độ.",
+  "options": [
+   {
+    "text": "Họp Daily Scrum dài hơn để hỏi chi tiết.",
+    "feedback": "Daily Scrum 15 phút; vấn đề nằm ở Sprint Backlog thiếu chi tiết.",
+    "best": false
+   },
+   {
+    "text": "Chỉ cần báo cáo tiến độ bằng phần trăm hoàn thành.",
+    "feedback": "Sách không nói thế; điều cần là Sprint Backlog đủ chi tiết.",
+    "best": false
+   },
+   {
+    "text": "Giữ nguyên vì chi tiết làm mất tự do của dev.",
+    "feedback": "Đủ chi tiết là yêu cầu để kiểm tra tiến độ.",
+    "best": false
+   },
+   {
+    "text": "Chi tiết hoá Sprint Backlog đủ để kiểm tra tiến độ trong Daily Scrum.",
+    "feedback": "Đúng. Sách nói Sprint Backlog phải có đủ chi tiết để Scrum Team kiểm tra tiến độ trong Daily Scrum.",
+    "best": true
+   }
+  ],
+  "bookSays": "Sprint Backlog phải đủ chi tiết để Scrum Team kiểm tra tiến độ trong Daily Scrum.",
+  "source": {
+   "page": 12,
+   "quote": "Nó phải có đủ chi tiết để Scrum Team có thể kiểm tra tiến độ của họ trong Daily Scrum."
+  }
+ },
+ {
+  "id": "s-sprint-goal-069",
+  "type": "scenario",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Mười lăm việc, một mục tiêu?",
+  "situation": "Sprint Planning: sếp muốn nhồi 15 việc từ các phòng ban và đặt Sprint Goal là \"làm hết các việc trong danh sách\".",
+  "options": [
+   {
+    "text": "Cùng Product Owner chọn một mục tiêu duy nhất cho Sprint, ví dụ \"kho nhập hàng được bằng ERP\", rồi chọn việc phục vụ mục tiêu đó.",
+    "feedback": "Đúng. Sách nói Sprint Goal là mục tiêu duy nhất của Sprint, tạo sự gắn kết và tập trung.",
+    "best": true
+   },
+   {
+    "text": "Chấp nhận \"làm hết danh sách\" vì dễ đo lường.",
+    "feedback": "Đó chỉ là danh sách việc, không là mục tiêu duy nhất tạo sự gắn kết.",
+    "best": false
+   },
+   {
+    "text": "Đặt năm Sprint Goal cho năm phòng.",
+    "feedback": "Sprint Goal là mục tiêu duy nhất của Sprint.",
+    "best": false
+   },
+   {
+    "text": "Bỏ Sprint Goal, chỉ cần Sprint Backlog.",
+    "feedback": "Sprint Goal là một phần của Sprint Backlog.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sprint Goal là mục tiêu duy nhất của Sprint, tạo sự gắn kết và tập trung cho Scrum Team.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Goal là mục tiêu duy nhất của Sprint."
+  }
+ },
+ {
+  "id": "s-sprint-goal-070",
+  "type": "scenario",
+  "conceptId": "sprint-goal",
+  "difficulty": 3,
+  "title": "Import dữ liệu khó hơn dự kiến",
+  "situation": "Giữa Sprint, dev phát hiện file danh mục sản phẩm của kho bẩn hơn tưởng. Sprint Goal là \"kho tra cứu được tồn kho trong ERP\", và có thể không làm hết các hạng mục đã chọn.",
+  "options": [
+   {
+    "text": "Âm thầm bỏ bớt việc và không báo ai.",
+    "feedback": "Cần thương lượng với Product Owner cho minh bạch.",
+    "best": false
+   },
+   {
+    "text": "Developers cùng Product Owner thương lượng lại phạm vi Sprint Backlog mà vẫn giữ Sprint Goal.",
+    "feedback": "Đúng. Sách nói họ thương lượng phạm vi Sprint Backlog mà không làm ảnh hưởng đến Sprint Goal.",
+    "best": true
+   },
+   {
+    "text": "Bỏ Sprint Goal để kịp làm hết hạng mục.",
+    "feedback": "Sprint Goal mới là thứ phải giữ, phạm vi mới là thứ linh hoạt.",
+    "best": false
+   },
+   {
+    "text": "Kéo dài Sprint thêm hai tuần.",
+    "feedback": "Sprint có độ dài cố định, không kéo dài.",
+    "best": false
+   }
+  ],
+  "bookSays": "Khi công việc không như mong đợi, Developers cùng Product Owner thương lượng phạm vi mà không ảnh hưởng đến Sprint Goal.",
+  "source": {
+   "page": 12,
+   "quote": "họ cùng với Product Owner thương lượng về phạm vi của Sprint Backlog trong Sprint mà không làm ảnh hưởng đến Sprint Goal."
+  }
+ },
+ {
+  "id": "s-sprint-goal-071",
+  "type": "scenario",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Sếp chen việc giữa Sprint",
+  "situation": "Sprint Goal là \"kế toán đối chiếu được công nợ\". Giữa Sprint sếp xin dev làm gấp một báo cáo bán hàng không liên quan.",
+  "options": [
+   {
+    "text": "Cho dev làm luôn vì sếp quyết định.",
+    "feedback": "Thay đổi làm tổn hại Sprint Goal là điều sách cấm.",
+    "best": false
+   },
+   {
+    "text": "Âm thầm làm ngoài giờ không ghi vào đâu.",
+    "feedback": "Việc ngoài luồng làm mất minh bạch.",
+    "best": false
+   },
+   {
+    "text": "Giải thích không được thực hiện thay đổi làm tổn hại Sprint Goal; đưa báo cáo vào Product Backlog để Product Owner sắp xếp cho Sprint sau.",
+    "feedback": "Đúng. Sách cấm thay đổi tổn hại Sprint Goal trong Sprint.",
+    "best": true
+   },
+   {
+    "text": "Bỏ Sprint Goal và đổi mục tiêu theo sếp.",
+    "feedback": "Sách không cho đổi Sprint Goal giữa Sprint theo ý ai đó. Nếu Sprint Goal thật sự lỗi thời thì chỉ Product Owner có quyền huỷ Sprint.",
+    "best": false
+   }
+  ],
+  "bookSays": "Trong Sprint, không được thực hiện những thay đổi có thể làm tổn hại đến Sprint Goal.",
+  "source": {
+   "page": 8,
+   "quote": "Không được thực hiện những thay đổi có thể làm tổn hại đến Sprint Goal;"
+  }
+ },
+ {
+  "id": "s-sprint-goal-072",
+  "type": "scenario",
+  "conceptId": "sprint-goal",
+  "difficulty": 1,
+  "title": "Khi nào chốt Sprint Goal?",
+  "situation": "Dev senior mới hỏi: \"Em nên bắt đầu code rồi mới xem Sprint Goal là gì phải không?\"",
+  "options": [
+   {
+    "text": "Đúng, chốt Sprint Goal vào Sprint Review.",
+    "feedback": "Sprint Review là sự kiện kế cuối của Sprint, lúc đó Sprint gần hết rồi. Sprint Goal phải được thông qua trước khi kết thúc Sprint Planning.",
+    "best": false
+   },
+   {
+    "text": "Đúng, Sprint Goal chỉ cần cho sếp báo cáo.",
+    "feedback": "Sprint Goal là cam kết của Developers và tạo sự tập trung.",
+    "best": false
+   },
+   {
+    "text": "Chốt giữa Sprint khi thấy rõ việc nào làm được.",
+    "feedback": "Quá muộn. Sprint Goal phải được thông qua ngay trong Sprint Planning để dẫn đường cho cả Sprint.",
+    "best": false
+   },
+   {
+    "text": "Không, Sprint Goal phải được thông qua trước khi kết thúc Sprint Planning.",
+    "feedback": "Đúng. Sách nói Sprint Goal phải được thông qua trước khi Sprint Planning kết thúc.",
+    "best": true
+   }
+  ],
+  "bookSays": "Cả Scrum Team cùng xác định Sprint Goal và nó phải được thông qua trước khi kết thúc Sprint Planning.",
+  "source": {
+   "page": 9,
+   "quote": "Sprint Goal phải được thông qua trước khi kết thúc Sprint Planning"
+  }
+ },
+ {
+  "id": "s-sprint-goal-073",
+  "type": "scenario",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Hết lý do để theo Sprint Goal",
+  "situation": "Sau tuần đầu, công ty đổi chính sách mua hàng và Sprint Goal \"tự động hoá đơn đặt hàng cũ\" không còn ý nghĩa. Sếp bảo bạn: \"Ai cũng thấy vô ích, huỷ đi.\"",
+  "options": [
+   {
+    "text": "Sprint có thể bị huỷ nếu Sprint Goal lỗi thời, nhưng chỉ Product Owner mới có quyền huỷ.",
+    "feedback": "Đúng. Sách nói chỉ Product Owner có quyền huỷ Sprint.",
+    "best": true
+   },
+   {
+    "text": "Sếp ra lệnh huỷ ngay, vì sếp là giám đốc.",
+    "feedback": "Chỉ Product Owner có quyền huỷ Sprint.",
+    "best": false
+   },
+   {
+    "text": "Dev tự quyết định huỷ khi thấy phí công.",
+    "feedback": "Chỉ Product Owner có quyền này.",
+    "best": false
+   },
+   {
+    "text": "Scrum Master huỷ Sprint thay mặt cả team.",
+    "feedback": "Quyền huỷ chỉ thuộc Product Owner.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sprint có thể bị huỷ nếu Sprint Goal trở nên lỗi thời; chỉ Product Owner có quyền huỷ.",
+  "source": {
+   "page": 9,
+   "quote": "Một Sprint có thể bị huỷ bỏ nếu Sprint Goal trở nên lỗi thời. Chỉ có Product Owner có quyền huỷ Sprint."
+  }
+ },
+ {
+  "id": "s-increment-074",
+  "type": "scenario",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "title": "Xong 90% là xong?",
+  "situation": "Cuối Sprint dev báo: \"Tính năng nhập kho xong 90%, chỉ còn kiểm tra tích hợp với kế toán.\" Sếp muốn tính nó vào Increment để khoe với giám đốc vùng.",
+  "options": [
+   {
+    "text": "Tính 90% vào Increment cho đẹp số liệu.",
+    "feedback": "Theo sách, việc chưa thoả Định Nghĩa về Sự Hoàn Tất (DoD) thì không phải là một phần của Increment, dù đã làm 90%.",
+    "best": false
+   },
+   {
+    "text": "Không tính: việc chỉ thuộc Increment khi thoả Định Nghĩa về Sự Hoàn Tất (DoD).",
+    "feedback": "Đúng. Sách nói việc chưa thoả DoD không phải là một phần của Increment.",
+    "best": true
+   },
+   {
+    "text": "Tính vào vì dev đã cố gắng.",
+    "feedback": "Cố gắng không thay DoD.",
+    "best": false
+   },
+   {
+    "text": "Tính tạm, bổ sung sau Sprint Review.",
+    "feedback": "Việc chưa thoả DoD không thuộc Increment.",
+    "best": false
+   }
+  ],
+  "bookSays": "Một việc không được xem là một phần của Increment trừ phi nó thoả Định Nghĩa về Sự Hoàn Tất.",
+  "source": {
+   "page": 13,
+   "quote": "Một việc sẽ không được xem là một phần của Increment trừ phi nó thoả Định Nghĩa về Sự Hoàn Tất."
+  }
+ },
+ {
+  "id": "s-increment-075",
+  "type": "scenario",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "title": "Đợi Sprint Review mới cho kho dùng?",
+  "situation": "Phiếu nhập kho đã xong và đạt Định Nghĩa về Sự Hoàn Tất (DoD) từ giữa Sprint. Sếp bảo: \"Chờ Sprint Review rồi hãy cho kho dùng, cho đúng quy trình.\"",
+  "options": [
+   {
+    "text": "Chờ đúng Sprint Review vì đó là quy định Scrum.",
+    "feedback": "Sách nói Sprint Review không bao giờ là chốt chặn phát hành.",
+    "best": false
+   },
+   {
+    "text": "Chờ đến cuối tháng để phát hành một lần cho gọn.",
+    "feedback": "Không cần dồn lại. Sách nói Increment có thể được chuyển giao cho các bên liên quan trước khi kết thúc Sprint.",
+    "best": false
+   },
+   {
+    "text": "Có thể chuyển giao Increment cho các bên liên quan ngay, không cần chờ Sprint Review.",
+    "feedback": "Đúng. Sách nói Sprint Review không phải chốt chặn của việc phát hành giá trị.",
+    "best": true
+   },
+   {
+    "text": "Chỉ cho kho dùng sau khi sếp ký.",
+    "feedback": "Sách không đặt thêm bước chờ ký sau khi Increment đạt DoD. Increment đạt DoD đã sử dụng được và có thể chuyển giao trước khi kết thúc Sprint.",
+    "best": false
+   }
+  ],
+  "bookSays": "Increment có thể được chuyển giao trước khi kết thúc Sprint; Sprint Review không bao giờ là chốt chặn của việc phát hành giá trị.",
+  "source": {
+   "page": 13,
+   "quote": "Sprint Review không bao giờ được xem như một chốt chặn của việc phát hành giá trị."
+  }
+ },
+ {
+  "id": "s-increment-076",
+  "type": "scenario",
+  "conceptId": "increment",
+  "difficulty": 1,
+  "title": "Màn hình đẹp nhưng chưa lưu được",
+  "situation": "Dev demo màn hình đơn đặt hàng rất đẹp, nhưng bấm Lưu thì dữ liệu mất. Dev nói: \"Phần giao diện xong rồi nên coi như Increment.\"",
+  "options": [
+   {
+    "text": "Là Increment vì đã có giao diện để sếp xem.",
+    "feedback": "Không dùng được thì chưa là Increment theo sách.",
+    "best": false
+   },
+   {
+    "text": "Là Increment nhưng ghi chú \"cần sửa\".",
+    "feedback": "Bấm Lưu mà mất dữ liệu thì chưa dùng được. Sách nói để cung cấp giá trị, Increment phải sử dụng được.",
+    "best": false
+   },
+   {
+    "text": "Tính nửa Increment.",
+    "feedback": "Không có 'nửa Increment'. Hoặc nó dùng được và thoả Định Nghĩa về Sự Hoàn Tất (DoD), hoặc nó chưa phải Increment.",
+    "best": false
+   },
+   {
+    "text": "Chưa phải Increment có giá trị: để cung cấp giá trị, Increment phải sử dụng được.",
+    "feedback": "Đúng. Sách nói Increment phải sử dụng được.",
+    "best": true
+   }
+  ],
+  "bookSays": "Để cung cấp được giá trị, Increment phải sử dụng được.",
+  "source": {
+   "page": 13,
+   "quote": "Để cung cấp được giá trị, Increment phải sử dụng được."
+  }
+ },
+ {
+  "id": "s-increment-077",
+  "type": "scenario",
+  "conceptId": "increment",
+  "difficulty": 3,
+  "title": "Mua hàng ổn, nối với kho thì lỗi",
+  "situation": "Module mua hàng chạy tốt riêng lẻ nhưng khi nối với kho thì số tồn bị sai. Dev nói phần của mình đã xong.",
+  "options": [
+   {
+    "text": "Chưa đạt: Increment phải được kiểm định kỹ và tích hợp tốt với các Increment trước đó.",
+    "feedback": "Đúng. Sách yêu cầu tất cả Increment tích hợp tốt.",
+    "best": true
+   },
+   {
+    "text": "Đã xong vì phần của dev không lỗi.",
+    "feedback": "Increment cần tích hợp tốt.",
+    "best": false
+   },
+   {
+    "text": "Chấp nhận, lỗi tích hợp để team kho tự xử lý.",
+    "feedback": "Trách nhiệm tạo Increment thuộc cả Scrum Team.",
+    "best": false
+   },
+   {
+    "text": "Tách thành hai Increment riêng, mỗi cái xong riêng.",
+    "feedback": "Mỗi Increment là phần thêm vào của các Increment trước đó, không tách rời.",
+    "best": false
+   }
+  ],
+  "bookSays": "Mỗi Increment được kiểm định kỹ càng và đảm bảo tất cả Increment tích hợp tốt.",
+  "source": {
+   "page": 13,
+   "quote": "Mỗi Increment là phần thêm vào của tất cả những Increment trước đó, được kiểm định kỹ càng, đảm bảo tất cả Increment tích hợp tốt."
+  }
+ },
+ {
+  "id": "s-increment-078",
+  "type": "scenario",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "title": "Hai bản phát hành trong một Sprint",
+  "situation": "Sprint dài bốn tuần. Tuần hai module phiếu nhập xong, tuần bốn module phiếu xuất xong. Sếp hỏi có phải đợi đến cuối mới tính là một Increment không.",
+  "options": [
+   {
+    "text": "Phải đợi cuối Sprint, mỗi Sprint chỉ một Increment.",
+    "feedback": "Sách nói nhiều Increment có thể tạo ra trong Sprint.",
+    "best": false
+   },
+   {
+    "text": "Không: nhiều Increment có thể được tạo trong một Sprint và tất cả được trình bày ở Sprint Review.",
+    "feedback": "Đúng. Sách cho phép nhiều Increment trong một Sprint.",
+    "best": true
+   },
+   {
+    "text": "Chỉ tính module cuối cùng.",
+    "feedback": "Module phiếu nhập xong từ tuần hai cũng là một Increment nếu thoả Định Nghĩa về Sự Hoàn Tất (DoD), và được trình bày ở Sprint Review.",
+    "best": false
+   },
+   {
+    "text": "Increment sớm không cần trình bày ở Sprint Review.",
+    "feedback": "Sách nói tất cả Increment được trình bày ở Sprint Review.",
+    "best": false
+   }
+  ],
+  "bookSays": "Nhiều Increments có thể được tạo ra trong một Sprint và tất cả được trình bày trong Sprint Review.",
+  "source": {
+   "page": 13,
+   "quote": "Nhiều Increments có thể được tạo ra trong một Sprint."
+  }
+ },
+ {
+  "id": "s-dod-079",
+  "type": "scenario",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "title": "Bỏ DoD cho kịp deadline",
+  "situation": "Sếp cần module chấm công trước thứ Sáu để báo cáo giám đốc vùng. Ông gợi ý: \"Bỏ bước kiểm tra và tài liệu đi, dev cứ làm xong rồi tính.\"",
+  "options": [
+   {
+    "text": "Bỏ DoD lần này, lần sau làm lại sau.",
+    "feedback": "Hạng mục không thoả DoD không phát hành được theo sách.",
+    "best": false
+   },
+   {
+    "text": "Phát hành rồi ghi chú \"chưa kiểm tra\".",
+    "feedback": "Sách không cho phát hành hạng mục chưa thoả DoD.",
+    "best": false
+   },
+   {
+    "text": "Giữ Định Nghĩa về Sự Hoàn Tất (DoD); hạng mục không thoả DoD thì không phát hành và quay về Product Backlog.",
+    "feedback": "Đúng. Sách nói hạng mục không thoả DoD không thể phát hành, thậm chí không được trình bày ở Sprint Review.",
+    "best": true
+   },
+   {
+    "text": "Hạ DoD xuống mức tối thiểu chỉ cho lần này rồi nâng lại.",
+    "feedback": "Hạ DoD vì deadline chính là giảm chất lượng, trong khi sách nói trong Sprint chất lượng không giảm sút.",
+    "best": false
+   }
+  ],
+  "bookSays": "Hạng mục không thoả DoD không thể phát hành và quay về Product Backlog.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu một hạng mục trong Product Backlog không thoả Định Nghĩa về Sự Hoàn Tất, nó không thể được phát hành và thậm chí không được trình bày trong Sprint Review."
+  }
+ },
+ {
+  "id": "s-dod-080",
+  "type": "scenario",
+  "conceptId": "dod",
+  "difficulty": 3,
+  "title": "Chất lượng thương lượng được?",
+  "situation": "Sếp bảo: \"Chất lượng thì để sau, tháng này cứ ra tính năng đã.\" Dev senior mới vào im lặng.",
+  "options": [
+   {
+    "text": "Đồng ý hy sinh chất lượng tháng này.",
+    "feedback": "Sách nói chất lượng không giảm sút.",
+    "best": false
+   },
+   {
+    "text": "Cho dev quyết tuỳ hôm.",
+    "feedback": "Không tuỳ hôm được. Developers luôn chịu trách nhiệm nâng cao chất lượng bằng việc tuân thủ Định Nghĩa về Sự Hoàn Tất (DoD).",
+    "best": false
+   },
+   {
+    "text": "Chỉ giảm chất lượng ở module ít người dùng.",
+    "feedback": "Sách không chia module được giảm chất lượng hay không. Trong Sprint, chất lượng không giảm sút ở bất cứ đâu.",
+    "best": false
+   },
+   {
+    "text": "Nhắc rằng trong Sprint chất lượng không giảm sút; Developers phải tuân thủ DoD.",
+    "feedback": "Đúng. Sách yêu cầu chất lượng không giảm sút trong Sprint.",
+    "best": true
+   }
+  ],
+  "bookSays": "Trong Sprint, chất lượng không giảm sút.",
+  "source": {
+   "page": 8,
+   "quote": "Chất lượng không giảm sút;"
+  }
+ },
+ {
+  "id": "s-dod-081",
+  "type": "scenario",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "title": "Chuẩn chung của công ty",
+  "situation": "Công ty có chuẩn bắt buộc cho mọi phần mềm nội bộ: phải có nhật ký thao tác. Team ERP muốn đặt Định Nghĩa về Sự Hoàn Tất (DoD) riêng bỏ điều này vì \"tốn công\".",
+  "options": [
+   {
+    "text": "Tuân thủ chuẩn của tổ chức như yêu cầu tối thiểu và có thể bổ sung thêm.",
+    "feedback": "Đúng. Sách nói nếu DoD là tiêu chuẩn của tổ chức thì mọi Scrum Team phải tuân thủ như mức tối thiểu.",
+    "best": true
+   },
+   {
+    "text": "Bỏ chuẩn công ty để tránh chậm.",
+    "feedback": "Chuẩn của tổ chức là yêu cầu tối thiểu mà mọi Scrum Team phải tuân thủ, không bỏ được vì sợ chậm.",
+    "best": false
+   },
+   {
+    "text": "Chỉ áp dụng chuẩn khi sếp kiểm tra.",
+    "feedback": "Sách nói mọi Scrum Team phải tuân thủ chuẩn đó như yêu cầu tối thiểu, không phải chỉ khi có người kiểm tra.",
+    "best": false
+   },
+   {
+    "text": "Xin công ty miễn trừ cho mỗi Sprint.",
+    "feedback": "Sách không nêu cơ chế miễn trừ.",
+    "best": false
+   }
+  ],
+  "bookSays": "DoD thuộc chuẩn của tổ chức thì mọi Scrum Team phải tuân thủ như yêu cầu tối thiểu.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu Định Nghĩa về Sự Hoàn Tất cho một Increment là một phần của các tiêu chuẩn trong tổ chức, tất cả Scrum Team phải tuân thủ nó như một yêu cầu tối thiểu."
+  }
+ },
+ {
+  "id": "s-dod-082",
+  "type": "scenario",
+  "conceptId": "dod",
+  "difficulty": 3,
+  "title": "Hai team, một ERP",
+  "situation": "Có hai Scrum Team cùng làm ERP: một lo kho và mua hàng, một lo nhân sự và kế toán. Mỗi team định nghĩa \"xong\" khác nhau nên Increment ghép lại hay lỗi.",
+  "options": [
+   {
+    "text": "Để mỗi team giữ Định Nghĩa về Sự Hoàn Tất (DoD) riêng cho linh hoạt.",
+    "feedback": "Chính DoD riêng làm Increment ghép lại hay lỗi. Sách nói nhiều Scrum Team cùng một sản phẩm phải cùng tuân thủ một DoD chung.",
+    "best": false
+   },
+   {
+    "text": "Hai team cùng nhau định ra và cùng tuân thủ một DoD chung.",
+    "feedback": "Đúng. Sách nói nhiều Scrum Team cùng một sản phẩm phải dùng chung một DoD.",
+    "best": true
+   },
+   {
+    "text": "Team làm sau theo DoD của team làm trước.",
+    "feedback": "Sách nói họ cùng nhau định ra.",
+    "best": false
+   },
+   {
+    "text": "Không cần DoD khi có hai team.",
+    "feedback": "Có nhiều team thì càng cần DoD chung.",
+    "best": false
+   }
+  ],
+  "bookSays": "Nhiều Scrum Team cùng một sản phẩm phải cùng nhau định ra và tuân thủ một DoD chung.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu có nhiều Scrum Teams cùng thực hiện một sản phẩm, họ phải cùng nhau định ra và cùng tuân thủ một Định Nghĩa về Sự Hoàn Tất chung."
+  }
+ },
+ {
+  "id": "s-dod-083",
+  "type": "scenario",
+  "conceptId": "dod",
+  "difficulty": 1,
+  "title": "\"Xong\" của nhân sự và của dev khác nhau",
+  "situation": "Phòng nhân sự nghĩ \"xong\" là dùng được. Dev nghĩ \"xong\" là code chạy trên máy mình. Hai bên cãi nhau.",
+  "options": [
+   {
+    "text": "Để sếp phán \"xong\" từng trường hợp.",
+    "feedback": "Để sếp phán từng lần thì mỗi lần một kiểu. Định Nghĩa về Sự Hoàn Tất (DoD) mới là cái nhìn chung cho mọi người.",
+    "best": false
+   },
+   {
+    "text": "Mỗi bên giữ định nghĩa riêng của mình.",
+    "feedback": "Mỗi bên một định nghĩa thì không ai biết thật sự cái gì đã xong, mất minh bạch.",
+    "best": false
+   },
+   {
+    "text": "Dựa vào DoD: nó cho mọi người một cái nhìn chung về những gì đã hoàn thành.",
+    "feedback": "Đúng. Sách nói DoD tạo minh bạch bằng cái nhìn chung về điều đã hoàn thành.",
+    "best": true
+   },
+   {
+    "text": "Cứ tính \"xong\" khi dev nói xong.",
+    "feedback": "\"Xong\" theo lời dev chỉ là cảm nhận một phía. Cần một chuẩn chung mà cả nhân sự lẫn dev cùng nhìn vào.",
+    "best": false
+   }
+  ],
+  "bookSays": "DoD tạo ra sự minh bạch bằng cái nhìn chung về những gì đã hoàn thành trong Increment.",
+  "source": {
+   "page": 13,
+   "quote": "Định Nghĩa về Sự Hoàn Tất tạo ra sự minh bạch bằng cách cung cấp cho mọi người một cái nhìn chung về những gì đã được hoàn thành trong Increment."
+  }
+ },
+ {
+  "id": "s-transparency-084",
+  "type": "scenario",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "title": "Báo cáo \"mọi thứ đều xanh\"",
+  "situation": "Dev biết module kế toán trễ nhưng bảng tiến độ gửi sếp luôn màu xanh. Sếp dựa vào đó để hứa với ban giám đốc.",
+  "options": [
+   {
+    "text": "Giữ màu xanh để sếp yên tâm.",
+    "feedback": "Minh bạch thấp dẫn đến quyết định sai.",
+    "best": false
+   },
+   {
+    "text": "Chỉ cập nhật bảng khi sếp hỏi.",
+    "feedback": "Cần minh bạch thường xuyên.",
+    "best": false
+   },
+   {
+    "text": "Đổi sang màu khác nhưng vẫn không nói nguyên nhân.",
+    "feedback": "Vấn đề là minh bạch, không phải màu sắc.",
+    "best": false
+   },
+   {
+    "text": "Làm cho tạo phẩm phản ánh đúng thực tế vì quyết định dựa vào chúng; minh bạch thấp dẫn đến quyết định giới hạn giá trị và tăng rủi ro.",
+    "feedback": "Đúng. Sách nói tạo phẩm có sự minh bạch thấp sẽ dẫn đến những quyết định làm giới hạn giá trị và tăng rủi ro.",
+    "best": true
+   }
+  ],
+  "bookSays": "Tạo phẩm có sự minh bạch thấp dẫn đến quyết định giới hạn giá trị và tăng rủi ro.",
+  "source": {
+   "page": 5,
+   "quote": "Nếu các tạo phẩm này có sự minh bạch thấp sẽ dẫn đến những quyết định làm giới hạn giá trị và tăng rủi ro."
+  }
+ },
+ {
+  "id": "s-transparency-085",
+  "type": "scenario",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "title": "Họp kiểm tra khi số liệu mập mờ",
+  "situation": "Cuộc họp xem tiến độ dùng số liệu mỗi người hiểu một kiểu: \"xong\" không thống nhất. Sếp muốn họp dài hơn để \"kiểm tra kỹ\".",
+  "options": [
+   {
+    "text": "Làm minh bạch trước: kiểm tra mà không có minh bạch sẽ sai lầm và phí phạm.",
+    "feedback": "Đúng. Sách nói minh bạch là tiền đề của kiểm tra.",
+    "best": true
+   },
+   {
+    "text": "Họp dài hơn, hỏi kỹ từng người.",
+    "feedback": "Kiểm tra khi thiếu minh bạch là phí phạm.",
+    "best": false
+   },
+   {
+    "text": "Bỏ họp, tin vào cảm nhận của sếp.",
+    "feedback": "Bỏ họp thì mất luôn cơ hội kiểm tra. Cái cần là làm cho số liệu minh bạch trước, rồi kiểm tra dựa trên đó.",
+    "best": false
+   },
+   {
+    "text": "Mời thêm nhiều người dự để có ý kiến.",
+    "feedback": "Thêm người không giải quyết số liệu mập mờ.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sự minh bạch là tiền đề của sự kiểm tra; kiểm tra mà không minh bạch thì sai lầm và phí phạm.",
+  "source": {
+   "page": 5,
+   "quote": "Kiểm tra mà không có sự minh bạch thì sẽ là sai lầm và phí phạm."
+  }
+ },
+ {
+  "id": "s-transparency-086",
+  "type": "scenario",
+  "conceptId": "transparency",
+  "difficulty": 1,
+  "title": "Công việc chỉ dev hiểu",
+  "situation": "Bảng việc của dev đầy thuật ngữ như \"refactor\", \"migration\". Sếp và các phòng ban không hiểu họ đang làm gì.",
+  "options": [
+   {
+    "text": "Không sao, chỉ dev cần hiểu.",
+    "feedback": "Người nhận kết quả cũng cần thấy rõ.",
+    "best": false
+   },
+   {
+    "text": "Làm công việc tường minh với cả người làm và người nhận kết quả, ghi bằng lời mọi người hiểu.",
+    "feedback": "Đúng. Sách nói công việc phải tường minh với người thực hiện lẫn người nhận kết quả.",
+    "best": true
+   },
+   {
+    "text": "Cho sếp học lập trình.",
+    "feedback": "Không cần; chỉ cần công việc tường minh.",
+    "best": false
+   },
+   {
+    "text": "Giấu bớt chi tiết để khỏi bị hỏi.",
+    "feedback": "Giấu làm giảm minh bạch.",
+    "best": false
+   }
+  ],
+  "bookSays": "Công việc phải tường minh với người thực hiện cũng như người nhận kết quả.",
+  "source": {
+   "page": 4,
+   "quote": "Cách thực hiện và công việc xuất hiện trong quá trình phải tường minh với những người thực hiện công việc cũng như với những người nhận kết quả."
+  }
+ },
+ {
+  "id": "s-inspection-087",
+  "type": "scenario",
+  "conceptId": "inspection",
+  "difficulty": 2,
+  "title": "Chỉ kiểm tra vào cuối quý",
+  "situation": "Team chỉ rà soát ERP vào cuối quý. Tháng đầu, lỗi tính tồn kho đã sai mà không ai biết.",
+  "options": [
+   {
+    "text": "Giữ lịch cuối quý cho gọn.",
+    "feedback": "Sách yêu cầu kiểm tra thường xuyên.",
+    "best": false
+   },
+   {
+    "text": "Chỉ kiểm tra khi có khiếu nại từ phòng ban.",
+    "feedback": "Chờ khiếu nại thì lỗi đã lan rồi. Sách nói tạo phẩm và tiến độ phải được kiểm tra thường xuyên và đều đặn.",
+    "best": false
+   },
+   {
+    "text": "Kiểm tra thường xuyên và đều đặn để phát hiện sai khác không mong muốn và vấn đề tiềm ẩn sớm.",
+    "feedback": "Đúng. Sách nói tạo phẩm và tiến độ phải được kiểm tra thường xuyên và đều đặn.",
+    "best": true
+   },
+   {
+    "text": "Giao một người kiểm tra thay cả team.",
+    "feedback": "Việc kiểm tra gắn với các sự kiện của cả Scrum Team.",
+    "best": false
+   }
+  ],
+  "bookSays": "Tạo phẩm và tiến độ phải được kiểm tra thường xuyên và đều đặn.",
+  "source": {
+   "page": 5,
+   "quote": "Các tạo phẩm của Scrum và tiến độ công việc hướng tới những mục tiêu đã thống nhất phải được kiểm tra thường xuyên và đều đặn để phát hiện những sai khác không mong muốn và những vấn đề tiềm ẩn."
+  }
+ },
+ {
+  "id": "s-inspection-088",
+  "type": "scenario",
+  "conceptId": "inspection",
+  "difficulty": 3,
+  "title": "Kiểm tra xong, không ai đổi gì",
+  "situation": "Sprint Review phát hiện phân quyền xem lương sai, ai cũng gật đầu nhưng kế hoạch Sprint sau vẫn y nguyên.",
+  "options": [
+   {
+    "text": "Cứ giữ kế hoạch để ổn định.",
+    "feedback": "Kiểm tra xong mà không thích ứng thì vô nghĩa.",
+    "best": false
+   },
+   {
+    "text": "Ghi biên bản để nhớ rồi để đó.",
+    "feedback": "Ghi biên bản rồi để đó thì vẫn chưa thích ứng. Kiểm tra mà không thích ứng thì vô nghĩa.",
+    "best": false
+   },
+   {
+    "text": "Họp thêm một buổi để kiểm tra lại.",
+    "feedback": "Lỗi đã được phát hiện rồi, kiểm tra thêm không giúp gì. Cái cần là điều chỉnh Product Backlog và kế hoạch.",
+    "best": false
+   },
+   {
+    "text": "Tận dụng kiểm tra để thích ứng: điều chỉnh Product Backlog và kế hoạch dựa trên điều vừa phát hiện.",
+    "feedback": "Đúng. Sách nói kiểm tra là tiền đề cho thích ứng và các sự kiện thiết kế để kích thích thay đổi thích ứng.",
+    "best": true
+   }
+  ],
+  "bookSays": "Sự kiểm tra là tiền đề cho sự thích ứng; các sự kiện của Scrum thiết kế để kích thích thay đổi thích ứng.",
+  "source": {
+   "page": 5,
+   "quote": "Sự kiểm tra là tiền đề cho sự thích ứng."
+  }
+ },
+ {
+  "id": "s-adaptation-089",
+  "type": "scenario",
+  "conceptId": "adaptation",
+  "difficulty": 2,
+  "title": "Phát hiện lỗi nhưng đợi Sprint sau",
+  "situation": "Giữa Sprint dev phát hiện cách import danh mục sai khiến dữ liệu lệch. Sếp bảo: \"Gom lỗi, đến Sprint sau xử lý một lượt.\"",
+  "options": [
+   {
+    "text": "Điều chỉnh càng sớm càng tốt để giảm thiểu việc chệch hướng nghiêm trọng hơn.",
+    "feedback": "Đúng. Sách yêu cầu thích ứng sớm.",
+    "best": true
+   },
+   {
+    "text": "Đợi Sprint sau cho đỡ lộn xộn.",
+    "feedback": "Sách nói điều chỉnh càng sớm càng tốt.",
+    "best": false
+   },
+   {
+    "text": "Âm thầm sửa, đừng báo ai.",
+    "feedback": "Thích ứng nên minh bạch.",
+    "best": false
+   },
+   {
+    "text": "Ghi lỗi vào sổ tay và xử lý cuối năm.",
+    "feedback": "Quá muộn. Dữ liệu lệch sẽ còn lệch thêm trong lúc chờ; sách nói điều chỉnh càng sớm càng tốt.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sự điều chỉnh phải diễn ra càng sớm càng tốt để giảm chệch hướng nghiêm trọng hơn.",
+  "source": {
+   "page": 5,
+   "quote": "Sự điều chỉnh phải được diễn ra càng sớm càng tốt để giảm thiểu việc chệch hướng nghiêm trọng hơn."
+  }
+ },
+ {
+  "id": "s-adaptation-090",
+  "type": "scenario",
+  "conceptId": "adaptation",
+  "difficulty": 2,
+  "title": "Phát hiện rồi, ai được đổi?",
+  "situation": "Dev thấy mô hình dữ liệu kho cần sửa gấp. Họ thấy phải xin phép sếp, trưởng phòng kho và kế toán trước khi đổi.",
+  "options": [
+   {
+    "text": "Chờ cả ba người duyệt rồi mới đổi.",
+    "feedback": "Chưa tốt: chờ ba người duyệt là trì hoãn, trong khi sách đòi hỏi thích ứng ngay khi phát hiện.",
+    "best": false
+   },
+   {
+    "text": "Scrum Team được đòi hỏi thích ứng ngay khi phát hiện điều gì từ kiểm tra, vì vậy họ cần được trao quyền tự quản để đổi ngay.",
+    "feedback": "Đúng. Sách nói Scrum Team được đòi hỏi phải thích ứng ngay khi phát hiện.",
+    "best": true
+   },
+   {
+    "text": "Phát hiện rồi nhưng cứ làm tiếp.",
+    "feedback": "Chưa tốt: phát hiện mà không đổi thì kiểm tra thành vô ích; sách đòi hỏi thích ứng ngay.",
+    "best": false
+   },
+   {
+    "text": "Giao cho phòng khác sửa.",
+    "feedback": "Chưa tốt: Scrum Team tự chịu trách nhiệm thích ứng, không đẩy việc sang phòng khác.",
+    "best": false
+   }
+  ],
+  "bookSays": "Scrum Team được đòi hỏi thích ứng ngay khi phát hiện điều gì từ quá trình kiểm tra.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team được đòi hỏi phải thích ứng ngay khi phát hiện bất cứ điều gì từ quá trình kiểm tra."
+  }
+ },
+ {
+  "id": "s-adaptation-091",
+  "type": "scenario",
+  "conceptId": "adaptation",
+  "difficulty": 3,
+  "title": "Quyền tự quản bị trói",
+  "situation": "Mỗi thay đổi nhỏ về cách làm đều phải qua sếp ký. Dev nói thích ứng chậm vì chờ chữ ký.",
+  "options": [
+   {
+    "text": "Thêm một cấp duyệt để an toàn.",
+    "feedback": "Thêm cấp duyệt càng làm thích ứng chậm.",
+    "best": false
+   },
+   {
+    "text": "Bỏ thích ứng, giữ kế hoạch ban đầu.",
+    "feedback": "Thích ứng là một trong ba trụ cột thực nghiệm của Scrum; bỏ nó thì kiểm tra cũng vô nghĩa.",
+    "best": false
+   },
+   {
+    "text": "Nhận ra sự thích ứng trở nên khó khăn khi người liên quan không được trao quyền tự quản, và trao quyền cho team.",
+    "feedback": "Đúng. Sách nói sự thích ứng trở nên khó khăn khi những người liên quan không được trao quyền tự quản.",
+    "best": true
+   },
+   {
+    "text": "Trách dev chậm chạp.",
+    "feedback": "Dev không chậm, họ đang chờ chữ ký. Vấn đề nằm ở chỗ họ không được trao quyền tự quản.",
+    "best": false
+   }
+  ],
+  "bookSays": "Sự thích ứng trở nên khó khăn khi những người liên quan không được trao quyền tự quản.",
+  "source": {
+   "page": 5,
+   "quote": "Sự thích ứng trở nên khó khăn khi những người liên quan không được trao quyền tự quản."
+  }
+ },
+ {
+  "id": "s-values-092",
+  "type": "scenario",
+  "conceptId": "values",
+  "difficulty": 1,
+  "title": "Thấy bạn kẹt mà chỉ lo phần mình",
+  "situation": "Dev A xong phần của mình sớm trong khi dev B vướng ở việc import dữ liệu, nguy cơ trễ Sprint Goal. A nói: \"Phần của tôi xong rồi.\"",
+  "options": [
+   {
+    "text": "Đi làm việc khác của mình.",
+    "feedback": "Mục tiêu chung cần hỗ trợ nhau.",
+    "best": false
+   },
+   {
+    "text": "Báo sếp B chậm để B chịu trách nhiệm.",
+    "feedback": "Đổ lỗi cho B không giúp đạt Sprint Goal. Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau.",
+    "best": false
+   },
+   {
+    "text": "Chờ Sprint Review rồi bàn.",
+    "feedback": "Quá muộn. Đến Sprint Review thì Sprint Goal đã trễ rồi; giúp nhau phải diễn ra ngay trong Sprint.",
+    "best": false
+   },
+   {
+    "text": "Giúp B vì Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau.",
+    "feedback": "Đúng. Sách nói Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau; xong phần mình chưa phải là xong Sprint Goal.",
+    "best": true
+   }
+  ],
+  "bookSays": "Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau."
+  }
+ },
+ {
+  "id": "s-values-093",
+  "type": "scenario",
+  "conceptId": "values",
+  "difficulty": 2,
+  "title": "Giấu việc trễ",
+  "situation": "Dev biết bước import dữ liệu lương sẽ trễ nhưng sợ sếp mất lòng nên chưa báo. Bạn nghe được từ người khác.",
+  "options": [
+   {
+    "text": "Khuyến khích cởi mở về công việc và thách thức với cả bên liên quan.",
+    "feedback": "Đúng. Sách nói cởi mở là một giá trị của Scrum.",
+    "best": true
+   },
+   {
+    "text": "Đợi dev tự báo, bạn không nói.",
+    "feedback": "Cởi mở cần hành động chủ động.",
+    "best": false
+   },
+   {
+    "text": "Báo sếp sau lưng dev và nói dev giấu giếm.",
+    "feedback": "Không củng cố giá trị tôn trọng.",
+    "best": false
+   },
+   {
+    "text": "Âm thầm tự làm thay phần đó.",
+    "feedback": "Làm thay âm thầm thì việc trễ vẫn bị giấu. Cần cởi mở về công việc và thách thức.",
+    "best": false
+   }
+  ],
+  "bookSays": "Scrum Team và các bên liên quan cởi mở về công việc và các thách thức.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team và các bên liên quan cởi mở về công việc và các thách thức."
+  }
+ },
+ {
+  "id": "s-values-094",
+  "type": "scenario",
+  "conceptId": "values",
+  "difficulty": 2,
+  "title": "Nói thẳng chuyện khó",
+  "situation": "Dev senior mới nhận ra quy tắc tính lương hiện tại có lỗi nghiêm trọng, nhưng nói ra có thể làm trưởng phòng nhân sự mất mặt.",
+  "options": [
+   {
+    "text": "Im lặng để tránh xích mích.",
+    "feedback": "Chưa tốt: im lặng là né vấn đề khó; sách khuyến khích can đảm xử lý chúng.",
+    "best": false
+   },
+   {
+    "text": "Can đảm làm điều đúng đắn và xử lý vấn đề khó khăn: nói rõ lỗi và cùng tìm cách sửa.",
+    "feedback": "Đúng. Đó là giá trị Sự can đảm.",
+    "best": true
+   },
+   {
+    "text": "Sửa lén rồi không nói ai.",
+    "feedback": "Chưa tốt: sửa lén là thiếu cởi mở về công việc và thách thức, giá trị mà sách nêu.",
+    "best": false
+   },
+   {
+    "text": "Đợi người khác phát hiện.",
+    "feedback": "Chưa tốt: đợi người khác phát hiện là thiếu chủ động; Scrum Team can đảm xử lý vấn đề khó.",
+    "best": false
+   }
+  ],
+  "bookSays": "Các thành viên can đảm để làm điều đúng đắn, xử lý những vấn đề khó khăn.",
+  "source": {
+   "page": 5,
+   "quote": "Các thành viên trong Scrum Team can đảm để làm điều đúng đắn, xử lý những vấn đề khó khăn."
+  }
+ },
+ {
+  "id": "s-values-095",
+  "type": "scenario",
+  "conceptId": "values",
+  "difficulty": 3,
+  "title": "Chỉ đạo từng bước cho dev",
+  "situation": "Sếp đứng cạnh bảng và chỉ từng dòng code nên viết, coi dev như người chỉ làm theo. Dev senior thấy bị xem nhẹ.",
+  "options": [
+   {
+    "text": "Để sếp làm vì sếp trả lương.",
+    "feedback": "Không phù hợp giá trị tôn trọng.",
+    "best": false
+   },
+   {
+    "text": "Dev đối đầu công khai với sếp.",
+    "feedback": "Đối đầu công khai không xây được sự tôn trọng hai chiều. Nên nói thẳng nhưng tôn trọng về cách làm việc.",
+    "best": false
+   },
+   {
+    "text": "Nhắc rằng thành viên tôn trọng nhau như những cá nhân độc lập, đầy đủ năng lực và cũng được tôn trọng như vậy.",
+    "feedback": "Đúng. Đó là giá trị Sự tôn trọng.",
+    "best": true
+   },
+   {
+    "text": "Cho dev nghỉ việc.",
+    "feedback": "Quá tay. Vấn đề là cách làm việc thiếu tôn trọng, cần nói ra và sửa, không phải đẩy người đi.",
+    "best": false
+   }
+  ],
+  "bookSays": "Thành viên Scrum Team được tôn trọng như những cá nhân độc lập, đầy đủ năng lực.",
+  "source": {
+   "page": 5,
+   "quote": "Các thành viên trong Scrum Team tôn trọng lẫn nhau như những cá nhân độc lập, đầy đủ năng lực"
+  }
+ },
+ {
+  "id": "s-scrum-team-096",
+  "type": "scenario",
+  "conceptId": "scrum-team",
+  "difficulty": 2,
+  "title": "Sếp quyết ai làm gì",
+  "situation": "Sếp phân công: \"Anh A làm kho, em B làm báo cáo, tuần sau đổi.\" Dev senior thấy cách này không phù hợp với kỹ năng từng người.",
+  "options": [
+   {
+    "text": "Sếp tiếp tục phân công vì sếp hiểu công việc.",
+    "feedback": "Scrum Team tự quản.",
+    "best": false
+   },
+   {
+    "text": "Product Owner phân công từng người.",
+    "feedback": "Product Owner không giao việc cho từng Developer.",
+    "best": false
+   },
+   {
+    "text": "Scrum Master phân công.",
+    "feedback": "Scrum Master không phân công thay team.",
+    "best": false
+   },
+   {
+    "text": "Để Scrum Team tự quản: họ tự quyết định ai làm gì, khi nào và như thế nào.",
+    "feedback": "Đúng. Sách nói Scrum Team tự quản.",
+    "best": true
+   }
+  ],
+  "bookSays": "Scrum Team tự quản: tự quyết định ai làm gì, khi nào và như thế nào.",
+  "source": {
+   "page": 6,
+   "quote": "Họ cũng tự quản, nghĩa là họ tự quyết định ai làm gì, khi nào và như thế nào."
+  }
+ },
+ {
+  "id": "s-scrum-team-097",
+  "type": "scenario",
+  "conceptId": "scrum-team",
+  "difficulty": 2,
+  "title": "Chờ phòng khác kiểm thử",
+  "situation": "Cứ xong tính năng, team phải chờ một phòng khác kiểm thử rồi mới phát hành, Sprint nào cũng trễ.",
+  "options": [
+   {
+    "text": "Xây Scrum Team đa năng: các thành viên cộng lại có đủ kỹ năng tạo giá trị sau mỗi Sprint.",
+    "feedback": "Đúng. Sách nói Scrum Team có tính đa năng.",
+    "best": true
+   },
+   {
+    "text": "Tiếp tục chờ phòng khác, vì họ chuyên hơn.",
+    "feedback": "Cứ chờ phòng khác thì Sprint nào cũng trễ. Đa năng nghĩa là các thành viên cộng lại có đủ kỹ năng, kể cả kiểm thử.",
+    "best": false
+   },
+   {
+    "text": "Cắt kiểm thử cho kịp.",
+    "feedback": "Chất lượng không giảm sút.",
+    "best": false
+   },
+   {
+    "text": "Thuê thêm người nhưng vẫn giữ quy trình cũ.",
+    "feedback": "Cần đủ kỹ năng trong team.",
+    "best": false
+   }
+  ],
+  "bookSays": "Scrum Team có tính đa năng: các thành viên có tất cả kỹ năng cần thiết để tạo giá trị sau mỗi Sprint.",
+  "source": {
+   "page": 6,
+   "quote": "Scrum Team có tính đa năng, có nghĩa là các thành viên cộng lại sẽ có tất cả kỹ năng cần thiết để tạo nên giá trị sau mỗi Sprint."
+  }
+ },
+ {
+  "id": "s-scrum-team-098",
+  "type": "scenario",
+  "conceptId": "scrum-team",
+  "difficulty": 3,
+  "title": "Tách \"đội backend\" và \"đội báo cáo\"",
+  "situation": "Sếp muốn chia Scrum Team thành hai đội con, mỗi đội có trưởng nhóm riêng, báo cáo qua nhiều cấp.",
+  "options": [
+   {
+    "text": "Chia đội con cho dễ quản lý.",
+    "feedback": "Sách không có tổ chức con.",
+    "best": false
+   },
+   {
+    "text": "Giữ một Scrum Team: trong Scrum Team không có phân cấp hay tổ chức con.",
+    "feedback": "Đúng. Sách nói rõ không có phân cấp hay tổ chức con.",
+    "best": true
+   },
+   {
+    "text": "Đặt thêm trưởng nhóm cho mỗi mảng.",
+    "feedback": "Thêm trưởng nhóm là tạo phân cấp, trong khi sách nói Scrum Team không có phân cấp.",
+    "best": false
+   },
+   {
+    "text": "Cho Product Owner làm sếp của Developers.",
+    "feedback": "Product Owner không phải sếp của Developers; trong Scrum Team không có phân cấp.",
+    "best": false
+   }
+  ],
+  "bookSays": "Trong Scrum Team không có phân cấp hay tổ chức con.",
+  "source": {
+   "page": 6,
+   "quote": "Trong Scrum Team không có phân cấp hay tổ chức con."
+  }
+ },
+ {
+  "id": "s-changes-2020-099",
+  "type": "scenario",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "title": "Ba câu hỏi Daily Scrum",
+  "situation": "Dev senior mới vào từ công ty khác quen hỏi mỗi sáng ba câu: \"Hôm qua làm gì? Hôm nay làm gì? Có vướng gì?\" và nói đó là quy định của Scrum.",
+  "options": [
+   {
+    "text": "Đúng, ba câu hỏi là bắt buộc trong Scrum Guide 2020.",
+    "feedback": "Không đúng. Bản 2020 đã bỏ ba câu hỏi trong Daily Scrum để bớt tính quy tắc.",
+    "best": false
+   },
+   {
+    "text": "Cấm hoàn toàn họ dùng ba câu hỏi.",
+    "feedback": "Họ có thể chọn bất kỳ hình thức nào.",
+    "best": false
+   },
+   {
+    "text": "Nói rằng bản 2020 đã bỏ ba câu hỏi bắt buộc; Developers chọn hình thức miễn là tập trung vào Sprint Goal.",
+    "feedback": "Đúng. Sách 2020 bỏ ba câu hỏi trong Daily Scrum.",
+    "best": true
+   },
+   {
+    "text": "Cứ hỏi ba câu nhưng ghi lại chi tiết cho sếp.",
+    "feedback": "Daily Scrum dành cho Developers.",
+    "best": false
+   }
+  ],
+  "bookSays": "Bản 2020 bỏ ba câu hỏi trong Daily Scrum như một phần làm Hướng Dẫn bớt tính quy tắc.",
+  "source": {
+   "page": 15,
+   "quote": "Ví dụ như bỏ đi ba câu hỏi trong Daily Scrum"
+  }
+ },
+ {
+  "id": "s-changes-2020-100",
+  "type": "scenario",
+  "conceptId": "changes-2020",
+  "difficulty": 1,
+  "title": "Product Goal là mới?",
+  "situation": "Sếp từng đọc Scrum Guide 2017 hỏi: \"Product Goal có từ bao giờ?\"",
+  "options": [
+   {
+    "text": "Product Goal có từ 2017.",
+    "feedback": "Chưa tốt: Product Goal mới được giới thiệu trong bản 2020, bản 2017 chưa có.",
+    "best": false
+   },
+   {
+    "text": "Product Goal chỉ là slogan của ban giám đốc.",
+    "feedback": "Chưa tốt: Product Goal là mục tiêu cho Scrum Team hướng tới qua Product Backlog, không phải khẩu hiệu.",
+    "best": false
+   },
+   {
+    "text": "Product Goal thay thế Sprint Goal.",
+    "feedback": "Chưa tốt: Product Goal và Sprint Goal là hai thứ khác nhau và cùng tồn tại.",
+    "best": false
+   },
+   {
+    "text": "Product Goal được giới thiệu trong bản 2020 để hướng Scrum Team vào mục tiêu giá trị lớn hơn.",
+    "feedback": "Đúng. Đó là thay đổi theo sách.",
+    "best": true
+   }
+  ],
+  "bookSays": "Bản 2020 giới thiệu Product Goal để hướng Scrum Team vào mục tiêu giá trị lớn hơn.",
+  "source": {
+   "page": 15,
+   "quote": "Hướng Dẫn Scrum 2020 giới thiệu khái niệm Product Goal để hướng sự tập trung của Scrum Team vào mục tiêu giá trị lớn hơn."
+  }
+ },
+ {
+  "id": "s-changes-2020-101",
+  "type": "scenario",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "title": "Tự tổ chức hay tự quản?",
+  "situation": "Dev cũ nói: \"Development Team trước đây tự tổ chức, giờ chắc vẫn thế.\" Bạn muốn nói đúng theo bản 2020.",
+  "options": [
+   {
+    "text": "Bản 2020 nhấn mạnh Scrum Team là đội tự quản, tự chọn ra ai, làm thế nào và những gì cần thực hiện.",
+    "feedback": "Đúng. Đó là thay đổi theo sách.",
+    "best": true
+   },
+   {
+    "text": "Vẫn là Development Team tự tổ chức.",
+    "feedback": "Bản 2020 nói Scrum Team tự quản.",
+    "best": false
+   },
+   {
+    "text": "Tự tổ chức nghĩa là sếp quyết hết.",
+    "feedback": "Sai nghĩa. Tự tổ chức ở bản cũ là Development Team tự chọn ai và làm thế nào, không phải sếp quyết.",
+    "best": false
+   },
+   {
+    "text": "Hai khái niệm giống hệt nhau.",
+    "feedback": "Bản 2020 chủ ý nhấn mạnh tự quản.",
+    "best": false
+   }
+  ],
+  "bookSays": "Bản 2020 nhấn mạnh Scrum Team là đội tự quản, tự chọn ai, làm thế nào và những gì cần làm.",
+  "source": {
+   "page": 15,
+   "quote": "phiên bản 2020 nhấn mạnh Scrum Team là đội tự quản, tự chọn ra ai, làm thế nào và những gì cần thực hiện."
+  }
+ },
+ {
+  "id": "s-changes-2020-102",
+  "type": "scenario",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "title": "Đội PO và đội Dev",
+  "situation": "Công ty đang có \"đội yêu cầu\" (người của Product Owner) và \"đội dev\" tách biệt, hay nói kiểu \"bên họ, bên mình\".",
+  "options": [
+   {
+    "text": "Giữ hai đội vì dễ quản lý.",
+    "feedback": "Sách muốn bỏ cách làm \"us and them\".",
+    "best": false
+   },
+   {
+    "text": "Chuyển sang một Scrum Team tập trung vào một sản phẩm, với ba tập trách nhiệm: PO, SM và Developers.",
+    "feedback": "Đúng. Bản 2020 loại bỏ khái niệm đội con.",
+    "best": true
+   },
+   {
+    "text": "Thêm đội trung gian giữa hai bên.",
+    "feedback": "Thêm đội con là ngược chiều.",
+    "best": false
+   },
+   {
+    "text": "Cho Developers báo cáo cho PO.",
+    "feedback": "Chỉ có một Scrum Team, không có phân cấp; Developers không phải cấp dưới của PO.",
+    "best": false
+   }
+  ],
+  "bookSays": "Bản 2020 chỉ có một Scrum Team tập trung vào mục tiêu chung với ba tập trách nhiệm.",
+  "source": {
+   "page": 15,
+   "quote": "Chỉ có một Scrum Team tập trung vào mục tiêu chung với ba tập trách nhiệm: PO, SM và Developers."
+  }
+ },
+ {
+  "id": "s-purpose-103",
+  "type": "scenario",
+  "conceptId": "purpose",
+  "difficulty": 2,
+  "title": "Chỉ dùng Scrum một nửa",
+  "situation": "Sếp muốn: \"Giữ Sprint và Product Backlog, còn Daily Scrum, Sprint Review, Retrospective thì bỏ cho đỡ họp.\" Bạn có thấy ổn không?",
+  "options": [
+   {
+    "text": "Ổn, Scrum linh hoạt nên bỏ gì cũng được.",
+    "feedback": "Mỗi yếu tố phục vụ một mục đích.",
+    "best": false
+   },
+   {
+    "text": "Ổn, vì ít họp là hiệu quả hơn.",
+    "feedback": "Sách nói chính các sự kiện giúp giảm nhu cầu họp ngoài Scrum. Bỏ chúng thì mất cơ hội kiểm tra và thích ứng, che đậy vấn đề.",
+    "best": false
+   },
+   {
+    "text": "Cảnh báo: bỏ yếu tố hoặc không tuân thủ quy tắc sẽ che đậy vấn đề và hạn chế lợi ích của Scrum.",
+    "feedback": "Đúng. Sách nói điều này ở phần mục đích.",
+    "best": true
+   },
+   {
+    "text": "Chỉ bỏ tạm một Sprint rồi xem.",
+    "feedback": "Vẫn là bỏ yếu tố.",
+    "best": false
+   }
+  ],
+  "bookSays": "Thay đổi thiết kế, loại bỏ yếu tố hoặc không tuân thủ quy tắc sẽ che đậy vấn đề và hạn chế lợi ích của Scrum.",
+  "source": {
+   "page": 2,
+   "quote": "Thay đổi thiết kế hoặc ý tưởng cốt lõi của Scrum, loại bỏ các yếu tố hoặc không tuân thủ các quy tắc của Scrum sẽ che đậy các vấn đề và hạn chế lợi ích của Scrum"
+  }
+ },
+ {
+  "id": "s-definition-104",
+  "type": "scenario",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "title": "Scrum kết hợp với bảng sẵn có",
+  "situation": "Phòng IT công ty đã có bảng Kanban và quy trình duyệt riêng. Sếp hỏi: \"Dùng Scrum chung với chúng được không, hay chỉ dùng một phần Scrum?\"",
+  "options": [
+   {
+    "text": "Bỏ Scrum, chỉ giữ bảng cũ.",
+    "feedback": "Không cần bỏ Scrum. Scrum hoạt động tốt như một tập chứa cho các kỹ thuật và thực hành khác, kể cả bảng Kanban.",
+    "best": false
+   },
+   {
+    "text": "Một phần Scrum vẫn gọi là Scrum, miễn có tên.",
+    "feedback": "Sách nói không phải Scrum.",
+    "best": false
+   },
+   {
+    "text": "Dùng Scrum nhưng cấm mọi kỹ thuật khác.",
+    "feedback": "Sách cho phép các thực hành khác.",
+    "best": false
+   },
+   {
+    "text": "Được dùng các kỹ thuật khác bên trong Scrum, nhưng làm một vài phần của Scrum thì kết quả không phải là Scrum.",
+    "feedback": "Đúng. Sách nói Scrum hoạt động tốt như một tập chứa cho kỹ thuật, phương pháp và thực hành khác.",
+    "best": true
+   }
+  ],
+  "bookSays": "Thực hiện một vài phần của Scrum không phải là Scrum; Scrum chỉ tồn tại ở dạng toàn vẹn, là tập chứa cho các thực hành khác.",
+  "source": {
+   "page": 14,
+   "quote": "Scrum chỉ tồn tại dưới dạng toàn vẹn của nó và hoạt động tốt ở dạng một tập chứa cho các kỹ thuật, phương pháp và thực hành khác."
+  }
+ }
+]

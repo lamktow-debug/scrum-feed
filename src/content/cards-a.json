@@ -1,0 +1,752 @@
+[
+ {
+  "id": "c-purpose-001",
+  "type": "concept",
+  "conceptId": "purpose",
+  "difficulty": 1,
+  "title": "Scrum ra đời từ khi nào?",
+  "body": "Scrum được phát triển từ đầu những năm 1990. Bản Hướng Dẫn Scrum đầu tiên ra đời năm 2010, sau đó được cập nhật dần qua các bản nhỏ, thiết thực. Bản bạn đang học là bản tháng 11/2020.",
+  "source": {
+   "page": 2,
+   "quote": "Chúng tôi phát triển Scrum vào đầu những năm 1990. Chúng tôi đã viết phiên bản đầu tiên của Hướng Dẫn Scrum vào năm 2010"
+  },
+  "hook": "Vậy bỏ bớt vài phần của Scrum cho gọn thì sao?",
+  "nextId": "c-purpose-002"
+ },
+ {
+  "id": "c-purpose-002",
+  "type": "concept",
+  "conceptId": "purpose",
+  "difficulty": 2,
+  "title": "Cắt bớt Scrum là tự che mắt",
+  "body": "Mỗi yếu tố của Scrum phục vụ một mục đích cụ thể. Đổi ý tưởng cốt lõi, bỏ bớt yếu tố hay không theo quy tắc sẽ che đậy vấn đề, hạn chế lợi ích, thậm chí làm Scrum thành vô dụng.",
+  "source": {
+   "page": 2,
+   "quote": "loại bỏ các yếu tố hoặc không tuân thủ các quy tắc của Scrum sẽ che đậy các vấn đề và hạn chế lợi ích của Scrum, thậm chí có thể khiến nó trở nên vô dụng"
+  }
+ },
+ {
+  "id": "d-purpose-001",
+  "type": "didyouknow",
+  "conceptId": "purpose",
+  "difficulty": 1,
+  "title": "Developers không chỉ là dân code",
+  "body": "Sách dùng chữ \"developers\" để đơn giản hoá, không phải để loại trừ ai. Nhà phân tích, nhà nghiên cứu, nhà khoa học hay chuyên gia khác, ai thực hiện công việc thì đều được tính.",
+  "source": {
+   "page": 2,
+   "quote": "Chúng tôi sử dụng vai trò “developers” trong Scrum không phải để loại trừ mà để đơn giản hóa."
+  }
+ },
+ {
+  "id": "d-purpose-002",
+  "type": "didyouknow",
+  "conceptId": "purpose",
+  "difficulty": 1,
+  "title": "Scrum đã ra khỏi phần mềm",
+  "body": "Phát triển phần mềm là nguồn gốc của Scrum, nhưng sách vui mừng khi Scrum được dùng ở nhiều lĩnh vực có công việc phức tạp. Bạn không cần là dân IT mới hiểu và áp dụng được.",
+  "source": {
+   "page": 2,
+   "quote": "Chúng tôi vui mừng khi Scrum được áp dụng trong nhiều lĩnh vực có bản chất công việc phức tạp, vượt ngoài việc phát triển sản phẩm phần mềm, nguồn gốc của Scrum."
+  }
+ },
+ {
+  "id": "c-purpose-003",
+  "type": "concept",
+  "conceptId": "purpose",
+  "difficulty": 2,
+  "title": "Hướng Dẫn không dạy mọi chiến thuật",
+  "body": "Khuôn mẫu, quy trình phù hợp với Scrum có thể được nghĩ ra và áp dụng, nhưng sách không mô tả chúng vì chúng tuỳ ngữ cảnh và khác nhau nhiều. Những chiến thuật đó nằm ở tài liệu khác.",
+  "source": {
+   "page": 2,
+   "quote": "Mô tả về những mục đó nằm ngoài mục đích của Hướng dẫn Scrum vì nó mang tính ngữ cảnh và khác nhau nhiều giữa các cách sử dụng Scrum."
+  }
+ },
+ {
+  "id": "c-definition-001",
+  "type": "concept",
+  "conceptId": "definition",
+  "difficulty": 1,
+  "title": "Scrum là gì, trong một câu",
+  "body": "Scrum là một cơ cấu tổ chức công việc tinh gọn, giúp người, nhóm và tổ chức tạo ra giá trị bằng các giải pháp thích ứng trước vấn đề phức tạp. Nó là cái khung, không phải bộ chỉ dẫn chi tiết.",
+  "source": {
+   "page": 4,
+   "quote": "Scrum là một cơ cấu tổ chức công việc tinh gọn giúp mọi người, các nhóm và tổ chức tạo ra giá trị thông qua các giải pháp thích ứng trước các vấn đề phức tạp."
+  },
+  "hook": "Vậy Scrum chạy thế nào, tóm gọn trong mấy bước?",
+  "nextId": "c-definition-002"
+ },
+ {
+  "id": "c-definition-002",
+  "type": "concept",
+  "conceptId": "definition",
+  "difficulty": 1,
+  "title": "Scrum gói gọn trong 4 bước",
+  "body": "Product Owner sắp việc vào Product Backlog. Scrum Team chọn việc và làm ra một Increment trong một Sprint. Team cùng các bên liên quan nghiệm thu, điều chỉnh cho Sprint kế. Rồi lặp lại. Scrum Master nuôi dưỡng môi trường cho tất cả.",
+  "source": {
+   "page": 4,
+   "quote": "Scrum Team chọn ra và thực hiện các việc đó để tạo ra một Increment của giá trị qua một Sprint."
+  }
+ },
+ {
+  "id": "c-definition-003",
+  "type": "concept",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "title": "Thực nghiệm và tinh gọn",
+  "body": "Scrum dựa trên chủ nghĩa thực nghiệm và tư duy tinh gọn. Thực nghiệm: tri thức đến từ kinh nghiệm, quyết định dựa trên điều quan sát được. Tinh gọn: bớt thứ vô giá trị để tập trung vào cốt lõi.",
+  "source": {
+   "page": 4,
+   "quote": "Chủ nghĩa thực nghiệm khẳng định rằng tri thức đến từ kinh nghiệm và việc ra quyết định là dựa trên những gì quan sát được."
+  }
+ },
+ {
+  "id": "c-definition-004",
+  "type": "concept",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "title": "Lặp lại và tăng dần",
+  "body": "Scrum làm theo cách lặp lại, tăng dần để tối ưu khả năng dự đoán và kiểm soát rủi ro. Thay vì làm hết một lần rồi mới thấy kết quả, team làm từng phần, nhìn kết quả rồi đi tiếp.",
+  "source": {
+   "page": 4,
+   "quote": "Scrum sử dụng cách tiếp cận lặp lại, tăng dần để tối ưu hoá khả năng dự đoán và để kiểm soát rủi ro."
+  }
+ },
+ {
+  "id": "d-definition-001",
+  "type": "didyouknow",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "title": "Scrum cố tình để trống",
+  "body": "Scrum được để mở có chủ đích, chỉ định nghĩa phần cần thiết. Thay vì chỉ dẫn chi tiết, quy tắc của Scrum hướng dẫn các mối quan hệ và sự tương tác. Phần còn lại dựa vào trí tuệ tập thể của người dùng.",
+  "source": {
+   "page": 4,
+   "quote": "Cơ cấu tổ chức công việc Scrum được để mở một cách có chủ đích, chỉ định nghĩa những phần cần thiết để hiện thực học thuyết của Scrum."
+  }
+ },
+ {
+  "id": "c-transparency-001",
+  "type": "concept",
+  "conceptId": "transparency",
+  "difficulty": 1,
+  "title": "Trụ cột 1: Sự minh bạch",
+  "body": "Cách làm và công việc phải tường minh với cả người làm lẫn người nhận kết quả. Với ERP nội bộ, nghĩa là các phòng ban sẽ dùng hệ thống cũng thấy được team đang làm gì, tới đâu.",
+  "source": {
+   "page": 4,
+   "quote": "Cách thực hiện và công việc xuất hiện trong quá trình phải tường minh với những người thực hiện công việc cũng như với những người nhận kết quả."
+  },
+  "hook": "Vì sao minh bạch lại quan trọng đến thế?",
+  "nextId": "c-transparency-002"
+ },
+ {
+  "id": "c-transparency-002",
+  "type": "concept",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "title": "Minh bạch thấp, quyết định tệ",
+  "body": "Quyết định quan trọng trong Scrum dựa trên trạng thái của ba tạo phẩm chính thức. Nếu các tạo phẩm này kém minh bạch, quyết định sẽ giới hạn giá trị và làm tăng rủi ro.",
+  "source": {
+   "page": 5,
+   "quote": "Nếu các tạo phẩm này có sự minh bạch thấp sẽ dẫn đến những quyết định làm giới hạn giá trị và tăng rủi ro."
+  }
+ },
+ {
+  "id": "d-transparency-001",
+  "type": "didyouknow",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "title": "Minh bạch đi trước kiểm tra",
+  "body": "Sách nói thẳng: minh bạch là tiền đề của kiểm tra. Kiểm tra mà thiếu minh bạch thì sai lầm và phí phạm, vì bạn đang soi một bức tranh không đúng sự thật.",
+  "source": {
+   "page": 5,
+   "quote": "Sự minh bạch là tiền đề của Sự kiểm tra. Kiểm tra mà không có sự minh bạch thì sẽ là sai lầm và phí phạm."
+  }
+ },
+ {
+  "id": "c-transparency-003",
+  "type": "concept",
+  "conceptId": "transparency",
+  "difficulty": 2,
+  "title": "Ba trụ cột thực nghiệm",
+  "body": "Scrum có ba trụ cột thực nghiệm: sự minh bạch, sự kiểm tra và sự thích ứng. Các sự kiện của Scrum có tác dụng chính vì chúng hiện thực ba trụ cột này.",
+  "source": {
+   "page": 4,
+   "quote": "Những sự kiện này có tác dụng vì chúng hiện thực các trụ cột thực nghiệm của Scrum là sự minh bạch, sự kiểm tra và sự thích ứng."
+  }
+ },
+ {
+  "id": "c-inspection-001",
+  "type": "concept",
+  "conceptId": "inspection",
+  "difficulty": 1,
+  "title": "Trụ cột 2: Sự kiểm tra",
+  "body": "Tạo phẩm và tiến độ hướng tới mục tiêu đã thống nhất phải được kiểm tra thường xuyên, đều đặn, để sớm phát hiện sai khác không mong muốn và vấn đề tiềm ẩn.",
+  "source": {
+   "page": 5,
+   "quote": "Các tạo phẩm của Scrum và tiến độ công việc hướng tới những mục tiêu đã thống nhất phải được kiểm tra thường xuyên và đều đặn để phát hiện những sai khác không mong muốn"
+  },
+  "hook": "Vậy lấy gì để kiểm tra đều đặn mà không phải họp tuỳ hứng?",
+  "nextId": "c-inspection-002"
+ },
+ {
+  "id": "c-inspection-002",
+  "type": "concept",
+  "conceptId": "inspection",
+  "difficulty": 2,
+  "title": "Năm sự kiện tạo nhịp kiểm tra",
+  "body": "Để hỗ trợ kiểm tra, Scrum tạo sự nhịp nhàng qua năm sự kiện: Sprint, Sprint Planning, Daily Scrum, Sprint Review và Sprint Retrospective. Kiểm tra theo nhịp, không theo hứng.",
+  "source": {
+   "page": 5,
+   "quote": "Để hỗ trợ sự kiểm tra, Scrum cung cấp sự nhịp nhàng thông qua năm sự kiện của nó."
+  }
+ },
+ {
+  "id": "d-inspection-001",
+  "type": "didyouknow",
+  "conceptId": "inspection",
+  "difficulty": 2,
+  "title": "Kiểm tra là bước đệm cho thích ứng",
+  "body": "Sự kiểm tra là tiền đề cho sự thích ứng. Soi ra vấn đề mà không điều chỉnh gì thì sách gọi là vô nghĩa. Kiểm tra chỉ có giá trị khi dẫn tới hành động.",
+  "source": {
+   "page": 5,
+   "quote": "Sự kiểm tra là tiền đề cho sự thích ứng."
+  }
+ },
+ {
+  "id": "c-inspection-003",
+  "type": "concept",
+  "conceptId": "inspection",
+  "difficulty": 2,
+  "title": "Sự kiện sinh ra để thay đổi",
+  "body": "Các sự kiện Scrum không phải để báo cáo cho có. Sách nói chúng được thiết kế để kích thích sự thay đổi. Nếu họp xong lần nào kế hoạch cũng y nguyên, nên tự hỏi lại vì sao.",
+  "source": {
+   "page": 5,
+   "quote": "Các sự kiện của Scrum được thiết kế để kích thích sự thay đổi thích ứng."
+  }
+ },
+ {
+  "id": "d-inspection-002",
+  "type": "didyouknow",
+  "conceptId": "inspection",
+  "difficulty": 2,
+  "title": "Mỗi sự kiện là một cơ hội chính thức",
+  "body": "Mỗi sự kiện trong Scrum là một cơ hội chính thức để kiểm tra và thích ứng các tạo phẩm. Nghĩa là kiểm tra không phải việc làm khi rảnh, mà có chỗ đứng rõ ràng trong nhịp Sprint.",
+  "source": {
+   "page": 8,
+   "quote": "Mỗi sự kiện trong Scrum là một cơ hội chính thức để kiểm tra và thích ứng các tạo phẩm của Scrum."
+  }
+ },
+ {
+  "id": "c-adaptation-001",
+  "type": "concept",
+  "conceptId": "adaptation",
+  "difficulty": 1,
+  "title": "Trụ cột 3: Sự thích ứng",
+  "body": "Khi bất cứ khía cạnh nào của tiến trình đi chệch khỏi giới hạn cho phép, hoặc có thể khiến sản phẩm không được nghiệm thu, thì quy trình hoặc tài liệu đang dùng phải được điều chỉnh.",
+  "source": {
+   "page": 5,
+   "quote": "Nếu bất cứ khía cạnh nào của tiến trình đi chệch khỏi giới hạn cho phép hoặc có thể dẫn đến việc không nghiệm thu được sản phẩm thì quy trình hoặc tài liệu đang sử dụng phải được điều chỉnh."
+  },
+  "hook": "Điều chỉnh lúc nào thì hợp lý?",
+  "nextId": "c-adaptation-002"
+ },
+ {
+  "id": "c-adaptation-002",
+  "type": "concept",
+  "conceptId": "adaptation",
+  "difficulty": 1,
+  "title": "Càng sớm càng tốt",
+  "body": "Sự điều chỉnh phải diễn ra càng sớm càng tốt để giảm việc chệch hướng nghiêm trọng hơn. Thấy một chức năng ERP lệch yêu cầu từ tuần đầu thì sửa ngay, đừng đợi tới cuối mới xử lý.",
+  "source": {
+   "page": 5,
+   "quote": "Sự điều chỉnh phải được diễn ra càng sớm càng tốt để giảm thiểu việc chệch hướng nghiêm trọng hơn."
+  }
+ },
+ {
+  "id": "c-adaptation-003",
+  "type": "concept",
+  "conceptId": "adaptation",
+  "difficulty": 2,
+  "title": "Thích ứng cần quyền tự quản",
+  "body": "Sự thích ứng trở nên khó khi những người liên quan không được trao quyền tự quản. Nếu việc gì cũng phải chờ cấp trên duyệt, team khó điều chỉnh kịp lúc.",
+  "source": {
+   "page": 5,
+   "quote": "Sự thích ứng trở nên khó khăn khi những người liên quan không được trao quyền tự quản."
+  }
+ },
+ {
+  "id": "d-adaptation-001",
+  "type": "didyouknow",
+  "conceptId": "adaptation",
+  "difficulty": 2,
+  "title": "Phát hiện là thích ứng ngay",
+  "body": "Sách đòi hỏi Scrum Team phải thích ứng ngay khi phát hiện bất cứ điều gì từ quá trình kiểm tra. Thấy vấn đề rồi để đó thì coi như chưa kiểm tra.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team được đòi hỏi phải thích ứng ngay khi phát hiện bất cứ điều gì từ quá trình kiểm tra."
+  }
+ },
+ {
+  "id": "c-values-001",
+  "type": "concept",
+  "conceptId": "values",
+  "difficulty": 1,
+  "title": "Năm giá trị của Scrum",
+  "body": "Năm giá trị: Cam kết, Tập trung, Cởi mở, Tôn trọng, Can đảm. Dùng Scrum thành công phụ thuộc vào việc mọi người ngày càng thành thạo khi sống thể hiện năm giá trị này.",
+  "source": {
+   "page": 5,
+   "quote": "Sự cam kết, Sự tập trung, Sự cởi mở, Sự tôn trọng và Sự can đảm"
+  },
+  "hook": "Cam kết và Tập trung trông ra sao trong team?",
+  "nextId": "c-values-002"
+ },
+ {
+  "id": "c-values-002",
+  "type": "concept",
+  "conceptId": "values",
+  "difficulty": 2,
+  "title": "Cam kết và Tập trung",
+  "body": "Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau. Họ tập trung nhiều nhất vào công việc của Sprint để đạt tiến độ tốt nhất hướng tới các mục tiêu đó.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team cam kết đạt mục tiêu và hỗ trợ lẫn nhau. Họ tập trung nhiều nhất vào công việc của Sprint để đạt tiến độ tốt nhất hướng đến những mục tiêu này."
+  }
+ },
+ {
+  "id": "c-values-003",
+  "type": "concept",
+  "conceptId": "values",
+  "difficulty": 2,
+  "title": "Sự can đảm",
+  "body": "Thành viên Scrum Team can đảm làm điều đúng đắn và xử lý những vấn đề khó khăn, kể cả khi nói ra không dễ nghe.",
+  "source": {
+   "page": 5,
+   "quote": "Các thành viên trong Scrum Team can đảm để làm điều đúng đắn, xử lý những vấn đề khó khăn."
+  }
+ },
+ {
+  "id": "d-values-001",
+  "type": "didyouknow",
+  "conceptId": "values",
+  "difficulty": 2,
+  "title": "Cởi mở không chỉ trong team",
+  "body": "Giá trị Cởi mở áp dụng cho cả Scrum Team và các bên liên quan, về công việc lẫn thách thức. Với ERP nội bộ, các phòng ban dùng hệ thống cũng nên nói thật về khó khăn của mình.",
+  "source": {
+   "page": 5,
+   "quote": "Scrum Team và các bên liên quan cởi mở về công việc và các thách thức."
+  }
+ },
+ {
+  "id": "d-values-002",
+  "type": "didyouknow",
+  "conceptId": "values",
+  "difficulty": 3,
+  "title": "Giá trị phải được củng cố",
+  "body": "Mọi quyết định, bước đi và cách dùng Scrum phải củng cố năm giá trị, không được hạ thấp hay làm xói mòn chúng. Thành viên học và khám phá các giá trị qua chính sự kiện và tạo phẩm của Scrum.",
+  "source": {
+   "page": 5,
+   "quote": "Những quyết định, bước đi và cách thức Scrum được sử dụng phải củng cố những giá trị này chứ không hạ thấp hoặc làm xói mòn chúng."
+  }
+ },
+ {
+  "id": "c-scrum-team-001",
+  "type": "concept",
+  "conceptId": "scrum-team",
+  "difficulty": 1,
+  "title": "Scrum Team gồm ai?",
+  "body": "Một Scrum Master, một Product Owner và các Developers. Trong team không có phân cấp hay nhóm con. Tất cả cùng tập trung vào một mục tiêu: Product Goal.",
+  "source": {
+   "page": 6,
+   "quote": "Scrum Team bao gồm một Scrum Master, một Product Owner và các Developers. Trong Scrum Team không có phân cấp hay tổ chức con."
+  },
+  "hook": "Team nên đông cỡ nào là vừa?",
+  "nextId": "c-scrum-team-002"
+ },
+ {
+  "id": "c-scrum-team-002",
+  "type": "concept",
+  "conceptId": "scrum-team",
+  "difficulty": 1,
+  "title": "Thường 10 người hoặc ít hơn",
+  "body": "Scrum Team nhỏ vừa đủ để linh hoạt, lớn vừa đủ để làm xong việc có ý nghĩa trong một Sprint, thường là 10 người hoặc ít hơn. Đội nhỏ thường giao tiếp tốt và hiệu quả hơn.",
+  "source": {
+   "page": 6,
+   "quote": "Scrum Team nhỏ vừa phải để giữ sự linh hoạt và lớn vừa phải để có thể hoàn tất những công việc có ý nghĩa trong một Sprint, thường là 10 người hoặc ít hơn."
+  }
+ },
+ {
+  "id": "d-scrum-team-001",
+  "type": "didyouknow",
+  "conceptId": "scrum-team",
+  "difficulty": 2,
+  "title": "Team to thì tách, nhưng chung một sản phẩm",
+  "body": "Nếu Scrum Team quá lớn, họ nên nghĩ tới việc tái cấu trúc thành nhiều Scrum Team nhỏ hơn cùng tập trung vào một sản phẩm. Các team đó có thể dùng chung Product Goal, Product Backlog và Product Owner.",
+  "source": {
+   "page": 6,
+   "quote": "Từ đó họ có thể chia sẻ cùng một Product Goal, Product Backlog và Product Owner."
+  }
+ },
+ {
+  "id": "c-scrum-team-003",
+  "type": "concept",
+  "conceptId": "scrum-team",
+  "difficulty": 2,
+  "title": "Đa năng và tự quản",
+  "body": "Đa năng: cộng lại, các thành viên có đủ mọi kỹ năng để tạo ra giá trị mỗi Sprint. Tự quản: team tự quyết ai làm gì, khi nào và làm như thế nào.",
+  "source": {
+   "page": 6,
+   "quote": "Họ cũng tự quản, nghĩa là họ tự quyết định ai làm gì, khi nào và như thế nào."
+  }
+ },
+ {
+  "id": "d-scrum-team-002",
+  "type": "didyouknow",
+  "conceptId": "scrum-team",
+  "difficulty": 2,
+  "title": "Cả team chịu trách nhiệm Increment",
+  "body": "Không riêng Developers: toàn bộ Scrum Team chịu trách nhiệm tạo ra một Increment có giá trị, sử dụng được sau mỗi Sprint. Team còn lo cả cộng tác với bên liên quan, bảo trì, vận hành, thử nghiệm.",
+  "source": {
+   "page": 6,
+   "quote": "Toàn bộ Scrum Team chịu trách nhiệm tạo ra một Increment có giá trị, sử dụng được sau mỗi Sprint."
+  }
+ },
+ {
+  "id": "c-developers-001",
+  "type": "concept",
+  "conceptId": "developers",
+  "difficulty": 1,
+  "title": "Developers là ai?",
+  "body": "Developers là những người trong Scrum Team cam kết tạo ra mọi thành phần của một Increment khả dụng sau mỗi Sprint. Kỹ năng họ cần thường khá rộng và tuỳ lĩnh vực công việc.",
+  "source": {
+   "page": 6,
+   "quote": "Developers là những cá nhân trong Scrum Team cam kết tạo ra mọi thành phần của một Increment khả dụng sau mỗi Sprint."
+  },
+  "hook": "Vậy Developers luôn phải chịu trách nhiệm những gì?",
+  "nextId": "c-developers-002"
+ },
+ {
+  "id": "c-developers-002",
+  "type": "concept",
+  "conceptId": "developers",
+  "difficulty": 2,
+  "title": "Bốn trách nhiệm của Developers",
+  "body": "Developers luôn chịu trách nhiệm: tạo Sprint Backlog; nâng chất lượng bằng việc tuân thủ Định Nghĩa về Sự Hoàn Tất (DoD); thích ứng kế hoạch hằng ngày để hoàn tất Sprint Goal; và chịu trách nhiệm với nhau như người chuyên nghiệp.",
+  "source": {
+   "page": 6,
+   "quote": "Tạo ra kế hoạch cho Sprint, gọi là Sprint Backlog;"
+  }
+ },
+ {
+  "id": "d-developers-001",
+  "type": "didyouknow",
+  "conceptId": "developers",
+  "difficulty": 2,
+  "title": "Kế hoạch làm việc do Developers lập",
+  "body": "Ở Sprint Planning, với mỗi hạng mục đã chọn, chính Developers lập kế hoạch công việc để tạo ra Increment thoả Định Nghĩa về Sự Hoàn Tất (DoD). Kế hoạch đó là của họ.",
+  "source": {
+   "page": 9,
+   "quote": "Đối với mỗi hạng mục đã chọn từ Product Backlog, các Developers lập kế hoạch làm việc cần thiết để tạo nên Increment thoả Định Nghĩa về Sự Hoàn Tất."
+  }
+ },
+ {
+  "id": "c-developers-003",
+  "type": "concept",
+  "conceptId": "developers",
+  "difficulty": 2,
+  "title": "Chất lượng gắn với DoD",
+  "body": "Developers nâng cao chất lượng bằng việc tuân thủ Định Nghĩa về Sự Hoàn Tất (DoD). Nói cách khác, \"xong\" phải đạt chuẩn chung đã thống nhất, không phải xong theo cảm giác.",
+  "source": {
+   "page": 6,
+   "quote": "Nâng cao chất lượng bằng việc tuân thủ Định Nghĩa về Sự Hoàn Tất;"
+  }
+ },
+ {
+  "id": "d-developers-002",
+  "type": "didyouknow",
+  "conceptId": "developers",
+  "difficulty": 2,
+  "title": "Kế hoạch đổi hằng ngày là bình thường",
+  "body": "Developers chịu trách nhiệm thay đổi để thích ứng kế hoạch hằng ngày nhằm hoàn tất Sprint Goal. Kế hoạch thay đổi không phải dấu hiệu thất bại, đó chính là việc của họ.",
+  "source": {
+   "page": 6,
+   "quote": "Thay đổi để thích ứng kế hoạch hằng ngày nhằm hoàn tất Sprint Goal"
+  }
+ },
+ {
+  "id": "c-developers-004",
+  "type": "concept",
+  "conceptId": "developers",
+  "difficulty": 1,
+  "title": "Chịu trách nhiệm với nhau",
+  "body": "Trách nhiệm cuối trong danh sách của Developers: chịu trách nhiệm với nhau như những người chuyên nghiệp. Họ giữ lời với chính đồng đội của mình.",
+  "source": {
+   "page": 6,
+   "quote": "Chịu trách nhiệm với nhau như những người chuyên nghiệp."
+  }
+ },
+ {
+  "id": "c-product-owner-001",
+  "type": "concept",
+  "conceptId": "product-owner",
+  "difficulty": 1,
+  "title": "Product Owner tối đa hoá giá trị",
+  "body": "Product Owner chịu trách nhiệm tối đa hoá giá trị của thành phẩm từ công việc của Scrum Team. Làm cụ thể thế nào thì tuỳ từng tổ chức, từng team và từng người.",
+  "source": {
+   "page": 6,
+   "quote": "Product Owner chịu trách nhiệm tối đa hoá giá trị của thành phẩm từ kết quả làm việc của Scrum Team."
+  },
+  "hook": "Vậy quản lý Product Backlog gồm những việc gì?",
+  "nextId": "c-product-owner-002"
+ },
+ {
+  "id": "c-product-owner-002",
+  "type": "concept",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "title": "Product Owner quản lý Product Backlog",
+  "body": "Product Owner phát triển và truyền đạt Product Goal; tạo và truyền đạt rõ các hạng mục; sắp thứ tự chúng; và bảo đảm Product Backlog minh bạch, rõ ràng, dễ hiểu.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner cũng chịu trách nhiệm quản lý Product Backlog một cách hiệu quả, bao gồm:"
+  }
+ },
+ {
+  "id": "d-product-owner-001",
+  "type": "didyouknow",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "title": "Uỷ quyền được, đổ trách nhiệm thì không",
+  "body": "Product Owner có thể tự làm các việc với Product Backlog hoặc uỷ quyền cho người khác. Nhưng dù uỷ quyền, Product Owner vẫn là người chịu trách nhiệm.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner có thể thực hiện các công việc trên hoặc uỷ quyền cho những người khác. Cho dù vậy, Product Owner vẫn là người chịu trách nhiệm."
+  }
+ },
+ {
+  "id": "c-product-owner-003",
+  "type": "concept",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "title": "Một người, không phải hội đồng",
+  "body": "Product Owner là một người, không phải một hội đồng. Họ có thể đại diện nhu cầu của nhiều bên liên quan. Muốn đổi Product Backlog, hãy thuyết phục Product Owner.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner là một người, không phải một hội đồng."
+  },
+  "hook": "Muốn Product Owner thành công thì phía tổ chức cần làm gì?",
+  "nextId": "d-product-owner-002"
+ },
+ {
+  "id": "d-product-owner-002",
+  "type": "didyouknow",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "title": "Cả tổ chức phải tôn trọng quyết định của PO",
+  "body": "Để Product Owner thành công, toàn bộ tổ chức phải tôn trọng quyết định của họ. Quyết định đó thể hiện qua nội dung, thứ tự Product Backlog và Increment được kiểm định ở Sprint Review.",
+  "source": {
+   "page": 7,
+   "quote": "Để Product Owners thành công, toàn bộ tổ chức phải tôn trọng quyết định của họ."
+  }
+ },
+ {
+  "id": "c-scrum-master-001",
+  "type": "concept",
+  "conceptId": "scrum-master",
+  "difficulty": 1,
+  "title": "Scrum Master làm gì?",
+  "body": "Scrum Master chịu trách nhiệm triển khai Scrum đúng như Hướng Dẫn, bằng cách giúp mọi người hiểu lý thuyết và thực hành Scrum, cả trong Scrum Team lẫn toàn tổ chức.",
+  "source": {
+   "page": 7,
+   "quote": "Scrum Master chịu trách nhiệm triển khai Scrum như định nghĩa trong Hướng Dẫn Scrum."
+  },
+  "hook": "Ngoài ra Scrum Master còn chịu trách nhiệm điều gì nữa?",
+  "nextId": "c-scrum-master-002"
+ },
+ {
+  "id": "c-scrum-master-002",
+  "type": "concept",
+  "conceptId": "scrum-master",
+  "difficulty": 2,
+  "title": "Chịu trách nhiệm về hiệu quả của team",
+  "body": "Scrum Master chịu trách nhiệm về sự hiệu quả của Scrum Team. Cách làm: giúp team có khả năng tự cải tiến những thực hành trong Scrum.",
+  "source": {
+   "page": 7,
+   "quote": "Scrum Master chịu trách nhiệm về sự hiệu quả của Scrum Team."
+  }
+ },
+ {
+  "id": "d-scrum-master-001",
+  "type": "didyouknow",
+  "conceptId": "scrum-master",
+  "difficulty": 2,
+  "title": "Scrum Master phục vụ ba nơi",
+  "body": "Sách liệt kê Scrum Master phục vụ ba đối tượng: Scrum Team, Product Owner và tổ chức. Không chỉ lo trong đội mình.",
+  "source": {
+   "page": 7,
+   "quote": "Scrum Master phục vụ Scrum Team theo nhiều cách, bao gồm:"
+  },
+  "hook": "Với Scrum Team, Scrum Master giúp cụ thể những gì?",
+  "nextId": "c-scrum-master-003"
+ },
+ {
+  "id": "c-scrum-master-003",
+  "type": "concept",
+  "conceptId": "scrum-master",
+  "difficulty": 2,
+  "title": "Scrum Master phục vụ Scrum Team",
+  "body": "Hướng dẫn thành viên tự quản và đa năng; giúp team tập trung tạo Increment giá trị cao thoả Định Nghĩa về Sự Hoàn Tất (DoD); kích hoạt việc tháo gỡ cản trở; đảm bảo các sự kiện diễn ra tích cực, hiệu quả, đúng thời lượng.",
+  "source": {
+   "page": 7,
+   "quote": "Kích hoạt việc tháo gỡ những cản trở đến tiến độ của Scrum Team"
+  }
+ },
+ {
+  "id": "d-scrum-master-002",
+  "type": "didyouknow",
+  "conceptId": "scrum-master",
+  "difficulty": 3,
+  "title": "Phá rào cản giữa các bên",
+  "body": "Với tổ chức, Scrum Master khởi xướng và huấn luyện việc áp dụng Scrum, giúp mọi người hiểu cách tiếp cận thực nghiệm, và tháo gỡ rào cản giữa các bên liên quan với các Scrum Team.",
+  "source": {
+   "page": 8,
+   "quote": "Tháo gỡ những rào cản giữa các bên liên quan và các Scrum Teams."
+  }
+ },
+ {
+  "id": "c-events-general-001",
+  "type": "concept",
+  "conceptId": "events-general",
+  "difficulty": 1,
+  "title": "Sprint chứa mọi sự kiện",
+  "body": "Sprint là sự kiện chứa tất cả sự kiện khác. Bốn sự kiện chính thức (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective) nằm trong Sprint, nên tính cả Sprint là năm sự kiện.",
+  "source": {
+   "page": 4,
+   "quote": "Scrum bao gồm bốn sự kiện chính thức để thực hiện kiểm tra và thích ứng trong một sự kiện chứa chúng, đó là Sprint."
+  },
+  "hook": "Bỏ qua một sự kiện thì mất gì?",
+  "nextId": "c-events-general-002"
+ },
+ {
+  "id": "c-events-general-002",
+  "type": "concept",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "title": "Bỏ sự kiện là mất cơ hội",
+  "body": "Mỗi sự kiện là cơ hội chính thức để kiểm tra và thích ứng các tạo phẩm. Không thực hiện được sự kiện nào như quy định thì mất luôn cơ hội kiểm tra và thích ứng đó.",
+  "source": {
+   "page": 8,
+   "quote": "Việc không thực hiện được bất cứ sự kiện nào như quy định ở đây sẽ làm mất cơ hội kiểm tra và thích ứng."
+  }
+ },
+ {
+  "id": "c-events-general-003",
+  "type": "concept",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "title": "Sự kiện để tạo minh bạch",
+  "body": "Các sự kiện được thiết kế cụ thể nhằm tạo ra sự minh bạch cần thiết. Đến hẹn gặp nhau, mọi người cùng nhìn vào một bức tranh chung về công việc.",
+  "source": {
+   "page": 8,
+   "quote": "Các sự kiện này được thiết kế một cách cụ thể nhằm tạo ra sự minh bạch cần thiết."
+  }
+ },
+ {
+  "id": "d-events-general-001",
+  "type": "didyouknow",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "title": "Sự kiện giúp bớt họp",
+  "body": "Nghe ngược đời nhưng sách nói các sự kiện tạo ra sự điều tiết và giảm nhu cầu tổ chức các cuộc họp không được định ra trong Scrum. Họp đúng nhịp thì đỡ họp lặt vặt.",
+  "source": {
+   "page": 8,
+   "quote": "Các sự kiện được sử dụng trong Scrum để tạo ra sự điều tiết và để giảm thiểu nhu cầu tổ chức các cuộc họp không được định ra trong Scrum."
+  }
+ },
+ {
+  "id": "d-events-general-002",
+  "type": "didyouknow",
+  "conceptId": "events-general",
+  "difficulty": 1,
+  "title": "Cố định giờ và chỗ",
+  "body": "Tốt nhất, mọi sự kiện nên tổ chức vào giờ và địa điểm cố định để giảm sự phức tạp. Ai cũng biết lúc nào, ở đâu, khỏi phải hẹn lại mỗi lần.",
+  "source": {
+   "page": 8,
+   "quote": "Tốt nhất, tất cả các sự kiện nên được tổ chức vào thời gian và địa điểm cố định để giảm sự phức tạp."
+  }
+ },
+ {
+  "id": "c-sprint-001",
+  "type": "concept",
+  "conceptId": "sprint",
+  "difficulty": 1,
+  "title": "Sprint là nhịp tim của Scrum",
+  "body": "Sprint là nhịp tim của Scrum, nơi ý tưởng được biến thành giá trị. Mỗi Sprint có độ dài nhất định, một tháng hoặc ngắn hơn, để tạo sự nhất quán.",
+  "source": {
+   "page": 8,
+   "quote": "Các Sprints đóng vai trò như nhịp tim đối với Scrum, trong đó, các ý tưởng được biến thành giá trị."
+  },
+  "hook": "Hết Sprint này thì nghỉ bao lâu mới sang Sprint sau?",
+  "nextId": "d-sprint-001"
+ },
+ {
+  "id": "d-sprint-001",
+  "type": "didyouknow",
+  "conceptId": "sprint",
+  "difficulty": 1,
+  "title": "Không có khoảng nghỉ giữa các Sprint",
+  "body": "Một Sprint mới bắt đầu ngay sau khi Sprint trước kết thúc. Mọi công việc cần thiết để đạt Product Goal, kể cả các sự kiện, đều diễn ra bên trong các Sprint.",
+  "source": {
+   "page": 8,
+   "quote": "Một Sprint mới sẽ bắt đầu ngay sau khi Sprint trước kết thúc."
+  }
+ },
+ {
+  "id": "c-sprint-002",
+  "type": "concept",
+  "conceptId": "sprint",
+  "difficulty": 2,
+  "title": "Luật chơi trong Sprint",
+  "body": "Trong Sprint: không thay đổi gì làm tổn hại Sprint Goal; chất lượng không giảm; Product Backlog được tinh chỉnh khi cần; phạm vi có thể làm rõ và thảo luận lại với Product Owner khi có thêm thông tin.",
+  "source": {
+   "page": 8,
+   "quote": "Không được thực hiện những thay đổi có thể làm tổn hại đến Sprint Goal;"
+  },
+  "hook": "Vì sao không nên làm Sprint quá dài?",
+  "nextId": "c-sprint-003"
+ },
+ {
+  "id": "c-sprint-003",
+  "type": "concept",
+  "conceptId": "sprint",
+  "difficulty": 2,
+  "title": "Sprint dài thì rủi ro",
+  "body": "Sprint đảm bảo kiểm tra và thích ứng tiến độ hướng tới Product Goal ít nhất mỗi tháng một lần. Sprint quá dài thì Sprint Goal dễ không còn phù hợp, sự phức tạp có thể xuất hiện và rủi ro tăng.",
+  "source": {
+   "page": 8,
+   "quote": "Nếu Sprint quá dài, Sprint Goal dễ trở nên không phù hợp, sự phức tạp có thể xuất hiện và rủi ro tăng lên."
+  }
+ },
+ {
+  "id": "d-sprint-002",
+  "type": "didyouknow",
+  "conceptId": "sprint",
+  "difficulty": 2,
+  "title": "Mỗi Sprint là một dự án ngắn",
+  "body": "Sách nói mỗi Sprint có thể xem như một dự án ngắn. Sprint ngắn hơn tạo thêm chu kỳ học hỏi và giới hạn rủi ro về chi phí, công sức vào một khung thời lượng nhỏ hơn.",
+  "source": {
+   "page": 9,
+   "quote": "Mỗi Sprint có thể được xem như một dự án ngắn."
+  }
+ },
+ {
+  "id": "c-sprint-004",
+  "type": "concept",
+  "conceptId": "sprint",
+  "difficulty": 3,
+  "title": "Biểu đồ không thay được thực nghiệm",
+  "body": "Burn-downs, burn-ups hay cumulative flows giúp dự báo tiến độ, nhưng không thay thế chủ nghĩa thực nghiệm. Trong môi trường phức tạp, chỉ có thể dùng những gì đã xảy ra để quyết định cho tương lai.",
+  "source": {
+   "page": 9,
+   "quote": "Trong những môi trường phức tạp, không thể biết trước điều gì sẽ xảy ra. Chỉ có thể sử dụng những gì đã xảy ra để ra quyết định cho tương lai."
+  }
+ }
+]

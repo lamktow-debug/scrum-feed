@@ -1,0 +1,386 @@
+[
+ {
+  "id": "m-scrum-master-001",
+  "type": "myth",
+  "conceptId": "scrum-master",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Scrum Master là sếp của team, giao việc và đốc thúc mọi người.",
+  "truth": "Sự thật theo sách: Scrum Master là nhà lãnh đạo thực thụ, và họ lãnh đạo bằng cách phục vụ Scrum Team và tổ chức.",
+  "source": {
+   "page": 7,
+   "quote": "Những Scrum Masters là những nhà lãnh đạo thực thụ, họ phục vụ cho Scrum Team và cho tổ chức."
+  }
+ },
+ {
+  "id": "m-scrum-master-002",
+  "type": "myth",
+  "conceptId": "scrum-master",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Scrum Master chỉ là người đặt lịch họp và ghi biên bản.",
+  "truth": "Sự thật theo sách: Scrum Master chịu trách nhiệm về sự hiệu quả của Scrum Team, bằng cách giúp team cải tiến cách làm trong Scrum.",
+  "source": {
+   "page": 7,
+   "quote": "Scrum Master chịu trách nhiệm về sự hiệu quả của Scrum Team. Họ làm việc đó bằng cách làm cho Scrum Team có khả năng cải tiến những thực hành trong cơ cấu tổ chức công việc Scrum."
+  }
+ },
+ {
+  "id": "m-scrum-master-003",
+  "type": "myth",
+  "conceptId": "scrum-master",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Scrum Master chỉ lo cho đội làm việc, chuyện của cả công ty thì không liên quan.",
+  "truth": "Sự thật theo sách: Scrum Master còn phục vụ tổ chức: khởi xướng, huấn luyện, hướng dẫn tổ chức áp dụng Scrum và tháo gỡ rào cản giữa các bên.",
+  "source": {
+   "page": 8,
+   "quote": "Khởi xướng, huấn luyện và hướng dẫn tổ chức trong quá trình áp dụng Scrum"
+  }
+ },
+ {
+  "id": "m-product-owner-001",
+  "type": "myth",
+  "conceptId": "product-owner",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Product Owner có thể là một hội đồng gồm trưởng các phòng ban.",
+  "truth": "Sự thật theo sách: Product Owner là một người. Người đó có thể đại diện cho nhu cầu của nhiều bên liên quan trong Product Backlog.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner là một người, không phải một hội đồng."
+  }
+ },
+ {
+  "id": "m-product-owner-002",
+  "type": "myth",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Product Owner giao việc viết Product Backlog cho người khác là hết trách nhiệm.",
+  "truth": "Sự thật theo sách: Product Owner có thể uỷ quyền việc quản lý Product Backlog cho người khác, nhưng vẫn là người chịu trách nhiệm.",
+  "source": {
+   "page": 7,
+   "quote": "Product Owner có thể thực hiện các công việc trên hoặc uỷ quyền cho những người khác. Cho dù vậy, Product Owner vẫn là người chịu trách nhiệm."
+  }
+ },
+ {
+  "id": "m-product-owner-003",
+  "type": "myth",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Sếp lớn có thể tự ý đảo thứ tự việc của team, bỏ qua Product Owner.",
+  "truth": "Sự thật theo sách: Để Product Owner thành công, toàn bộ tổ chức phải tôn trọng quyết định của họ, thể hiện qua nội dung và thứ tự Product Backlog.",
+  "source": {
+   "page": 7,
+   "quote": "Để Product Owners thành công, toàn bộ tổ chức phải tôn trọng quyết định của họ."
+  }
+ },
+ {
+  "id": "m-product-owner-004",
+  "type": "myth",
+  "conceptId": "product-owner",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Phòng ban nào cần tính năng gì cứ nhắn thẳng cho Developers làm.",
+  "truth": "Sự thật theo sách: Ai muốn thay đổi Product Backlog thì làm việc đó thông qua việc thuyết phục Product Owner.",
+  "source": {
+   "page": 7,
+   "quote": "Những nhu cầu thay đổi Product Backlog có thể được thực hiện thông qua việc thuyết phục Product Owner."
+  }
+ },
+ {
+  "id": "m-daily-scrum-001",
+  "type": "myth",
+  "conceptId": "daily-scrum",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Daily Scrum là buổi từng người báo cáo tiến độ cho quản lý.",
+  "truth": "Sự thật theo sách: Daily Scrum là sự kiện 15 phút dành cho Developers, để họ kiểm tra tiến độ hướng tới Sprint Goal và điều chỉnh kế hoạch.",
+  "source": {
+   "page": 10,
+   "quote": "Daily Scrum là sự kiện 15‐phút dành cho các Developers của Scrum Team."
+  }
+ },
+ {
+  "id": "m-daily-scrum-002",
+  "type": "myth",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Daily Scrum bắt buộc mỗi người trả lời đúng ba câu hỏi.",
+  "truth": "Sự thật theo sách: Developers được chọn bất kỳ hình thức nào, miễn là tập trung vào tiến độ Sprint Goal và ra kế hoạch cho ngày tiếp theo.",
+  "source": {
+   "page": 10,
+   "quote": "Các Developers có thể chọn bất kỳ hình thức hay kỹ thuật nào họ muốn, miễn là Daily Scrum tập trung vào tiến độ hoàn tất Sprint Goal"
+  }
+ },
+ {
+  "id": "m-daily-scrum-003",
+  "type": "myth",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Chỉ được đổi kế hoạch trong Daily Scrum, ngoài giờ đó thì phải chờ hôm sau.",
+  "truth": "Sự thật theo sách: Daily Scrum không phải cơ hội duy nhất. Developers thường gặp nhau trong ngày để điều chỉnh kế hoạch.",
+  "source": {
+   "page": 10,
+   "quote": "Daily Scrum không phải là cơ hội duy nhất Developers được phép điều chỉnh kế hoạch."
+  }
+ },
+ {
+  "id": "m-sprint-review-001",
+  "type": "myth",
+  "conceptId": "sprint-review",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Sprint Review chỉ là buổi demo cho sếp xem.",
+  "truth": "Sự thật theo sách: Sprint Review là một buổi làm việc: Scrum Team và các bên liên quan cùng xem kết quả và quyết định việc cần làm tiếp.",
+  "source": {
+   "page": 10,
+   "quote": "Sprint Review là một buổi làm việc và Scrum Team nên tránh hạn chế nó thành một buổi trình bày."
+  }
+ },
+ {
+  "id": "m-increment-001",
+  "type": "myth",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Phải chờ đến Sprint Review mới được đưa tính năng cho người dùng.",
+  "truth": "Sự thật theo sách: Increment có thể được chuyển giao cho các bên liên quan trước khi Sprint kết thúc. Sprint Review không phải chốt chặn phát hành.",
+  "source": {
+   "page": 13,
+   "quote": "Sprint Review không bao giờ được xem như một chốt chặn của việc phát hành giá trị."
+  }
+ },
+ {
+  "id": "m-increment-002",
+  "type": "myth",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Mỗi Sprint chỉ được tạo ra đúng một Increment.",
+  "truth": "Sự thật theo sách: Trong một Sprint có thể tạo ra nhiều Increment.",
+  "source": {
+   "page": 13,
+   "quote": "Nhiều Increments có thể được tạo ra trong một Sprint."
+  }
+ },
+ {
+  "id": "m-purpose-001",
+  "type": "myth",
+  "conceptId": "purpose",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Scrum chỉ dùng được cho làm phần mềm.",
+  "truth": "Sự thật theo sách: Scrum bắt nguồn từ phần mềm nhưng được áp dụng trong nhiều lĩnh vực có công việc phức tạp.",
+  "source": {
+   "page": 2,
+   "quote": "Chúng tôi vui mừng khi Scrum được áp dụng trong nhiều lĩnh vực có bản chất công việc phức tạp, vượt ngoài việc phát triển sản phẩm phần mềm"
+  }
+ },
+ {
+  "id": "m-purpose-002",
+  "type": "myth",
+  "conceptId": "purpose",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: \"Developers\" chỉ là lập trình viên, người làm nghiệp vụ không tính.",
+  "truth": "Sự thật theo sách: Từ \"developers\" được dùng để đơn giản hoá, không phải để loại trừ. Ai hưởng giá trị từ Scrum thì vai trò đó được bao gồm.",
+  "source": {
+   "page": 2,
+   "quote": "Chúng tôi sử dụng vai trò “developers” trong Scrum không phải để loại trừ mà để đơn giản hóa."
+  }
+ },
+ {
+  "id": "m-events-general-001",
+  "type": "myth",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Bỏ bớt một sự kiện cho đỡ họp cũng không sao.",
+  "truth": "Sự thật theo sách: Bỏ hoặc không làm đúng quy định bất kỳ sự kiện nào cũng làm mất cơ hội kiểm tra và thích ứng.",
+  "source": {
+   "page": 8,
+   "quote": "Việc không thực hiện được bất cứ sự kiện nào như quy định ở đây sẽ làm mất cơ hội kiểm tra và thích ứng."
+  }
+ },
+ {
+  "id": "m-events-general-002",
+  "type": "myth",
+  "conceptId": "events-general",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Làm Scrum là họp nhiều hơn.",
+  "truth": "Sự thật theo sách: Các sự kiện của Scrum tạo nhịp điều tiết và giúp giảm các cuộc họp nằm ngoài Scrum.",
+  "source": {
+   "page": 8,
+   "quote": "Các sự kiện được sử dụng trong Scrum để tạo ra sự điều tiết và để giảm thiểu nhu cầu tổ chức các cuộc họp không được định ra trong Scrum."
+  }
+ },
+ {
+  "id": "m-definition-001",
+  "type": "myth",
+  "conceptId": "definition",
+  "difficulty": 3,
+  "myth": "Hiểu lầm: Làm một phần Scrum, chỗ nào hợp thì lấy, vẫn gọi là Scrum.",
+  "truth": "Sự thật theo sách: Làm vài phần của Scrum là có thể, nhưng kết quả không phải là Scrum. Scrum chỉ tồn tại ở dạng toàn vẹn.",
+  "source": {
+   "page": 14,
+   "quote": "Tuy việc thực hiện một vài phần của Scrum là có thể có, kết quả của việc đó không phải là Scrum."
+  }
+ },
+ {
+  "id": "m-definition-002",
+  "type": "myth",
+  "conceptId": "definition",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Scrum là quy trình chi tiết, cứ làm đúng từng bước là xong.",
+  "truth": "Sự thật theo sách: Scrum được để mở có chủ đích. Thay vì chỉ dẫn chi tiết, các quy tắc của Scrum hướng dẫn mối quan hệ và tương tác.",
+  "source": {
+   "page": 4,
+   "quote": "Thay vì cung cấp cho người sử dụng những chỉ dẫn chi tiết, các quy tắc của Scrum hướng dẫn các mối quan hệ và sự tương tác."
+  }
+ },
+ {
+  "id": "m-sprint-goal-001",
+  "type": "myth",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Giữa Sprint muốn đổi Sprint Goal lúc nào cũng được.",
+  "truth": "Sự thật theo sách: Trong Sprint không được thực hiện thay đổi làm tổn hại Sprint Goal. Nếu Sprint Goal lỗi thời thì Product Owner có thể huỷ Sprint.",
+  "source": {
+   "page": 8,
+   "quote": "Không được thực hiện những thay đổi có thể làm tổn hại đến Sprint Goal;"
+  }
+ },
+ {
+  "id": "m-sprint-goal-002",
+  "type": "myth",
+  "conceptId": "sprint-goal",
+  "difficulty": 3,
+  "myth": "Hiểu lầm: Đã chốt Sprint Goal thì danh sách việc trong Sprint không được đụng tới.",
+  "truth": "Sự thật theo sách: Nếu công việc không như mong đợi, Developers cùng Product Owner thương lượng phạm vi Sprint Backlog, miễn không ảnh hưởng Sprint Goal.",
+  "source": {
+   "page": 12,
+   "quote": "họ cùng với Product Owner thương lượng về phạm vi của Sprint Backlog trong Sprint mà không làm ảnh hưởng đến Sprint Goal"
+  }
+ },
+ {
+  "id": "m-sprint-backlog-001",
+  "type": "myth",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Sprint Backlog là của Product Owner, Developers chỉ việc làm theo.",
+  "truth": "Sự thật theo sách: Sprint Backlog là kế hoạch của Developers và cho Developers, được cập nhật xuyên suốt Sprint.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog là kế hoạch của Developers và cho Developers."
+  }
+ },
+ {
+  "id": "m-cancel-sprint-001",
+  "type": "myth",
+  "conceptId": "cancel-sprint",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Scrum Master hoặc giám đốc có quyền huỷ Sprint.",
+  "truth": "Sự thật theo sách: Chỉ Product Owner có quyền huỷ Sprint, khi Sprint Goal trở nên lỗi thời.",
+  "source": {
+   "page": 9,
+   "quote": "Chỉ có Product Owner có quyền huỷ Sprint."
+  }
+ },
+ {
+  "id": "m-sprint-001",
+  "type": "myth",
+  "conceptId": "sprint",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Giữa hai Sprint nên có một tuần nghỉ để chuẩn bị.",
+  "truth": "Sự thật theo sách: Sprint mới bắt đầu ngay sau khi Sprint trước kết thúc.",
+  "source": {
+   "page": 8,
+   "quote": "Một Sprint mới sẽ bắt đầu ngay sau khi Sprint trước kết thúc."
+  }
+ },
+ {
+  "id": "m-sprint-002",
+  "type": "myth",
+  "conceptId": "sprint",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Sprint dài bao lâu cũng được, 6 tuần cho thoải mái.",
+  "truth": "Sự thật theo sách: Sprint có độ dài cố định, một tháng hoặc ngắn hơn.",
+  "source": {
+   "page": 8,
+   "quote": "Chúng là những sự kiện có độ dài nhất định trong khoảng một tháng hoặc ngắn hơn để tạo ra sự nhất quán."
+  }
+ },
+ {
+  "id": "m-sprint-003",
+  "type": "myth",
+  "conceptId": "sprint",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Cuối Sprint gấp quá thì bớt kiểm tra chất lượng cho kịp.",
+  "truth": "Sự thật theo sách: Một trong các quy tắc trong Sprint là chất lượng không giảm sút.",
+  "source": {
+   "page": 8,
+   "quote": "Chất lượng không giảm sút;"
+  }
+ },
+ {
+  "id": "m-sprint-planning-001",
+  "type": "myth",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Quản lý sẽ chỉ cho Developers cách làm từng hạng mục.",
+  "truth": "Sự thật theo sách: Không ai ngoài Developers có thể bảo họ cách biến hạng mục Product Backlog thành Increment.",
+  "source": {
+   "page": 10,
+   "quote": "Không ai ngoài Developers có thể bảo họ cách chuyển các hạng mục trong Product Backlog thành phần Increment của giá trị."
+  }
+ },
+ {
+  "id": "m-product-backlog-001",
+  "type": "myth",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Product Owner hoặc sếp ước lượng độ lớn công việc rồi giao xuống.",
+  "truth": "Sự thật theo sách: Developers trực tiếp làm việc chịu trách nhiệm ước lượng độ lớn. Product Owner có thể ảnh hưởng bằng cách giúp họ hiểu và cân nhắc.",
+  "source": {
+   "page": 12,
+   "quote": "Các Developers trực tiếp thực hiện công việc sẽ chịu trách nhiệm ước lượng độ lớn"
+  }
+ },
+ {
+  "id": "m-product-backlog-002",
+  "type": "myth",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Product Backlog viết một lần ở đầu dự án là đủ.",
+  "truth": "Sự thật theo sách: Product Backlog là danh sách có thứ tự và luôn tiến triển, là nguồn duy nhất công việc của Scrum Team.",
+  "source": {
+   "page": 11,
+   "quote": "Product Backlog là một danh sách có thứ tự, luôn tiến triển của những gì cần để cải tiến sản phẩm. Nó là nguồn duy nhất các công việc được Scrum Team thực hiện."
+  }
+ },
+ {
+  "id": "m-dod-001",
+  "type": "myth",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Việc gần xong thì vẫn mang ra trình bày ở Sprint Review cho có.",
+  "truth": "Sự thật theo sách: Hạng mục chưa thoả Định Nghĩa về Sự Hoàn Tất (DoD) thì không được phát hành, cũng không được trình bày ở Sprint Review, mà quay về Product Backlog.",
+  "source": {
+   "page": 13,
+   "quote": "nó không thể được phát hành và thậm chí không được trình bày trong Sprint Review"
+  }
+ },
+ {
+  "id": "m-scrum-team-001",
+  "type": "myth",
+  "conceptId": "scrum-team",
+  "difficulty": 1,
+  "myth": "Hiểu lầm: Scrum Team nên có trưởng nhóm và các nhóm con như nhóm BA, nhóm test.",
+  "truth": "Sự thật theo sách: Trong Scrum Team không có phân cấp hay tổ chức con.",
+  "source": {
+   "page": 6,
+   "quote": "Trong Scrum Team không có phân cấp hay tổ chức con."
+  }
+ },
+ {
+  "id": "m-sprint-retro-001",
+  "type": "myth",
+  "conceptId": "sprint-retro",
+  "difficulty": 2,
+  "myth": "Hiểu lầm: Sprint Retrospective chỉ để than phiền, cải tiến thì để sau.",
+  "truth": "Sự thật theo sách: Cải tiến có ảnh hưởng nhiều nhất được xử lý càng sớm càng tốt, thậm chí đưa vào Sprint Backlog của Sprint tiếp theo.",
+  "source": {
+   "page": 11,
+   "quote": "Những cải tiến gây ảnh hưởng nhiều nhất sẽ được xử lý càng sớm càng tốt. Chúng thậm chí có thể được đưa vào Sprint Backlog cho Sprint tiếp theo."
+  }
+ }
+]

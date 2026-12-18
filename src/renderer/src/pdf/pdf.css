@@ -1,0 +1,27 @@
+.pdf-panel {
+  position: relative;
+  flex: 0 0 auto;
+  overflow: hidden;
+  contain: layout paint style;
+  will-change: width;
+  background: var(--pdf-bg, var(--muted));
+  border-left: 1px solid var(--sep, rgba(127, 127, 127, 0.25));
+  transition: width 260ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pdf-inner { height: 100%; display: flex; flex-direction: column; }
+.pdf-resize { position: absolute; left: 0; top: 0; bottom: 0; width: 6px; cursor: col-resize; z-index: 5; }
+.pdf-resize:hover { background: rgba(127, 127, 127, 0.25); }
+.pdf-bar { display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-bottom: 1px solid var(--border, rgba(127, 127, 127, 0.25)); font-size: 13px; }
+.pdf-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; }
+.pdf-jump input { width: 54px; font: inherit; padding: 3px 6px; border-radius: 4px; border: 1px solid var(--border, rgba(127, 127, 127, 0.35)); background: transparent; color: inherit; }
+.pdf-btn { font: inherit; padding: 3px 9px; border-radius: 4px; border: 1px solid var(--border, rgba(127, 127, 127, 0.35)); background: transparent; color: inherit; cursor: pointer; }
+.pdf-btn:hover { background: rgba(127, 127, 127, 0.15); }
+.pdf-scroll { flex: 1; overflow-y: auto; overflow-x: auto; padding: 12px 0; position: relative; }
+.pdf-page { position: relative; margin: 0 auto 12px; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); min-width: 10px; min-height: 40px; }
+.pdf-page canvas { display: block; }
+.pdf-page .textLayer { position: absolute; inset: 0; opacity: 1; line-height: 1; }
+.pdf-page .textLayer span, .pdf-page .textLayer br { color: transparent; }
+.pdf-hl-group { position: absolute; inset: 0; pointer-events: none; opacity: 1; transition: opacity 1s ease; z-index: 3; }
+.pdf-hl-group.fade { opacity: 0; }
+.pdf-hl { position: absolute; background: rgba(255, 213, 0, 0.42); border-radius: 3px; mix-blend-mode: multiply; pointer-events: none; }
+.pdf-hl-group.soft .pdf-hl { background: rgba(255, 213, 0, 0.16); }

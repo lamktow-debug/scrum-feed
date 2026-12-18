@@ -1,0 +1,752 @@
+[
+ {
+  "id": "c-cancel-sprint-101",
+  "type": "concept",
+  "conceptId": "cancel-sprint",
+  "difficulty": 1,
+  "title": "Khi nào Sprint bị huỷ?",
+  "body": "Sprint có thể bị huỷ khi Sprint Goal trở nên lỗi thời, tức là mục tiêu mà Sprint đang nhắm tới không còn ý nghĩa nữa. Lý do huỷ mà sách nêu gắn với Sprint Goal, chứ không phải chuyện việc khó hay trễ.",
+  "source": {
+   "page": 9,
+   "quote": "Một Sprint có thể bị huỷ bỏ nếu Sprint Goal trở nên lỗi thời."
+  },
+  "hook": "Vậy ai mới được quyền huỷ Sprint?",
+  "nextId": "c-cancel-sprint-102"
+ },
+ {
+  "id": "c-cancel-sprint-102",
+  "type": "concept",
+  "conceptId": "cancel-sprint",
+  "difficulty": 1,
+  "title": "Chỉ Product Owner được huỷ Sprint",
+  "body": "Sách nói rất gọn: chỉ có Product Owner có quyền huỷ Sprint. Scrum Master không, Developers cũng không. Lý do huỷ mà sách nêu là Sprint Goal đã lỗi thời, và người ra quyết định là Product Owner.",
+  "source": {
+   "page": 9,
+   "quote": "Chỉ có Product Owner có quyền huỷ Sprint."
+  }
+ },
+ {
+  "id": "c-cancel-sprint-103",
+  "type": "concept",
+  "conceptId": "cancel-sprint",
+  "difficulty": 2,
+  "title": "Việc không như mong đợi chưa phải lý do huỷ",
+  "body": "Khi công việc trong Sprint không suôn sẻ, cách sách chỉ ra là Developers cùng Product Owner thương lượng lại phạm vi Sprint Backlog, miễn không ảnh hưởng đến Sprint Goal. Huỷ Sprint là chuyện khác hẳn: chỉ đặt ra khi chính Sprint Goal đã lỗi thời.",
+  "source": {
+   "page": 12,
+   "quote": "Nếu công việc trở nên không như mong đợi, họ cùng với Product Owner thương lượng về phạm vi của Sprint Backlog trong Sprint mà không làm ảnh hưởng đến Sprint Goal."
+  }
+ },
+ {
+  "id": "d-cancel-sprint-101",
+  "type": "didyouknow",
+  "conceptId": "cancel-sprint",
+  "difficulty": 2,
+  "title": "Phần huỷ Sprint đã được rút ngắn",
+  "body": "Bản 2020 cố ý rút ngắn phần nói về huỷ bỏ Sprint, nằm trong nỗ lực bớt tính quy tắc. Giờ sách chỉ còn hai câu: Sprint có thể bị huỷ nếu Sprint Goal lỗi thời, và chỉ Product Owner có quyền huỷ.",
+  "source": {
+   "page": 15,
+   "quote": "làm nhẹ ngôn ngữ về việc đưa các hạng mục từ Retrospective vào Sprint Backlog, rút ngắn phần huỷ bỏ Sprint vân vân"
+  }
+ },
+ {
+  "id": "d-cancel-sprint-102",
+  "type": "didyouknow",
+  "conceptId": "cancel-sprint",
+  "difficulty": 3,
+  "title": "Sprint Goal là thước đo",
+  "body": "Trong Sprint, không được thực hiện những thay đổi làm tổn hại đến Sprint Goal. Sprint Goal được bảo vệ kỹ như vậy, nên khi chính nó lỗi thời thì Product Owner mới có lý do để huỷ Sprint.",
+  "source": {
+   "page": 8,
+   "quote": "Không được thực hiện những thay đổi có thể làm tổn hại đến Sprint Goal"
+  }
+ },
+ {
+  "id": "c-sprint-planning-101",
+  "type": "concept",
+  "conceptId": "sprint-planning",
+  "difficulty": 1,
+  "title": "Sprint Planning mở màn Sprint",
+  "body": "Sprint Planning khởi đầu Sprint bằng việc sắp đặt công việc sẽ làm trong Sprint. Bản kế hoạch là kết quả cộng tác của toàn Scrum Team, không phải một người soạn sẵn rồi giao xuống.",
+  "source": {
+   "page": 9,
+   "quote": "Sprint Planning khởi đầu một Sprint bằng cách sắp đặt công việc sẽ được thực hiện trong Sprint. Bản kế hoạch được lập ra trong buổi họp này là từ sự cộng tác của toàn Scrum Team."
+  }
+ },
+ {
+  "id": "c-sprint-planning-102",
+  "type": "concept",
+  "conceptId": "sprint-planning",
+  "difficulty": 1,
+  "title": "Ba chủ đề: Why, What, How",
+  "body": "Sprint Planning bàn ba chủ đề. Why: tại sao Sprint mang lại giá trị, cả Scrum Team chốt Sprint Goal. What: những gì có thể Hoàn Tất trong Sprint. How: làm thế nào để hoàn tất những việc đã chọn.",
+  "source": {
+   "page": 9,
+   "quote": "Chủ Đề Thứ Nhất: Tại sao Sprint mang lại giá trị? (ND: Why)"
+  }
+ },
+ {
+  "id": "c-sprint-planning-103",
+  "type": "concept",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "title": "What: Developers chọn việc vừa sức",
+  "body": "Qua thảo luận với Product Owner, Developers chọn hạng mục trong Product Backlog để đưa vào Sprint. Chọn vừa đủ việc đôi khi khá thử thách, nhưng hiệu suất quá khứ, công suất hiện tại và Định Nghĩa về Sự Hoàn Tất (DoD) giúp họ dự đoán chắc hơn.",
+  "source": {
+   "page": 9,
+   "quote": "khi các Developers có thông tin về hiệu suất trong quá khứ, công suất hiện tại và Định Nghĩa về Sự Hoàn Tất, họ sẽ chắc chắn hơn về các dự đoán của mình cho Sprint."
+  },
+  "hook": "Còn phần How, làm thế nào, thì ai quyết?",
+  "nextId": "c-sprint-planning-104"
+ },
+ {
+  "id": "c-sprint-planning-104",
+  "type": "concept",
+  "conceptId": "sprint-planning",
+  "difficulty": 2,
+  "title": "How: chỉ Developers quyết cách làm",
+  "body": "Developers lập kế hoạch cho từng hạng mục đã chọn, thường chia thành phần nhỏ làm xong trong một ngày hoặc nhanh hơn. Không ai ngoài Developers có thể bảo họ cách biến hạng mục trong Product Backlog thành Increment.",
+  "source": {
+   "page": 10,
+   "quote": "Không ai ngoài Developers có thể bảo họ cách chuyển các hạng mục trong Product Backlog thành phần Increment của giá trị."
+  }
+ },
+ {
+  "id": "d-sprint-planning-101",
+  "type": "didyouknow",
+  "conceptId": "sprint-planning",
+  "difficulty": 1,
+  "title": "Tối đa tám tiếng",
+  "body": "Với Sprint một tháng, Sprint Planning được giới hạn tối đa tám tiếng. Sprint ngắn hơn thì buổi này thường cũng ngắn hơn. Đây là giới hạn trên, không phải chỉ tiêu phải họp cho đủ.",
+  "source": {
+   "page": 10,
+   "quote": "Sprint Planning được giới hạn thời gian tối đa tám tiếng cho Sprint một tháng. Với những Sprint ngắn hơn, sự kiện này thường sẽ ngắn hơn."
+  }
+ },
+ {
+  "id": "c-daily-scrum-101",
+  "type": "concept",
+  "conceptId": "daily-scrum",
+  "difficulty": 1,
+  "title": "Daily Scrum để làm gì?",
+  "body": "Mục đích của Daily Scrum là kiểm tra tiến độ hoàn thành Sprint Goal và điều chỉnh Sprint Backlog nếu cần. Tâm điểm là Sprint Goal: team đang tiến gần hay xa mục tiêu, và cần đổi kế hoạch gì.",
+  "source": {
+   "page": 10,
+   "quote": "Mục đích của Daily Scrum là để kiểm tra tiến độ hoàn thành Sprint Goal và thay đổi Sprint Backlog nếu cần thiết, thông qua điều chỉnh những công việc đã được lên kế hoạch."
+  }
+ },
+ {
+  "id": "c-daily-scrum-102",
+  "type": "concept",
+  "conceptId": "daily-scrum",
+  "difficulty": 1,
+  "title": "15 phút, cùng giờ, cùng chỗ",
+  "body": "Daily Scrum là sự kiện 15 phút dành cho Developers của Scrum Team. Để giảm sự phức tạp, nó diễn ra vào thời gian và địa điểm cố định mỗi ngày trong Sprint.",
+  "source": {
+   "page": 10,
+   "quote": "Daily Scrum là sự kiện 15‐phút dành cho các Developers của Scrum Team."
+  },
+  "hook": "Thế Product Owner và Scrum Master có dự không?",
+  "nextId": "d-daily-scrum-101"
+ },
+ {
+  "id": "d-daily-scrum-101",
+  "type": "didyouknow",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "title": "PO và Scrum Master dự với tư cách nào?",
+  "body": "Daily Scrum là của Developers. Nếu Product Owner hoặc Scrum Master cũng đang làm hạng mục trong Sprint Backlog, họ tham dự với tư cách Developers, chứ không phải để nghe báo cáo.",
+  "source": {
+   "page": 10,
+   "quote": "Nếu Product Owner hoặc Scrum Master cũng thực hiện các hạng mục trong Sprint Backlog, họ sẽ tham dự với tư cách Developers."
+  }
+ },
+ {
+  "id": "c-daily-scrum-103",
+  "type": "concept",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "title": "Hình thức tuỳ team",
+  "body": "Developers được chọn bất kỳ hình thức hay kỹ thuật nào cho Daily Scrum, miễn là buổi đó tập trung vào tiến độ Sprint Goal và ra được kế hoạch hành động cho ngày làm việc tiếp theo.",
+  "source": {
+   "page": 10,
+   "quote": "Các Developers có thể chọn bất kỳ hình thức hay kỹ thuật nào họ muốn, miễn là Daily Scrum tập trung vào tiến độ hoàn tất Sprint Goal"
+  },
+  "hook": "Thế còn ba câu hỏi bắt buộc ngày xưa thì sao?",
+  "nextId": "d-daily-scrum-102"
+ },
+ {
+  "id": "d-daily-scrum-102",
+  "type": "didyouknow",
+  "conceptId": "daily-scrum",
+  "difficulty": 2,
+  "title": "Ba câu hỏi đã bị bỏ",
+  "body": "Bản 2020 bỏ đi ba câu hỏi trong Daily Scrum, như một phần của việc bớt tính quy tắc. Không còn khuôn cố định nữa; Developers tự chọn cách làm, miễn tập trung vào Sprint Goal.",
+  "source": {
+   "page": 15,
+   "quote": "Ví dụ như bỏ đi ba câu hỏi trong Daily Scrum"
+  }
+ },
+ {
+  "id": "c-sprint-review-101",
+  "type": "concept",
+  "conceptId": "sprint-review",
+  "difficulty": 1,
+  "title": "Sprint Review để làm gì?",
+  "body": "Sprint Review dùng để kiểm tra kết quả của Sprint và xác định những thích ứng trong tương lai. Scrum Team trình bày kết quả cho các bên liên quan, và mọi người bàn tiến độ hướng tới Product Goal.",
+  "source": {
+   "page": 10,
+   "quote": "Mục đích của Sprint Review là để kiểm tra kết quả của Sprint và xác định những thích ứng trong tương lai."
+  },
+  "hook": "Vậy đây có phải chỉ là buổi demo cho xem rồi về?",
+  "nextId": "c-sprint-review-102"
+ },
+ {
+  "id": "c-sprint-review-102",
+  "type": "concept",
+  "conceptId": "sprint-review",
+  "difficulty": 2,
+  "title": "Buổi làm việc, không phải buổi trình bày",
+  "body": "Không. Scrum Team và các bên liên quan cùng xem những gì đã hoàn tất và những gì đã thay đổi ngoài môi trường, rồi cùng xác định việc cần làm kế tiếp. Sách dặn tránh biến nó thành một buổi trình bày.",
+  "source": {
+   "page": 10,
+   "quote": "Sprint Review là một buổi làm việc và Scrum Team nên tránh hạn chế nó thành một buổi trình bày."
+  }
+ },
+ {
+  "id": "c-sprint-review-103",
+  "type": "concept",
+  "conceptId": "sprint-review",
+  "difficulty": 2,
+  "title": "Product Backlog có thể đổi sau Review",
+  "body": "Sau khi nhìn lại kết quả Sprint và những thay đổi bên ngoài, Product Backlog có thể được điều chỉnh để đón những cơ hội mới. Sprint Review là chỗ để kế hoạch sản phẩm thích ứng theo thực tế.",
+  "source": {
+   "page": 10,
+   "quote": "Product Backlog có thể sẽ được điều chỉnh để phù hợp những cơ hội mới."
+  }
+ },
+ {
+  "id": "d-sprint-review-102",
+  "type": "didyouknow",
+  "conceptId": "sprint-review",
+  "difficulty": 3,
+  "title": "Review không phải chốt chặn phát hành",
+  "body": "Đừng đợi Sprint Review mới cho người dùng dùng. Increment có thể được chuyển giao cho các bên liên quan trước khi kết thúc Sprint, và Sprint Review không bao giờ được xem như chốt chặn của việc phát hành giá trị.",
+  "source": {
+   "page": 13,
+   "quote": "Sprint Review không bao giờ được xem như một chốt chặn của việc phát hành giá trị."
+  }
+ },
+ {
+  "id": "d-sprint-review-101",
+  "type": "didyouknow",
+  "conceptId": "sprint-review",
+  "difficulty": 1,
+  "title": "Kế cuối, tối đa bốn tiếng",
+  "body": "Sprint Review là sự kiện kế cuối của Sprint, giới hạn tối đa bốn tiếng cho Sprint một tháng. Sprint ngắn hơn thì buổi này thường ngắn hơn.",
+  "source": {
+   "page": 11,
+   "quote": "Sprint Review là sự kiện kế cuối của một Sprint và nó được giới hạn thời gian tối đa trong bốn tiếng cho Sprint một tháng."
+  },
+  "hook": "Kế cuối? Vậy sự kiện khép lại Sprint là gì?",
+  "nextId": "c-sprint-retro-101"
+ },
+ {
+  "id": "c-sprint-retro-101",
+  "type": "concept",
+  "conceptId": "sprint-retro",
+  "difficulty": 1,
+  "title": "Sprint Retrospective khép lại Sprint",
+  "body": "Sprint Retrospective kết thúc một Sprint, giới hạn tối đa ba tiếng cho Sprint một tháng. Mục đích là lập kế hoạch những cách tăng chất lượng và hiệu quả cho chính Scrum Team.",
+  "source": {
+   "page": 11,
+   "quote": "Sprint Retrospective sẽ kết thúc một Sprint. Nó được giới hạn tối đa trong ba tiếng cho Sprint một tháng."
+  }
+ },
+ {
+  "id": "c-sprint-retro-102",
+  "type": "concept",
+  "conceptId": "sprint-retro",
+  "difficulty": 2,
+  "title": "Retro soi những gì?",
+  "body": "Scrum Team nhìn lại Sprint đã diễn ra thế nào qua các yếu tố: con người, tương tác, quy trình, công cụ và Định Nghĩa về Sự Hoàn Tất (DoD). Yếu tố cụ thể thường khác nhau tuỳ lĩnh vực.",
+  "source": {
+   "page": 11,
+   "quote": "Scrum Team kiểm tra Sprint đã diễn ra như thế nào qua các yếu tố như con người, tương tác, quy trình, công cụ và Định Nghĩa về Sự Hoàn Tất."
+  }
+ },
+ {
+  "id": "c-sprint-retro-103",
+  "type": "concept",
+  "conceptId": "sprint-retro",
+  "difficulty": 2,
+  "title": "Đào tới gốc của giả định sai",
+  "body": "Retro không dừng ở chuyện ai làm sai gì. Team xác định những giả định đã khiến mình lệch hướng và khám phá nguồn gốc của chúng, để lần sau không vấp lại.",
+  "source": {
+   "page": 11,
+   "quote": "Những giả định khiến họ lệch hướng được xác định và nguồn gốc của chúng được khám phá."
+  },
+  "hook": "Rồi những cải tiến tìm ra sẽ đi về đâu?",
+  "nextId": "d-sprint-retro-101"
+ },
+ {
+  "id": "d-sprint-retro-101",
+  "type": "didyouknow",
+  "conceptId": "sprint-retro",
+  "difficulty": 2,
+  "title": "Cải tiến có thể vào Sprint Backlog",
+  "body": "Những cải tiến tác động nhiều nhất được xử lý càng sớm càng tốt, thậm chí có thể đưa vào Sprint Backlog của Sprint tiếp theo. Chữ \"có thể\" là cố ý: bản 2020 đã làm nhẹ ngôn ngữ ở chỗ này.",
+  "source": {
+   "page": 11,
+   "quote": "Những cải tiến gây ảnh hưởng nhiều nhất sẽ được xử lý càng sớm càng tốt. Chúng thậm chí có thể được đưa vào Sprint Backlog cho Sprint tiếp theo."
+  }
+ },
+ {
+  "id": "d-sprint-retro-102",
+  "type": "didyouknow",
+  "conceptId": "sprint-retro",
+  "difficulty": 1,
+  "title": "Retro bàn cả cái tốt",
+  "body": "Retro không chỉ để kể khổ. Scrum Team thảo luận những gì tốt trong Sprint, những vấn đề đã gặp, và các vấn đề đó đã được hay chưa được giải quyết ra sao.",
+  "source": {
+   "page": 11,
+   "quote": "Scrum Team thảo luận những gì tốt trong Sprint, những vấn đề đã gặp và làm thế nào những vấn đề đó được (hoặc chưa được) giải quyết."
+  }
+ },
+ {
+  "id": "c-product-backlog-101",
+  "type": "concept",
+  "conceptId": "product-backlog",
+  "difficulty": 1,
+  "title": "Danh sách có thứ tự, luôn tiến triển",
+  "body": "Product Backlog là danh sách có thứ tự, luôn thay đổi, gồm những gì cần để cải tiến sản phẩm. Nó là nguồn duy nhất của công việc Scrum Team thực hiện: việc gì không có trong đó thì team không làm.",
+  "source": {
+   "page": 11,
+   "quote": "Product Backlog là một danh sách có thứ tự, luôn tiến triển của những gì cần để cải tiến sản phẩm. Nó là nguồn duy nhất các công việc được Scrum Team thực hiện."
+  },
+  "hook": "Làm sao một hạng mục đủ rõ để được chọn vào Sprint?",
+  "nextId": "c-product-backlog-102"
+ },
+ {
+  "id": "c-product-backlog-102",
+  "type": "concept",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Tinh chỉnh làm hạng mục sẵn sàng",
+  "body": "Nhờ tinh chỉnh. Tinh chỉnh Product Backlog là chia nhỏ và định nghĩa rõ thêm các hạng mục thành những hạng mục nhỏ và rõ ràng hơn. Hạng mục đủ minh bạch để Hoàn Tất trong một Sprint thì sẵn sàng cho Sprint Planning.",
+  "source": {
+   "page": 12,
+   "quote": "Việc tinh chỉnh Product Backlog là hoạt động chia nhỏ và định nghĩa rõ thêm những hạng mục trong Product Backlog thành những hạng mục nhỏ và rõ ràng hơn."
+  }
+ },
+ {
+  "id": "c-product-backlog-103",
+  "type": "concept",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Tinh chỉnh là việc liên tục",
+  "body": "Tinh chỉnh không phải làm một lần rồi thôi. Đây là hoạt động liên tục để bổ sung chi tiết như mô tả, thứ tự và độ lớn. Thuộc tính cụ thể có thể khác nhau tuỳ lĩnh vực.",
+  "source": {
+   "page": 12,
+   "quote": "Đây là hoạt động có tính liên tục nhằm bổ sung chi tiết, như mô tả, thứ tự và độ lớn."
+  }
+ },
+ {
+  "id": "c-product-backlog-104",
+  "type": "concept",
+  "conceptId": "product-backlog",
+  "difficulty": 2,
+  "title": "Ai ước lượng độ lớn?",
+  "body": "Developers, những người trực tiếp làm việc, chịu trách nhiệm ước lượng độ lớn cho các hạng mục. Người không trực tiếp làm thì không ước lượng thay họ.",
+  "source": {
+   "page": 12,
+   "quote": "Các Developers trực tiếp thực hiện công việc sẽ chịu trách nhiệm ước lượng độ lớn"
+  }
+ },
+ {
+  "id": "d-product-backlog-101",
+  "type": "didyouknow",
+  "conceptId": "product-backlog",
+  "difficulty": 3,
+  "title": "Product Owner ảnh hưởng, không ép số",
+  "body": "Product Owner có thể ảnh hưởng đến ước lượng, nhưng bằng cách giúp Developers hiểu và cân nhắc giữa các yếu tố, chứ không phải đặt con số thay họ.",
+  "source": {
+   "page": 12,
+   "quote": "Product Owner có thể ảnh hưởng đến Developers bằng cách giúp họ hiểu và cân nhắc giữa các yếu tố."
+  }
+ },
+ {
+  "id": "c-product-goal-101",
+  "type": "concept",
+  "conceptId": "product-goal",
+  "difficulty": 1,
+  "title": "Product Goal là gì?",
+  "body": "Product Goal mô tả trạng thái tương lai của sản phẩm, là mục tiêu để Scrum Team dựa vào khi lập kế hoạch. Nói nôm na: sản phẩm muốn trở thành gì sau một chặng dài.",
+  "source": {
+   "page": 12,
+   "quote": "Product Goal mô tả trạng thái tương lai của sản phẩm và đóng vai trò như mục tiêu cho Scrum Team dựa vào để lập kế hoạch."
+  },
+  "hook": "Mỗi lúc team được theo đuổi mấy Product Goal?",
+  "nextId": "c-product-goal-102"
+ },
+ {
+  "id": "c-product-goal-102",
+  "type": "concept",
+  "conceptId": "product-goal",
+  "difficulty": 2,
+  "title": "Xong hoặc bỏ, rồi mới chọn cái tiếp",
+  "body": "Một cái. Product Goal là mục tiêu dài hạn, và Scrum Team phải hoàn thành, hoặc từ bỏ, mục tiêu hiện tại trước khi chọn mục tiêu tiếp theo.",
+  "source": {
+   "page": 12,
+   "quote": "Product Goal là mục tiêu dài hạn cho Scrum Team. Họ phải hoàn thành (hay từ bỏ) một mục tiêu trước khi chọn mục tiêu tiếp theo."
+  }
+ },
+ {
+  "id": "c-product-goal-103",
+  "type": "concept",
+  "conceptId": "product-goal",
+  "difficulty": 2,
+  "title": "Product Goal nằm trong Product Backlog",
+  "body": "Product Goal là ràng buộc của Product Backlog và nằm ngay trong đó. Phần còn lại của Product Backlog định nghĩa \"những gì\" có thể thoả Product Goal.",
+  "source": {
+   "page": 12,
+   "quote": "Product Goal nằm trong Product Backlog. Phần còn lại của Product Backlog là để định nghĩa “những gì” có thể thoả Product Goal này."
+  }
+ },
+ {
+  "id": "d-product-goal-101",
+  "type": "didyouknow",
+  "conceptId": "product-goal",
+  "difficulty": 2,
+  "title": "Sản phẩm là phương tiện chở giá trị",
+  "body": "Sách định nghĩa sản phẩm là phương tiện chuyên chở giá trị, có giới hạn rõ ràng, bên liên quan xác định, người dùng hoặc khách hàng cụ thể. Nó có thể là một dịch vụ hay thứ trừu tượng hơn, nên có thể coi một ERP nội bộ là một sản phẩm theo cách hiểu này.",
+  "source": {
+   "page": 12,
+   "quote": "Một sản phẩm là một phương tiện chuyên chở giá trị. Nó có một giới hạn rõ ràng, những bên liên quan xác định, người dùng hoặc khách hàng cụ thể."
+  }
+ },
+ {
+  "id": "d-product-goal-102",
+  "type": "didyouknow",
+  "conceptId": "product-goal",
+  "difficulty": 2,
+  "title": "Product Goal mới có từ bản 2020",
+  "body": "Product Goal là khái niệm bản 2020 mới giới thiệu, để kéo sự tập trung của Scrum Team về mục tiêu giá trị lớn hơn. Mỗi Sprint phải đưa sản phẩm tiến gần hơn tới Product Goal.",
+  "source": {
+   "page": 15,
+   "quote": "Hướng Dẫn Scrum 2020 giới thiệu khái niệm Product Goal để hướng sự tập trung của Scrum Team vào mục tiêu giá trị lớn hơn."
+  }
+ },
+ {
+  "id": "c-sprint-backlog-101",
+  "type": "concept",
+  "conceptId": "sprint-backlog",
+  "difficulty": 1,
+  "title": "Ba phần: why, what, how",
+  "body": "Sprint Backlog gồm ba phần: Sprint Goal (why), các hạng mục chọn từ Product Backlog vào Sprint (what), và kế hoạch hành động để tạo nên Increment (how).",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog bao gồm Sprint Goal (why), tập các hạng mục được chọn từ Product Backlog vào Sprint (what), cũng như kế hoạch hành động để tạo nên Increment (how)."
+  },
+  "hook": "Vậy Sprint Backlog là của ai?",
+  "nextId": "c-sprint-backlog-102"
+ },
+ {
+  "id": "c-sprint-backlog-102",
+  "type": "concept",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "title": "Của Developers, cho Developers",
+  "body": "Sprint Backlog là kế hoạch của Developers và cho Developers. Nó là bức tranh cập nhật, rất tường minh, về công việc Developers dự định hoàn tất trong Sprint để đạt Sprint Goal.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog là kế hoạch của Developers và cho Developers."
+  }
+ },
+ {
+  "id": "c-sprint-backlog-103",
+  "type": "concept",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "title": "Cập nhật xuyên suốt Sprint",
+  "body": "Sprint Backlog không đóng băng sau Sprint Planning. Nó được cập nhật mỗi khi có thêm thông tin, và phải đủ chi tiết để Scrum Team kiểm tra tiến độ trong Daily Scrum.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Backlog được cập nhật xuyên suốt Sprint mỗi khi có thêm thông tin. Nó phải có đủ chi tiết để Scrum Team có thể kiểm tra tiến độ của họ trong Daily Scrum."
+  }
+ },
+ {
+  "id": "d-sprint-backlog-101",
+  "type": "didyouknow",
+  "conceptId": "sprint-backlog",
+  "difficulty": 2,
+  "title": "Sprint Backlog ra đời ở Sprint Planning",
+  "body": "Ba thứ được tạo trong Sprint Planning là Sprint Goal, các hạng mục được chọn, và kế hoạch thực hiện chúng. Gộp lại, chúng được gọi chung là Sprint Backlog.",
+  "source": {
+   "page": 10,
+   "quote": "Sprint Goal, các hạng mục được chọn từ Product Backlog vào Sprint cùng với kế hoạch để thực hiện chúng được gọi chung là Sprint Backlog."
+  }
+ },
+ {
+  "id": "d-sprint-backlog-102",
+  "type": "didyouknow",
+  "conceptId": "sprint-backlog",
+  "difficulty": 3,
+  "title": "Ràng buộc của Sprint Backlog",
+  "body": "Mỗi tạo phẩm có một ràng buộc để tăng minh bạch và tập trung. Với Sprint Backlog, ràng buộc đó là Sprint Goal: mọi hạng mục và kế hoạch trong đó đều phục vụ mục tiêu này.",
+  "source": {
+   "page": 11,
+   "quote": "Đối với Sprint Backlog là Sprint Goal."
+  }
+ },
+ {
+  "id": "c-sprint-goal-101",
+  "type": "concept",
+  "conceptId": "sprint-goal",
+  "difficulty": 1,
+  "title": "Mục tiêu duy nhất của Sprint",
+  "body": "Sprint Goal là mục tiêu duy nhất của Sprint. Một Sprint, một mục tiêu, để cả team biết mình đang dồn sức vào đâu.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Goal là mục tiêu duy nhất của Sprint."
+  },
+  "hook": "Duy nhất, vậy có phải làm đúng từng việc đã liệt kê?",
+  "nextId": "c-sprint-goal-102"
+ },
+ {
+  "id": "c-sprint-goal-102",
+  "type": "concept",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Cam kết vào đích, linh hoạt về đường đi",
+  "body": "Không hẳn. Sprint Goal là cam kết của Developers, nhưng nó cho phép linh hoạt về những gì chính xác cần làm để đạt được. Cái cố định là mục tiêu, không phải từng đầu việc.",
+  "source": {
+   "page": 12,
+   "quote": "Mặc dù Sprint Goal là sự cam kết của Developers, nó cho phép một sự linh hoạt về những gì chính xác cần thực hiện để đạt được nó."
+  }
+ },
+ {
+  "id": "c-sprint-goal-103",
+  "type": "concept",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Sprint Goal kéo team làm cùng nhau",
+  "body": "Sprint Goal tạo sự gắn kết và tập trung, khuyến khích Scrum Team làm việc với nhau thay vì mỗi người ôm việc riêng. Có chung một đích thì dễ đỡ nhau hơn.",
+  "source": {
+   "page": 12,
+   "quote": "Sprint Goal cũng tạo ra sự gắn kết và tập trung, khuyến khích Scrum Team làm việc với nhau thay vì làm việc riêng lẻ."
+  }
+ },
+ {
+  "id": "c-sprint-goal-104",
+  "type": "concept",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Luôn nghĩ về Sprint Goal",
+  "body": "Sprint Goal được tạo ra ở Sprint Planning và đưa vào Sprint Backlog. Trong suốt Sprint, Developers luôn nghĩ về Sprint Goal khi làm việc, chứ không chỉ nhắc tới vào ngày đầu.",
+  "source": {
+   "page": 12,
+   "quote": "Khi Developers làm việc trong Sprint, họ luôn nghĩ về Sprint Goal."
+  }
+ },
+ {
+  "id": "d-sprint-goal-101",
+  "type": "didyouknow",
+  "conceptId": "sprint-goal",
+  "difficulty": 2,
+  "title": "Chốt trước khi hết Sprint Planning",
+  "body": "Sprint Goal không được để \"tính sau\". Cả Scrum Team cùng xác định nó, và nó phải được thông qua trước khi Sprint Planning kết thúc.",
+  "source": {
+   "page": 9,
+   "quote": "Sprint Goal phải được thông qua trước khi kết thúc Sprint Planning"
+  }
+ },
+ {
+  "id": "c-increment-101",
+  "type": "concept",
+  "conceptId": "increment",
+  "difficulty": 1,
+  "title": "Bước đệm vững chắc",
+  "body": "Increment là một bước đệm vững chắc hướng tới Product Goal. Để mang lại giá trị, Increment phải sử dụng được, không phải bản làm dở để xem cho biết.",
+  "source": {
+   "page": 13,
+   "quote": "Một Increment là một bước đệm vững chắc hướng tới Product Goal."
+  },
+  "hook": "Một Sprint chỉ được ra đúng một Increment?",
+  "nextId": "d-increment-101"
+ },
+ {
+  "id": "d-increment-101",
+  "type": "didyouknow",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "title": "Một Sprint, nhiều Increment",
+  "body": "Không. Nhiều Increment có thể được tạo ra trong một Sprint. Tất cả được trình bày trong Sprint Review để khuyến khích chủ nghĩa thực nghiệm.",
+  "source": {
+   "page": 13,
+   "quote": "Nhiều Increments có thể được tạo ra trong một Sprint. Tất cả Increments đó được trình bày trong Sprint Review để khuyến khích chủ nghĩa thực nghiệm."
+  }
+ },
+ {
+  "id": "c-increment-102",
+  "type": "concept",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "title": "Cộng dồn và tích hợp tốt",
+  "body": "Mỗi Increment là phần thêm vào của tất cả Increment trước đó, được kiểm định kỹ càng để chắc mọi Increment tích hợp tốt với nhau. Sản phẩm lớn dần theo từng lớp chắc chắn.",
+  "source": {
+   "page": 13,
+   "quote": "Mỗi Increment là phần thêm vào của tất cả những Increment trước đó, được kiểm định kỹ càng, đảm bảo tất cả Increment tích hợp tốt."
+  },
+  "hook": "Có phải đợi tới Sprint Review mới được giao cho người dùng?",
+  "nextId": "d-increment-102"
+ },
+ {
+  "id": "d-increment-102",
+  "type": "didyouknow",
+  "conceptId": "increment",
+  "difficulty": 3,
+  "title": "Giao trước khi hết Sprint cũng được",
+  "body": "Không cần đợi. Increment có thể được chuyển giao cho các bên liên quan trước khi kết thúc Sprint. Sprint Review là để kiểm tra và thích ứng, không phải cửa ải duy nhất để phát hành.",
+  "source": {
+   "page": 13,
+   "quote": "Tuy nhiên, Increment có thể được chuyển giao cho các bên liên quan trước khi kết thúc Sprint."
+  }
+ },
+ {
+  "id": "c-increment-103",
+  "type": "concept",
+  "conceptId": "increment",
+  "difficulty": 2,
+  "title": "Chưa thoả DoD thì chưa phải Increment",
+  "body": "Một việc chỉ được xem là một phần của Increment khi nó thoả Định Nghĩa về Sự Hoàn Tất (DoD). Làm gần xong, xong 90% đều chưa tính.",
+  "source": {
+   "page": 13,
+   "quote": "Một việc sẽ không được xem là một phần của Increment trừ phi nó thoả Định Nghĩa về Sự Hoàn Tất."
+  }
+ },
+ {
+  "id": "c-dod-101",
+  "type": "concept",
+  "conceptId": "dod",
+  "difficulty": 1,
+  "title": "Định Nghĩa về Sự Hoàn Tất là gì?",
+  "body": "Định Nghĩa về Sự Hoàn Tất (DoD) là mô tả chính thức về trạng thái của Increment khi nó thoả các quy chuẩn chất lượng của sản phẩm. Nó là ràng buộc của Increment.",
+  "source": {
+   "page": 13,
+   "quote": "Định Nghĩa về Sự Hoàn Tất là một mô tả chính thức về trạng thái của Increment khi nó thoả các quy chuẩn về chất lượng của sản phẩm."
+  },
+  "hook": "Vậy hạng mục chưa thoả DoD sẽ đi đâu?",
+  "nextId": "c-dod-102"
+ },
+ {
+  "id": "c-dod-102",
+  "type": "concept",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "title": "Chưa Done thì quay về Product Backlog",
+  "body": "Hạng mục chưa thoả Định Nghĩa về Sự Hoàn Tất (DoD) thì không được phát hành, thậm chí không được trình bày trong Sprint Review. Nó quay về Product Backlog để được xem xét trong tương lai.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu một hạng mục trong Product Backlog không thoả Định Nghĩa về Sự Hoàn Tất, nó không thể được phát hành và thậm chí không được trình bày trong Sprint Review."
+  }
+ },
+ {
+  "id": "c-dod-103",
+  "type": "concept",
+  "conceptId": "dod",
+  "difficulty": 2,
+  "title": "Khoảnh khắc Increment hình thành",
+  "body": "Ngay khi một hạng mục trong Product Backlog thoả Định Nghĩa về Sự Hoàn Tất (DoD), một Increment được hình thành. DoD còn tạo minh bạch: mọi người có chung cái nhìn về những gì đã thật sự xong.",
+  "source": {
+   "page": 13,
+   "quote": "Tại thời điểm một hạng mục trong Product Backlog thoả Định Nghĩa về Sự Hoàn Tất, một Increment được hình thành."
+  }
+ },
+ {
+  "id": "d-dod-101",
+  "type": "didyouknow",
+  "conceptId": "dod",
+  "difficulty": 3,
+  "title": "Chuẩn tổ chức là mức sàn",
+  "body": "Nếu Định Nghĩa về Sự Hoàn Tất (DoD) đã là một phần tiêu chuẩn của tổ chức, mọi Scrum Team phải tuân thủ nó như yêu cầu tối thiểu. Nếu tổ chức chưa có, Scrum Team phải tự tạo DoD phù hợp cho sản phẩm.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu Định Nghĩa về Sự Hoàn Tất cho một Increment là một phần của các tiêu chuẩn trong tổ chức, tất cả Scrum Team phải tuân thủ nó như một yêu cầu tối thiểu."
+  }
+ },
+ {
+  "id": "d-dod-102",
+  "type": "didyouknow",
+  "conceptId": "dod",
+  "difficulty": 3,
+  "title": "Nhiều team, một DoD chung",
+  "body": "Nếu nhiều Scrum Team cùng làm một sản phẩm, họ phải cùng nhau định ra và cùng tuân thủ một Định Nghĩa về Sự Hoàn Tất (DoD) chung. Mỗi team một chuẩn \"xong\" là không được.",
+  "source": {
+   "page": 13,
+   "quote": "Nếu có nhiều Scrum Teams cùng thực hiện một sản phẩm, họ phải cùng nhau định ra và cùng tuân thủ một Định Nghĩa về Sự Hoàn Tất chung."
+  }
+ },
+ {
+  "id": "c-changes-2020-101",
+  "type": "concept",
+  "conceptId": "changes-2020",
+  "difficulty": 1,
+  "title": "Ít tính quy tắc hơn",
+  "body": "Qua nhiều năm, Hướng Dẫn Scrum trở nên nặng quy tắc. Bản 2020 đưa Scrum về lại một cơ cấu tối giản và hiệu quả, bằng cách bỏ đi hoặc làm nhẹ những câu chữ mang tính quy tắc.",
+  "source": {
+   "page": 15,
+   "quote": "Phiên bản 2020 nhằm đưa Scrum trở về là một cơ cấu tổ chức công việc tối giản và hiệu quả bằng cách bỏ đi hoặc làm nhẹ những ngôn ngữ mang tính quy tắc."
+  }
+ },
+ {
+  "id": "c-changes-2020-102",
+  "type": "concept",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "title": "Tự quản thay vì tự tổ chức",
+  "body": "Bản cũ gọi Development Team là đội tự tổ chức, tự chọn ai làm và làm thế nào. Bản 2020 nhấn mạnh cả Scrum Team là đội tự quản: tự chọn ai làm, làm thế nào và làm những gì.",
+  "source": {
+   "page": 15,
+   "quote": "phiên bản 2020 nhấn mạnh Scrum Team là đội tự quản, tự chọn ra ai, làm thế nào và những gì cần thực hiện."
+  },
+  "hook": "Còn Sprint Planning thì bản 2020 thêm gì?",
+  "nextId": "d-changes-2020-101"
+ },
+ {
+  "id": "d-changes-2020-101",
+  "type": "didyouknow",
+  "conceptId": "changes-2020",
+  "difficulty": 2,
+  "title": "Thêm chủ đề Why",
+  "body": "Ngoài hai chủ đề What và How vốn có, bản 2020 nhấn mạnh thêm chủ đề thứ ba là Why, gắn với Sprint Goal. Sprint Planning giờ bắt đầu bằng câu hỏi Sprint này mang lại giá trị gì.",
+  "source": {
+   "page": 15,
+   "quote": "Bổ sung vào các chủ đề “What” và “How”, Hướng Dẫn Scrum 2020 nhấn mạnh thêm chủ đề thứ ba, “Why”, liên quan tới Sprint Goal."
+  }
+ },
+ {
+  "id": "c-changes-2020-103",
+  "type": "concept",
+  "conceptId": "changes-2020",
+  "difficulty": 3,
+  "title": "Mỗi tạo phẩm có một ràng buộc",
+  "body": "Trước đây Sprint Goal và DoD chưa có định danh rõ. Bản 2020 gắn cho mỗi tạo phẩm một ràng buộc: Product Backlog có Product Goal, Sprint Backlog có Sprint Goal, Increment có Định Nghĩa về Sự Hoàn Tất (DoD).",
+  "source": {
+   "page": 15,
+   "quote": "Đối với Product Backlog là Product Goal, đối với Sprint Backlog là Sprint Goal"
+  }
+ },
+ {
+  "id": "d-changes-2020-102",
+  "type": "didyouknow",
+  "conceptId": "changes-2020",
+  "difficulty": 1,
+  "title": "Chưa tới 13 trang",
+  "body": "Bản 2020 bỏ bớt câu chữ dư thừa và những từ còn sót lại từ giới IT như kiểm thử, hệ thống, thiết kế, để hướng tới đối tượng rộng hơn. Kết quả: Hướng Dẫn Scrum chỉ còn chưa tới 13 trang.",
+  "source": {
+   "page": 15,
+   "quote": "Hướng Dẫn Scrum giờ chỉ còn ít hơn 13 trang."
+  }
+ }
+]

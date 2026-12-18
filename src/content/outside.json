@@ -1,0 +1,560 @@
+[
+ {
+  "id": "o-user-story-001",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 1,
+  "title": "User story là gì",
+  "body": "User story là một câu yêu cầu viết từ góc nhìn người dùng: ai cần, muốn gì, để làm gì. Thay vì liệt kê tính năng kỹ thuật, nó giữ cuộc trò chuyện xoay quanh giá trị. User story không phải là một phần của Scrum Guide; Scrum Guide chỉ nói Product Backlog chứa các hạng mục, không quy định cách viết.",
+  "example": "Thay vì ghi \"Thêm bảng tồn kho\", ghi \"Là thủ kho, tôi muốn xem tồn kho theo kệ để tìm hàng nhanh hơn\"."
+ },
+ {
+  "id": "o-user-story-002",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 1,
+  "title": "Mẫu 3 phần: Là... tôi muốn... để...",
+  "body": "Mẫu quen thuộc: \"Là [vai trò], tôi muốn [việc cần làm] để [lợi ích]\". Phần \"để\" quan trọng nhất vì nó cho biết vì sao việc này đáng làm. Thiếu phần này, nhóm dễ làm đúng chữ mà sai ý. Đây là quy ước phổ biến, không phải quy định của Scrum Guide.",
+  "example": "\"Là nhân viên mua hàng, tôi muốn tạo đơn mua từ báo giá có sẵn để khỏi nhập lại thông tin nhà cung cấp.\""
+ },
+ {
+  "id": "o-user-story-003",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 1,
+  "title": "Vai trò trong story phải cụ thể",
+  "body": "Đừng viết \"là người dùng\" cho mọi story. Hãy nêu đúng vai trò thật: thủ kho, kế toán, trưởng phòng nhân sự. Mỗi vai trò có nhu cầu và cách dùng khác nhau, nên nêu rõ giúp nhóm hình dung đúng người đang cần.",
+  "example": "Story \"Là kế toán công nợ, tôi muốn lọc đơn mua chưa thanh toán\" khác hẳn story của người duyệt đơn, dù cùng trên màn hình đơn mua."
+ },
+ {
+  "id": "o-user-story-004",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 2,
+  "title": "Story kể nhu cầu, không kể giải pháp",
+  "body": "Story tốt nói về điều người dùng cần đạt, để nhóm tự chọn cách làm. Nếu story đã ghi sẵn nút nào, bảng nào, bạn vô tình bó tay Developers và có thể bỏ lỡ cách làm tốt hơn.",
+  "example": "Thay \"Thêm nút Excel màu xanh ở góc phải\" bằng \"Là trưởng kho, tôi muốn gửi danh sách hàng sắp hết cho nhà cung cấp để đặt bổ sung kịp\"."
+ },
+ {
+  "id": "o-user-story-005",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 2,
+  "title": "Story không thay thế cuộc trò chuyện",
+  "body": "Story chỉ là lời nhắc ngắn để nhóm ngồi nói chuyện với người cần dùng. Chi tiết sẽ rõ dần qua trao đổi, không cần viết kín mọi thứ ngay từ đầu. Dạng tài liệu dài dằng dặc thường ít người đọc và nhanh lỗi thời.",
+  "example": "Story \"Báo cáo nghỉ phép\" chỉ một dòng; Developers hỏi trưởng phòng nhân sự sẽ biết cần tách theo phòng ban hay theo tháng."
+ },
+ {
+  "id": "o-user-story-006",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 2,
+  "title": "Story quá lớn gọi là epic",
+  "body": "Một story to đến mức không làm xong trong một Sprint thường gọi là epic. Cách xử lý là tách nhỏ theo lát cắt dùng được từ đầu đến cuối, không tách theo lớp kỹ thuật. Thuật ngữ epic không nằm trong Scrum Guide.",
+  "example": "Epic \"Quản lý mua hàng\" tách thành: tạo đơn mua, duyệt đơn, nhận hàng vào kho, đối chiếu hóa đơn."
+ },
+ {
+  "id": "o-user-story-007",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 3,
+  "title": "Tách story theo lát cắt dọc",
+  "body": "Tách theo lát cắt dọc nghĩa là mỗi story đi xuyên từ màn hình đến dữ liệu và cho người dùng thấy được một phần giá trị. Tách theo lớp ngang (làm cơ sở dữ liệu trước, giao diện sau) khiến chưa có gì dùng được cho đến cuối.",
+  "example": "Lát cắt tốt: \"nhập phiếu nhập kho đơn giản, lưu và xem lại\". Lát cắt tệ: \"làm hết bảng dữ liệu kho\" mà chưa có màn hình nào."
+ },
+ {
+  "id": "o-user-story-008",
+  "type": "outside",
+  "conceptId": "user-story",
+  "difficulty": 3,
+  "title": "Story kỹ thuật có nên viết không",
+  "body": "Có việc không có người dùng cuối rõ ràng như nâng cấp thư viện hay dọn mã. Nhiều nhóm vẫn đưa vào Product Backlog dưới dạng hạng mục thường, nêu lợi ích kinh doanh. Ép nó thành \"Là người dùng...\" thường gượng và vô nghĩa.",
+  "example": "Hạng mục \"Tăng tốc tải báo cáo tồn kho từ 30 giây xuống 5 giây\" nói thẳng lợi ích, không cần gán vai người dùng giả."
+ },
+ {
+  "id": "o-invest-001",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 1,
+  "title": "INVEST là gì",
+  "body": "INVEST là sáu chữ cái nhắc nhở một user story tốt: Independent, Negotiable, Valuable, Estimable, Small, Testable. Nó là mẹo kiểm tra nhanh, không phải quy tắc bắt buộc, và không nằm trong Scrum Guide.",
+  "example": "Trước khi đưa story \"Duyệt đơn mua\" vào Sprint, nhóm đọc nhanh sáu chữ để xem còn thiếu gì."
+ },
+ {
+  "id": "o-invest-002",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 1,
+  "title": "I - Independent: độc lập",
+  "body": "Một story độc lập là story có thể làm riêng, không phải chờ story khác xong. Phụ thuộc chằng chịt khiến khó xếp thứ tự và khó chuyển giao. Nếu phụ thuộc là không tránh được, hãy gộp hoặc tách lại cho hợp lý.",
+  "example": "\"Xem tồn kho\" và \"Xuất báo cáo tồn kho\" nên làm được riêng; đừng bắt báo cáo đợi cả hệ thống kho hoàn chỉnh."
+ },
+ {
+  "id": "o-invest-003",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 2,
+  "title": "N - Negotiable: còn thương lượng được",
+  "body": "Story không phải hợp đồng cứng. Chi tiết cách làm còn trao đổi được giữa người cần và Developers. Nhờ vậy nhóm tìm được cách rẻ hơn mà vẫn đạt mục tiêu.",
+  "example": "Trưởng phòng nhân sự cần \"thông báo khi hợp đồng sắp hết hạn\"; qua trao đổi, email hàng tuần là đủ, khỏi làm thông báo thời gian thực."
+ },
+ {
+  "id": "o-invest-004",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 1,
+  "title": "V - Valuable: có giá trị",
+  "body": "Mỗi story nên mang lại giá trị cho người dùng hoặc doanh nghiệp. Nếu không trả lời được \"để làm gì\", có thể story không đáng làm hoặc chưa hiểu rõ. Giá trị cũng là căn cứ chính để Product Owner sắp xếp thứ tự Product Backlog.",
+  "example": "\"Tự điền mã nhà cung cấp khi tạo đơn mua\" giúp tiết kiệm thao tác cho nhân viên mua hàng mỗi ngày, nên có giá trị rõ."
+ },
+ {
+  "id": "o-invest-005",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 2,
+  "title": "E - Estimable: ước lượng được",
+  "body": "Nhóm phải hình dung đủ để ước lượng. Nếu không ước lượng nổi, thường do story còn mơ hồ hoặc có điều chưa biết. Lúc đó nên làm rõ thêm hoặc thử nghiệm ngắn trước.",
+  "example": "\"Kết nối ERP với máy chấm công cũ\" chưa ước lượng được vì chưa rõ máy cho xuất dữ liệu kiểu gì; cần khảo sát thử một buổi."
+ },
+ {
+  "id": "o-invest-006",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 2,
+  "title": "S - Small: đủ nhỏ",
+  "body": "Story nhỏ thì dễ hiểu, dễ ước lượng, dễ làm xong trong một Sprint. Scrum Guide nói Developers thường chia hạng mục thành phần nhỏ hoàn thành trong một ngày hoặc nhanh hơn; INVEST nhấn mạnh cùng tinh thần chia nhỏ ở mức story.",
+  "example": "Thay \"Làm module nhân sự\" bằng \"Thêm hồ sơ nhân viên mới với họ tên, phòng ban, ngày vào làm\"."
+ },
+ {
+  "id": "o-invest-007",
+  "type": "outside",
+  "conceptId": "invest",
+  "difficulty": 2,
+  "title": "T - Testable: kiểm tra được",
+  "body": "Phải có cách rõ ràng để biết story đã xong hay chưa. Câu như \"chạy nhanh\" hay \"dễ dùng\" mơ hồ; hãy nêu điều có thể kiểm chứng. Tiêu chí chấp nhận thường giúp đạt chữ T này.",
+  "example": "Thay \"báo cáo phải nhanh\" bằng \"báo cáo tồn kho 10.000 mặt hàng mở trong dưới 5 giây\"."
+ },
+ {
+  "id": "o-acceptance-criteria-001",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 1,
+  "title": "Tiêu chí chấp nhận là gì",
+  "body": "Tiêu chí chấp nhận là danh sách điều kiện cụ thể để coi một hạng mục là đạt yêu cầu. Nó trả lời \"làm xong thế nào thì được nghiệm thu\". Đây là thực hành phổ biến, không phải một phần của Scrum Guide.",
+  "example": "Story \"Tạo phiếu nhập kho\": phải chọn được nhà cung cấp, nhập được số lượng, và tồn kho tăng đúng sau khi lưu."
+ },
+ {
+  "id": "o-acceptance-criteria-002",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 2,
+  "title": "Khác với Định Nghĩa về Sự Hoàn Tất (DoD)",
+  "body": "Tiêu chí chấp nhận áp cho từng hạng mục riêng. Định Nghĩa về Sự Hoàn Tất (DoD) là phần Scrum Guide có: tiêu chuẩn chất lượng chung mà mọi hạng mục phải đạt mới được tính vào Increment, ví dụ một team có thể đặt: đã kiểm thử, đã tích hợp. Hạng mục chỉ xong khi đạt cả hai.",
+  "example": "Tiêu chí riêng: \"phiếu nhập cộng đúng tồn kho\". DoD chung: \"đã kiểm thử và đã triển khai lên môi trường thử\"."
+ },
+ {
+  "id": "o-acceptance-criteria-003",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 1,
+  "title": "Viết cụ thể, kiểm chứng được",
+  "body": "Tiêu chí tốt có thể trả lời đúng hoặc sai, không cần tranh luận. Tránh từ mơ hồ như \"thân thiện\", \"nhanh\". Hãy dùng con số, hành động, kết quả quan sát được.",
+  "example": "Thay \"Mua hàng dễ dùng\" bằng \"Nhân viên tạo được một đơn mua trong tối đa 5 thao tác bấm\"."
+ },
+ {
+  "id": "o-acceptance-criteria-004",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 2,
+  "title": "Mẫu Given - When - Then",
+  "body": "Một cách viết quen thuộc: Cho trước (Given) bối cảnh, Khi (When) có hành động, Thì (Then) kết quả mong đợi. Mẫu này biến câu chữ thành kịch bản kiểm thử rõ ràng, dễ trao đổi giữa người không chuyên và Developers.",
+  "example": "Cho trước tồn kho là 10, khi xuất kho 3 sản phẩm, thì tồn kho còn 7 và có dòng lịch sử xuất kho."
+ },
+ {
+  "id": "o-acceptance-criteria-005",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 2,
+  "title": "Đừng quên trường hợp ngoại lệ",
+  "body": "Nhiều lỗi nằm ở tình huống không bình thường: dữ liệu rỗng, nhập sai, quá giới hạn. Hãy nghĩ cùng nhóm về các trường hợp này khi viết tiêu chí, không đợi người dùng tự đụng phải.",
+  "example": "Tiêu chí thêm: xuất kho nhiều hơn tồn thì hệ thống chặn lại và báo rõ lý do, không để tồn kho âm."
+ },
+ {
+  "id": "o-acceptance-criteria-006",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 2,
+  "title": "Ai viết, viết lúc nào",
+  "body": "Product Owner thường chịu trách nhiệm làm rõ, nhưng nên viết cùng Developers và người dùng. Thời điểm hợp lý là khi tinh chỉnh Product Backlog hoặc trước khi lên kế hoạch Sprint, để ước lượng sát hơn.",
+  "example": "Trước Sprint Planning, Product Owner ngồi cùng thủ kho và Developers chốt 3 đến 5 tiêu chí cho story đối chiếu kiểm kê."
+ },
+ {
+  "id": "o-acceptance-criteria-007",
+  "type": "outside",
+  "conceptId": "acceptance-criteria",
+  "difficulty": 3,
+  "title": "Đừng viết quá nhiều tiêu chí",
+  "body": "Một story cần quá chục tiêu chí thường là dấu hiệu story quá lớn. Hãy tách story chứ đừng cố nhét thêm điều kiện. Vài tiêu chí rõ giá trị hơn một bản dài khó theo dõi.",
+  "example": "Story \"Quản lý nghỉ phép\" có 15 tiêu chí: tách thành xin nghỉ, duyệt nghỉ, xem số ngày phép còn lại."
+ },
+ {
+  "id": "o-estimation-001",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 1,
+  "title": "Ước lượng để làm gì",
+  "body": "Ước lượng là dự đoán sơ bộ mức công sức của một hạng mục để lập kế hoạch và so sánh. Nó là phỏng đoán, không phải cam kết. Scrum Guide không bắt buộc kỹ thuật ước lượng cụ thể nào.",
+  "example": "Trước khi chọn việc cho Sprint, nhóm đoán nhanh \"báo cáo tồn kho\" tốn khoảng bao nhiêu so với \"đơn mua\"."
+ },
+ {
+  "id": "o-estimation-002",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 1,
+  "title": "Story point là gì",
+  "body": "Story point là con số chỉ độ lớn tương đối của một hạng mục, gộp công sức, độ phức tạp và độ không chắc chắn. Nó không phải số giờ. Đây là thực hành phổ biến, không nằm trong Scrum Guide.",
+  "example": "Báo cáo đơn giản 2 điểm, phân quyền người dùng 8 điểm: nghĩa là cái sau lớn hơn khoảng 4 lần."
+ },
+ {
+  "id": "o-estimation-003",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 2,
+  "title": "Ước lượng tương đối",
+  "body": "Con người đoán \"to gấp mấy lần\" giỏi hơn đoán chính xác số giờ. Nhóm chọn một hạng mục chuẩn, rồi so sánh các hạng mục khác với nó. Cách này nhanh và bớt tranh cãi.",
+  "example": "Lấy \"màn hình danh sách nhà cung cấp\" làm chuẩn 3 điểm; \"đơn mua có nhiều dòng hàng\" lớn hơn nên 8 điểm."
+ },
+ {
+  "id": "o-estimation-004",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 2,
+  "title": "Dãy số Fibonacci",
+  "body": "Nhiều nhóm dùng dãy 1, 2, 3, 5, 8, 13... vì khi hạng mục càng lớn, sai số càng lớn nên không cần phân biệt 9 hay 10. Khoảng cách giãn dần buộc nhóm chọn dứt khoát thay vì cãi nhau về chênh lệch nhỏ vô nghĩa.",
+  "example": "Không có điểm 6 hay 7 cho \"tích hợp cổng thanh toán\"; nhóm chọn 5 hoặc 8 sau khi bàn nhanh."
+ },
+ {
+  "id": "o-estimation-005",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 2,
+  "title": "Planning poker",
+  "body": "Mỗi người cầm bộ bài số, cùng lật bài một lúc để tránh bị ảnh hưởng bởi người nói trước. Nếu lệch nhiều, người cao nhất và thấp nhất giải thích, rồi chơi lại. Mục đích là trò chuyện để hiểu chung, không phải đoán đúng.",
+  "example": "Một Developer ra 3, người khác ra 13 cho \"nhập hàng từ file Excel\": hóa ra người thứ hai nhớ ra file có nhiều định dạng khác nhau."
+ },
+ {
+  "id": "o-estimation-006",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 2,
+  "title": "Ước lượng bằng áo (T-shirt size)",
+  "body": "Thay vì số, dùng cỡ S, M, L, XL cho nhanh khi mới đánh giá sơ bộ nhiều hạng mục. Phù hợp để nhìn bức tranh lớn trước khi tinh chỉnh. Có thể quy ra điểm sau nếu cần.",
+  "example": "Phân loại 20 yêu cầu ERP: kho, mua hàng, nhân sự... xếp S, M, L để chọn lô làm trước."
+ },
+ {
+  "id": "o-estimation-007",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 3,
+  "title": "Ước lượng không phải cam kết",
+  "body": "Con số chỉ là dự đoán dựa trên hiểu biết hiện tại. Dùng nó để ép tiến độ hay đánh giá nhân viên sẽ làm nhóm cố đưa số cao hoặc bỏ qua chất lượng. Hãy dùng như công cụ trao đổi.",
+  "example": "Ban lãnh đạo hỏi \"sao 8 điểm mà làm 6 ngày?\": đây là hiểu sai, điểm không quy đổi thẳng ra ngày."
+ },
+ {
+  "id": "o-estimation-008",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 3,
+  "title": "Khi nào bỏ ước lượng",
+  "body": "Một số nhóm bỏ chấm điểm, chỉ chia hạng mục đủ nhỏ và cỡ gần đều nhau rồi đếm số hạng mục xong. Cách này khả thi khi hạng mục đều cỡ nhỏ. Scrum Guide có nói Developers ước lượng độ lớn hạng mục, nhưng không bắt buộc dùng điểm hay kỹ thuật nào.",
+  "example": "Nhóm chia mọi yêu cầu kho thành việc nhỏ làm trong 1-2 ngày, rồi chỉ đếm số việc xong mỗi Sprint."
+ },
+ {
+  "id": "o-estimation-009",
+  "type": "outside",
+  "conceptId": "estimation",
+  "difficulty": 1,
+  "title": "Ước lượng sai là chuyện bình thường",
+  "body": "Công việc phần mềm có nhiều điều chưa biết nên ước lượng sai là tự nhiên. Điều quan trọng là học từ chênh lệch và điều chỉnh. Nhóm càng làm cùng nhau lâu, đoán càng sát.",
+  "example": "Nhóm đoán \"xuất báo cáo PDF\" 3 điểm nhưng gặp lỗi font tiếng Việt nên thành 8 điểm; ghi nhận để lần sau cẩn thận hơn."
+ },
+ {
+  "id": "o-velocity-001",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 1,
+  "title": "Velocity là gì",
+  "body": "Velocity là tổng điểm của các hạng mục nhóm hoàn thành trong một Sprint. Nó giúp dự báo lượng việc làm được ở các Sprint sau. Velocity không nằm trong Scrum Guide, là công cụ nhiều nhóm tự thêm vào.",
+  "example": "Sprint 1 xong 20 điểm, Sprint 2 xong 24 điểm: velocity khoảng 22 điểm mỗi Sprint."
+ },
+ {
+  "id": "o-velocity-002",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 1,
+  "title": "Chỉ tính hạng mục đã xong thật",
+  "body": "Chỉ tính điểm của hạng mục đạt Định Nghĩa về Sự Hoàn Tất (DoD). Hạng mục làm dở 90% vẫn tính 0. Nhờ vậy số đo trung thực và khuyến khích hoàn thành trọn vẹn thay vì mở nhiều việc.",
+  "example": "Báo cáo kho xong giao diện nhưng chưa kiểm thử thì không cộng vào velocity Sprint này."
+ },
+ {
+  "id": "o-velocity-003",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 2,
+  "title": "Dùng trung bình vài Sprint",
+  "body": "Một Sprint đơn lẻ dao động nhiều. Hãy lấy trung bình ba đến năm Sprint gần nhất để dự báo ổn định hơn. Dự báo vẫn chỉ là ước tính, không phải lời hứa.",
+  "example": "Velocity 18, 25, 22, 23: trung bình khoảng 22 điểm; Sprint tới nhóm nên nhận quanh mức đó, đừng vượt xa mức cao nhất 25."
+ },
+ {
+  "id": "o-velocity-004",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 2,
+  "title": "Dự báo ngày hoàn thành",
+  "body": "Chia tổng điểm còn lại trong Product Backlog cho velocity trung bình để ước số Sprint cần. Cho Product Owner một khoảng thời gian dự kiến, không phải ngày chắc chắn. Nên đưa khoảng từ thấp đến cao.",
+  "example": "Còn 110 điểm cho giai đoạn một ERP, velocity 22: khoảng 5 Sprint, có thể 4 đến 6."
+ },
+ {
+  "id": "o-velocity-005",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 2,
+  "title": "Không so sánh velocity giữa các nhóm",
+  "body": "Điểm là thước đo riêng của từng nhóm, mỗi nhóm cân khác nhau. So 30 điểm của nhóm này với 20 điểm của nhóm kia là vô nghĩa. Dùng để so sánh hoặc xếp hạng sẽ khiến mọi người thổi phồng điểm.",
+  "example": "Nhóm ERP và nhóm website bán hàng mỗi nhóm một thang điểm riêng; đừng khen hay phạt dựa trên con số chéo."
+ },
+ {
+  "id": "o-velocity-006",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 3,
+  "title": "Đừng biến velocity thành chỉ tiêu",
+  "body": "Khi velocity bị coi là mục tiêu cần tăng, nhóm sẽ lạm phát điểm hoặc làm ẩu để đạt số. Đó là bẫy thường gặp. Mục tiêu thật là giá trị chuyển giao, không phải con số.",
+  "example": "Sếp yêu cầu tăng velocity 20% mỗi quý; nhóm đáp lại bằng cách chấm mọi việc cao hơn, giá trị thực không đổi."
+ },
+ {
+  "id": "o-velocity-007",
+  "type": "outside",
+  "conceptId": "velocity",
+  "difficulty": 3,
+  "title": "Velocity thay đổi khi đội đổi",
+  "body": "Thay thành viên, nghỉ lễ dài, hay chuyển sang công nghệ mới đều làm velocity biến động. Lúc đó nên bắt đầu đo lại thay vì dùng số cũ. Con số phản ánh hoàn cảnh hiện tại của nhóm.",
+  "example": "Một Developer nghỉ phép hai tuần giữa kỳ Tết, velocity Sprint đó thấp hơn bình thường là hợp lý, không cần lo."
+ },
+ {
+  "id": "o-burndown-001",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 1,
+  "title": "Biểu đồ burndown là gì",
+  "body": "Burndown là biểu đồ cho thấy lượng việc còn lại giảm dần theo thời gian trong Sprint hoặc cả dự án. Đường đi xuống dần về 0 là dấu hiệu tốt. Scrum Guide chỉ nhắc burn-down như một thực hành dự báo, không bắt buộc.",
+  "example": "Đầu Sprint còn 30 điểm; giữa Sprint còn 15; cuối Sprint còn 0: đường thẳng đi xuống đều."
+ },
+ {
+  "id": "o-burndown-002",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 1,
+  "title": "Cách đọc đường lý tưởng và đường thực tế",
+  "body": "Đường lý tưởng là đường thẳng từ tổng việc ở đầu đến 0 ở cuối. Đường thực tế là việc còn lại mỗi ngày. Thực tế nằm trên đường lý tưởng nghĩa là đang chậm; nằm dưới là đang nhanh hơn dự kiến.",
+  "example": "Ngày 5 của Sprint 10 ngày đáng ra còn 15 điểm nhưng còn 22: nhóm đang chậm, nên bàn ở Daily Scrum."
+ },
+ {
+  "id": "o-burndown-003",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 2,
+  "title": "Burnup: tổng việc làm xong",
+  "body": "Burnup vẽ lượng việc đã xong đi lên, kèm một đường cho tổng phạm vi. Ưu điểm là thấy rõ khi phạm vi tăng thêm, thứ mà burndown dễ che giấu. Hợp cho dự án có yêu cầu thay đổi.",
+  "example": "Đường phạm vi nhích lên khi bộ phận mua hàng thêm yêu cầu mới giữa chừng; đường xong vẫn tăng đều."
+ },
+ {
+  "id": "o-burndown-004",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 2,
+  "title": "Burndown Sprint và burndown Product",
+  "body": "Burndown Sprint theo dõi việc trong Sprint Backlog, burndown Product theo dõi cả Product Backlog qua nhiều Sprint. Hai loại trả lời hai câu hỏi khác nhau: kịp Sprint Goal không, và bao giờ xong sản phẩm.",
+  "example": "Burndown Product của ERP kho giảm từ 200 xuống 110 điểm sau 4 Sprint, cho thấy nhịp tiến độ chung."
+ },
+ {
+  "id": "o-burndown-005",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 2,
+  "title": "Đường đi lên không có nghĩa là xấu",
+  "body": "Đường burndown đi lên có thể do thêm việc mới, ước lượng lại hoặc hiểu rõ hơn vấn đề; đi ngang có thể do đang vướng một việc lớn chưa xong. Đừng vội kết luận nhóm làm kém, hãy hỏi lý do. Biểu đồ chỉ mở đầu cuộc trò chuyện.",
+  "example": "Developer phát hiện bảng nhân sự thiếu cột bắt buộc nên thêm việc: đường nhích lên nhưng đó là phát hiện tốt."
+ },
+ {
+  "id": "o-burndown-006",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 3,
+  "title": "Cẩn thận hiểu nhầm biểu đồ",
+  "body": "Biểu đồ đẹp không đồng nghĩa sản phẩm tốt: nhóm có thể xong nhiều việc nhỏ mà bỏ sót giá trị chính. Scrum Guide nhấn mạnh Increment và Sprint Goal chứ không nhấn mạnh biểu đồ. Hãy dùng để minh bạch, không phải đánh giá.",
+  "example": "Burndown về 0 nhờ xong nhiều việc nhỏ, nhưng màn hình đối chiếu tồn kho, thứ Sprint Goal cần nhất, lại bị đẩy sang Sprint sau."
+ },
+ {
+  "id": "o-burndown-007",
+  "type": "outside",
+  "conceptId": "burndown",
+  "difficulty": 3,
+  "title": "Ai dùng và ai cập nhật",
+  "body": "Developers cập nhật số việc còn lại thường xuyên, thường mỗi ngày, để biểu đồ phản ánh đúng. Cả Scrum Team và các bên liên quan có thể xem. Công cụ như Jira hay bảng tính có thể tự vẽ.",
+  "example": "Cuối ngày Developers cập nhật điểm còn lại; người hỗ trợ giám đốc mở biểu đồ trước buổi Sprint Review để hiểu tiến độ."
+ },
+ {
+  "id": "o-kanban-001",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 1,
+  "title": "Kanban là gì",
+  "body": "Kanban là phương pháp quản lý dòng công việc: hiển thị việc trên bảng có các cột theo trạng thái, giới hạn số việc làm dở và theo dõi tốc độ chảy. Bảng chỉ là phần dễ thấy nhất. Kanban không phải một phần của Scrum Guide, nhưng nhiều nhóm Scrum dùng bảng tương tự.",
+  "example": "Bảng cho việc ERP kho: Cần làm, Đang làm, Chờ kiểm thử, Xong."
+ },
+ {
+  "id": "o-kanban-002",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 1,
+  "title": "Bảng và các cột",
+  "body": "Cột phản ánh các bước công việc đi qua. Thẻ di chuyển từ trái sang phải đến khi xong. Tên cột nên theo đúng quy trình thật của nhóm, không cần giống mẫu có sẵn.",
+  "example": "Quy trình mua hàng: Yêu cầu, Chờ duyệt, Đã đặt, Đã nhận hàng, Đã thanh toán."
+ },
+ {
+  "id": "o-kanban-003",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 2,
+  "title": "Giới hạn WIP",
+  "body": "WIP là số việc đang làm dở cùng lúc. Kanban đặt giới hạn tối đa cho mỗi cột. Làm ít việc cùng lúc thì mỗi việc xong nhanh hơn và ít bị bỏ quên.",
+  "example": "Cột \"Đang làm\" tối đa 3 thẻ: muốn lấy việc mới thì phải hoàn tất một việc cũ trước."
+ },
+ {
+  "id": "o-kanban-004",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 2,
+  "title": "Vì sao làm nhiều việc một lúc lại chậm",
+  "body": "Chuyển đi chuyển lại giữa nhiều việc tốn công nhớ lại và dễ bỏ sót. Kết quả là việc nào cũng dở dang lâu. Hạn chế WIP buộc nhóm tập trung xong từng việc.",
+  "example": "Một Developer cùng lúc sửa báo cáo kho, nâng cấp lương, vá lỗi đơn mua: cả ba trễ; chỉ làm một sẽ xong sớm."
+ },
+ {
+  "id": "o-kanban-005",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 2,
+  "title": "Điểm nghẽn hiện ra trên bảng",
+  "body": "Khi một cột chất đầy thẻ trong khi cột sau trống, đó là điểm nghẽn. Nhìn bảng giúp nhóm phát hiện sớm chỗ tắc để xử lý. Đây là sức mạnh chính của Kanban.",
+  "example": "Cột \"Chờ kiểm thử\" có 8 thẻ trong khi chỉ một người kiểm thử; cần thêm người hoặc giảm việc đẩy sang."
+ },
+ {
+  "id": "o-kanban-006",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 2,
+  "title": "Kanban khác Scrum thế nào",
+  "body": "Scrum có Sprint cố định, các trách nhiệm (Product Owner, Scrum Master, Developers) và sự kiện rõ ràng. Kanban chạy theo dòng chảy liên tục, không cần Sprint. Nhóm có thể kết hợp: dùng bảng Kanban để hiển thị Sprint Backlog. Cách kết hợp cụ thể nằm ngoài Scrum Guide.",
+  "example": "Nhóm Scrum vẫn họp Daily Scrum trước bảng Kanban của Sprint, nhưng chỉ chứa việc Sprint này."
+ },
+ {
+  "id": "o-kanban-007",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 3,
+  "title": "Thời gian chu kỳ và thông lượng",
+  "body": "Thời gian chu kỳ là từ lúc bắt đầu làm đến khi xong một việc; thông lượng là số việc xong mỗi tuần. Hai số này dự báo mà không cần chấm điểm. Chúng được đo từ thực tế, không phải phỏng đoán.",
+  "example": "Việc nhỏ ở ERP xong trung bình 3 ngày; mỗi tuần xong khoảng 6 việc: dự báo 30 việc cần 5 tuần."
+ },
+ {
+  "id": "o-kanban-008",
+  "type": "outside",
+  "conceptId": "kanban",
+  "difficulty": 3,
+  "title": "Cẩn thận biến bảng thành nơi bỏ dở",
+  "body": "Bảng đầy thẻ cũ nằm yên vài tuần là dấu hiệu không ai quan tâm. Cần rà định kỳ để xóa việc không còn cần thiết hoặc hỏi vì sao đang kẹt. Bảng chỉ có ích khi cập nhật đúng.",
+  "example": "Thẻ \"Báo cáo công nợ cũ\" nằm ở Đang làm 6 tuần: nên quyết định tiếp tục hay hủy."
+ },
+ {
+  "id": "o-it-terms-001",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 1,
+  "title": "Nợ kỹ thuật (tech debt)",
+  "body": "Nợ kỹ thuật là cái giá phải trả sau này khi chọn cách làm nhanh nhưng chưa tốt hôm nay. Giống vay tiền: tiện trước mắt, nhưng mỗi lần sửa sau đều tốn thêm \"lãi\". Scrum Guide không dùng thuật ngữ này.",
+  "example": "Làm gấp màn hình mua hàng bằng cách chép mã từ màn hình kho; sau này sửa một chỗ phải sửa cả hai nơi."
+ },
+ {
+  "id": "o-it-terms-002",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 1,
+  "title": "MVP: sản phẩm khả thi tối thiểu",
+  "body": "MVP là phiên bản nhỏ nhất đủ dùng thật để học từ người dùng, không phải bản dở dang. Nó giúp kiểm chứng ý tưởng sớm trước khi đầu tư lớn. MVP không phải thuật ngữ của Scrum Guide.",
+  "example": "MVP cho ERP kho: chỉ nhập kho, xuất kho và xem tồn; chưa làm báo cáo và phân quyền phức tạp."
+ },
+ {
+  "id": "o-it-terms-003",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 2,
+  "title": "CI/CD: tự động kiểm tra và đưa lên",
+  "body": "CI (tích hợp liên tục): Developers gộp mã vào nhánh chung thường xuyên, mỗi lần gộp hệ thống tự dựng và chạy kiểm thử. CD có hai nghĩa: giao liên tục (bản đạt luôn sẵn sàng phát hành, bấm là lên) và triển khai liên tục (tự đưa lên môi trường thật). Giảm lỗi và đỡ làm tay.",
+  "example": "Developer sửa công thức tính lương, hệ thống tự chạy kiểm thử; nếu đạt, bản mới tự lên môi trường thử."
+ },
+ {
+  "id": "o-it-terms-004",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 1,
+  "title": "Release: phát hành",
+  "body": "Release là việc đưa một bản phần mềm đến tay người dùng thật. Mỗi release có số hiệu hoặc ngày để dễ theo dõi. Scrum Guide cho phép chuyển giao Increment đã thoả Định Nghĩa về Sự Hoàn Tất (DoD) trước khi Sprint kết thúc; không bắt buộc đợi cuối Sprint.",
+  "example": "Release 1.2 của ERP thêm tính năng đối chiếu kiểm kê, đưa cho thủ kho dùng vào thứ Hai."
+ },
+ {
+  "id": "o-it-terms-005",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 2,
+  "title": "Hotfix: sửa khẩn cấp",
+  "body": "Hotfix là bản vá gấp cho lỗi nghiêm trọng đang xảy ra ở môi trường thật, không đợi đến kỳ phát hành thường. Làm nhanh nhưng vẫn phải kiểm tra, vì vá vội dễ sinh lỗi mới.",
+  "example": "Báo cáo lương tháng này tính sai phụ cấp; nhóm sửa và đưa lên ngay trong ngày để kịp chi lương."
+ },
+ {
+  "id": "o-it-terms-006",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 1,
+  "title": "Code review: đồng nghiệp xem mã",
+  "body": "Code review là khi một Developer khác đọc mã của người viết trước khi gộp vào sản phẩm. Giúp bắt lỗi sớm, chia sẻ hiểu biết và giữ chất lượng đồng đều. Thường là một phần của Định Nghĩa về Sự Hoàn Tất (DoD) của nhóm.",
+  "example": "Trước khi đưa tính năng duyệt đơn mua lên, một Developer khác đọc và góp ý về chỗ kiểm tra quyền."
+ },
+ {
+  "id": "o-it-terms-007",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 1,
+  "title": "Môi trường staging và production",
+  "body": "Production là môi trường thật, người dùng làm việc hằng ngày. Staging là bản sao để thử trước khi đưa lên production. Thử ở staging giúp lỗi bị chặn trước khi ảnh hưởng dữ liệu thật.",
+  "example": "Thử nhập kho 100 phiếu giả trên staging; chỉ khi ổn mới đưa lên production nơi thủ kho đang làm việc."
+ },
+ {
+  "id": "o-it-terms-008",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 1,
+  "title": "API là gì",
+  "body": "API là cổng để phần mềm này nói chuyện với phần mềm khác theo quy ước. Người dùng không thấy API, nhưng nhờ nó mà các hệ thống kết nối với nhau. Giống người phục vụ nhà hàng: nhận yêu cầu, chuyển vào bếp rồi mang món ra.",
+  "example": "ERP gọi API của đơn vị vận chuyển để lấy trạng thái giao hàng và hiển thị ngay trong đơn mua."
+ },
+ {
+  "id": "o-it-terms-009",
+  "type": "outside",
+  "conceptId": "it-terms",
+  "difficulty": 2,
+  "title": "Bug và tính năng mới khác nhau thế nào",
+  "body": "Bug là chỗ phần mềm làm sai so với mong đợi. Tính năng mới là việc thêm khả năng chưa có. Phân biệt giúp Product Owner sắp xếp thứ tự ưu tiên: bug nghiêm trọng thường đáng làm trước tính năng mới.",
+  "example": "Phiếu xuất kho trừ tồn sai là bug cần sửa gấp; yêu cầu \"thêm biểu đồ\" là tính năng mới đưa vào Product Backlog."
+ }
+]

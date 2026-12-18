@@ -1,0 +1,317 @@
+{
+ "groups": [
+  {
+   "id": "nen-tang",
+   "name": "Nền tảng"
+  },
+  {
+   "id": "scrum-team",
+   "name": "Scrum Team"
+  },
+  {
+   "id": "su-kien",
+   "name": "Sự kiện"
+  },
+  {
+   "id": "tao-pham",
+   "name": "Tạo phẩm"
+  },
+  {
+   "id": "thay-doi",
+   "name": "Thay đổi 2017 → 2020"
+  },
+  {
+   "id": "ngoai-sach",
+   "name": "Ngoài sách"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "purpose",
+   "name": "Mục đích của Hướng Dẫn Scrum",
+   "group": "nen-tang",
+   "pages": [
+    2
+   ],
+   "summary": "Vì sao có Hướng Dẫn; mỗi yếu tố của Scrum phục vụ một mục đích; bỏ yếu tố hay không tuân thủ sẽ che đậy vấn đề; vai trò 'developers' để đơn giản hoá."
+  },
+  {
+   "id": "definition",
+   "name": "Định nghĩa Scrum",
+   "group": "nen-tang",
+   "pages": [
+    4
+   ],
+   "summary": "Scrum là cơ cấu tổ chức công việc tinh gọn; 4 bước tóm tắt; chủ nghĩa thực nghiệm và tư duy tinh gọn; cách tiếp cận lặp lại, tăng dần; cơ cấu được để mở có chủ đích."
+  },
+  {
+   "id": "transparency",
+   "name": "Sự minh bạch",
+   "group": "nen-tang",
+   "pages": [
+    4,
+    5
+   ],
+   "summary": "Trụ cột 1: công việc phải tường minh với người làm và người nhận; là tiền đề của kiểm tra."
+  },
+  {
+   "id": "inspection",
+   "name": "Sự kiểm tra",
+   "group": "nen-tang",
+   "pages": [
+    5
+   ],
+   "summary": "Trụ cột 2: kiểm tra tạo phẩm và tiến độ thường xuyên; năm sự kiện tạo nhịp; là tiền đề của thích ứng."
+  },
+  {
+   "id": "adaptation",
+   "name": "Sự thích ứng",
+   "group": "nen-tang",
+   "pages": [
+    5
+   ],
+   "summary": "Trụ cột 3: điều chỉnh sớm khi lệch hướng; cần được trao quyền tự quản."
+  },
+  {
+   "id": "values",
+   "name": "Năm giá trị của Scrum",
+   "group": "nen-tang",
+   "pages": [
+    5
+   ],
+   "summary": "Cam kết, Tập trung, Cởi mở, Tôn trọng, Can đảm."
+  },
+  {
+   "id": "scrum-team",
+   "name": "Scrum Team",
+   "group": "scrum-team",
+   "pages": [
+    6
+   ],
+   "summary": "Một đội, không phân cấp/đội con; đa năng, tự quản; thường ≤ 10 người; chịu trách nhiệm tạo Increment mỗi Sprint; ba tập trách nhiệm."
+  },
+  {
+   "id": "developers",
+   "name": "Developers",
+   "group": "scrum-team",
+   "pages": [
+    6
+   ],
+   "summary": "Cam kết tạo mọi thành phần của Increment; bốn trách nhiệm: Sprint Backlog, DoD, thích ứng hằng ngày, chịu trách nhiệm với nhau."
+  },
+  {
+   "id": "product-owner",
+   "name": "Product Owner",
+   "group": "scrum-team",
+   "pages": [
+    6,
+    7
+   ],
+   "summary": "Tối đa hoá giá trị; quản lý Product Backlog; là một người, không phải hội đồng; cả tổ chức tôn trọng quyết định."
+  },
+  {
+   "id": "scrum-master",
+   "name": "Scrum Master",
+   "group": "scrum-team",
+   "pages": [
+    7,
+    8
+   ],
+   "summary": "Chịu trách nhiệm triển khai Scrum và hiệu quả của Scrum Team; phục vụ Team, Product Owner và tổ chức; là nhà lãnh đạo thực thụ."
+  },
+  {
+   "id": "events-general",
+   "name": "Các Sự Kiện Trong Scrum (chung)",
+   "group": "su-kien",
+   "pages": [
+    8
+   ],
+   "summary": "Sprint chứa mọi sự kiện; mỗi sự kiện là cơ hội kiểm tra và thích ứng; tạo điều tiết; nên cố định giờ và địa điểm."
+  },
+  {
+   "id": "sprint",
+   "name": "Sprint",
+   "group": "su-kien",
+   "pages": [
+    8,
+    9
+   ],
+   "summary": "Nhịp tim của Scrum; tối đa một tháng; Sprint mới bắt đầu ngay sau Sprint trước; các quy tắc trong Sprint; dự báo tiến độ."
+  },
+  {
+   "id": "cancel-sprint",
+   "name": "Huỷ Sprint",
+   "group": "su-kien",
+   "pages": [
+    9
+   ],
+   "summary": "Sprint có thể bị huỷ nếu Sprint Goal lỗi thời; chỉ Product Owner có quyền huỷ."
+  },
+  {
+   "id": "sprint-planning",
+   "name": "Sprint Planning",
+   "group": "su-kien",
+   "pages": [
+    9,
+    10
+   ],
+   "summary": "Ba chủ đề Why / What / How; tối đa 8 tiếng cho Sprint một tháng; tạo ra Sprint Backlog."
+  },
+  {
+   "id": "daily-scrum",
+   "name": "Daily Scrum",
+   "group": "su-kien",
+   "pages": [
+    10
+   ],
+   "summary": "15 phút, cho Developers; kiểm tra tiến độ Sprint Goal; thời gian địa điểm cố định; không phải cơ hội duy nhất để điều chỉnh."
+  },
+  {
+   "id": "sprint-review",
+   "name": "Sprint Review",
+   "group": "su-kien",
+   "pages": [
+    10,
+    11
+   ],
+   "summary": "Kiểm tra kết quả và xác định thích ứng; buổi làm việc, không chỉ là trình bày; tối đa 4 tiếng; kế cuối Sprint."
+  },
+  {
+   "id": "sprint-retro",
+   "name": "Sprint Retrospective",
+   "group": "su-kien",
+   "pages": [
+    11
+   ],
+   "summary": "Lập kế hoạch tăng chất lượng và hiệu quả; tối đa 3 tiếng; kết thúc Sprint; cải tiến có thể đưa vào Sprint Backlog."
+  },
+  {
+   "id": "product-backlog",
+   "name": "Product Backlog và tinh chỉnh",
+   "group": "tao-pham",
+   "pages": [
+    11,
+    12
+   ],
+   "summary": "Danh sách có thứ tự, luôn tiến triển; nguồn duy nhất của công việc; tinh chỉnh; Developers ước lượng độ lớn."
+  },
+  {
+   "id": "product-goal",
+   "name": "Product Goal",
+   "group": "tao-pham",
+   "pages": [
+    12
+   ],
+   "summary": "Ràng buộc của Product Backlog; mục tiêu dài hạn; hoàn thành hay từ bỏ rồi mới chọn mục tiêu tiếp."
+  },
+  {
+   "id": "sprint-backlog",
+   "name": "Sprint Backlog",
+   "group": "tao-pham",
+   "pages": [
+    12
+   ],
+   "summary": "Sprint Goal (why) + hạng mục chọn (what) + kế hoạch (how); là của Developers và cho Developers; cập nhật xuyên suốt Sprint."
+  },
+  {
+   "id": "sprint-goal",
+   "name": "Sprint Goal",
+   "group": "tao-pham",
+   "pages": [
+    12
+   ],
+   "summary": "Ràng buộc của Sprint Backlog; mục tiêu duy nhất của Sprint; linh hoạt về cách đạt; tạo ra ở Sprint Planning."
+  },
+  {
+   "id": "increment",
+   "name": "Increment",
+   "group": "tao-pham",
+   "pages": [
+    13
+   ],
+   "summary": "Bước đệm vững chắc hướng tới Product Goal; phải sử dụng được; có thể phát hành trước khi hết Sprint; Sprint Review không phải chốt chặn."
+  },
+  {
+   "id": "dod",
+   "name": "Định Nghĩa về Sự Hoàn Tất (DoD)",
+   "group": "tao-pham",
+   "pages": [
+    13
+   ],
+   "summary": "Ràng buộc của Increment; mô tả chính thức chất lượng; không thoả DoD thì không phải Increment, quay về Product Backlog."
+  },
+  {
+   "id": "changes-2020",
+   "name": "Thay đổi 2017 → 2020",
+   "group": "thay-doi",
+   "pages": [
+    15
+   ],
+   "summary": "Ít quy tắc hơn; một đội một sản phẩm; Product Goal; ràng buộc cho tạo phẩm; tự quản; ba chủ đề Planning; ngôn ngữ đơn giản."
+  },
+  {
+   "id": "user-story",
+   "name": "User Story",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Cách viết yêu cầu theo góc nhìn người dùng.",
+   "outside": true
+  },
+  {
+   "id": "invest",
+   "name": "INVEST",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Tiêu chí một user story tốt.",
+   "outside": true
+  },
+  {
+   "id": "acceptance-criteria",
+   "name": "Tiêu chí chấp nhận",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Điều kiện để coi một hạng mục là đạt.",
+   "outside": true
+  },
+  {
+   "id": "estimation",
+   "name": "Ước lượng",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Story point, planning poker, ước lượng tương đối.",
+   "outside": true
+  },
+  {
+   "id": "velocity",
+   "name": "Velocity",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Lượng công việc hoàn tất mỗi Sprint, dùng để dự báo.",
+   "outside": true
+  },
+  {
+   "id": "burndown",
+   "name": "Burndown / Burnup",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Biểu đồ theo dõi tiến độ.",
+   "outside": true
+  },
+  {
+   "id": "kanban",
+   "name": "Kanban",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Bảng, cột, giới hạn WIP, dòng chảy công việc.",
+   "outside": true
+  },
+  {
+   "id": "it-terms",
+   "name": "Thuật ngữ IT",
+   "group": "ngoai-sach",
+   "pages": [],
+   "summary": "Tech debt, MVP, CI/CD, release, hotfix, code review...",
+   "outside": true
+  }
+ ]
+}

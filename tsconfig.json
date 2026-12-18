@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "types": ["node", "vite/client"],
+    "paths": { "@/*": ["./src/renderer/src/*"], "@shared/*": ["./src/shared/*"], "@content/*": ["./src/content/*"], "@assets/*": ["./assets/*"] }
+  },
+  "include": ["src", "scripts", "tests", "e2e", "electron.vite.config.ts"]
+}

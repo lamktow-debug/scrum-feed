@@ -1,0 +1,21 @@
+name: Báo lỗi
+description: App chạy sai, treo, giao diện vỡ
+labels: ['lỗi']
+body:
+  - type: input
+    id: os
+    attributes:
+      label: Hệ điều hành và phiên bản app
+      description: Ví dụ macOS 15 Apple Silicon, Scrum Feed 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn mong đợi gì, thực tế xảy ra gì? (ảnh chụp nếu có)
