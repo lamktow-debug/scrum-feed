@@ -80,14 +80,44 @@ for (const t of ['hu', 'huy sp', 'huy sprint']) { await page.getByTestId('search
 await page.keyboard.press('Escape')
 for (const l of ['Bản đồ', 'Bảng học', 'Chuẩn bị họp']) { await nav(l); await page.waitForTimeout(500); await grab(l === 'Chuẩn bị họp' ? 140 : 110) }
 
-// --- bộ mã hoá GIF (bảng màu cố định 6x7x6 + xám, không phụ thuộc thư viện) ---
-const pal = []
-for (let r = 0; r < 6; r++) for (let g = 0; g < 6; g++) for (let b = 0; b < 6; b++) pal.push([r * 51, g * 51, b * 51])
-for (let i = 0; i < 40; i++) { const v = Math.round((i * 255) / 39); pal.push([v, v, v]) }
-const idxOf = (r, g, b) => {
-  if (Math.abs(r - g) < 10 && Math.abs(g - b) < 10) return 216 + Math.round(((r + g + b) / 3 / 255) * 39)
-  return Math.round(r / 51) * 36 + Math.round(g / 51) * 6 + Math.round(b / 51)
+// --- bộ mã hoá GIF: bảng màu thích nghi (median cut) tính trên toàn bộ khung, không phụ thuộc thư viện ---
+const BITS = 6, SH = 8 - BITS
+const binOf = (r, g, b) => ((r >> SH) << (2 * BITS)) | ((g >> SH) << BITS) | (b >> SH)
+const counts = new Uint32Array(1 << (3 * BITS))
+for (const f of frames) {
+  f.px = Buffer.from(f.bmp, 'base64')
+  for (let p = 0; p < f.px.length; p += 4) counts[binOf(f.px[p + 2], f.px[p + 1], f.px[p])]++
 }
+const binRGB = (bin) => [((bin >> (2 * BITS)) << SH) + (1 << (SH - 1)), (((bin >> BITS) & ((1 << BITS) - 1)) << SH) + (1 << (SH - 1)), ((bin & ((1 << BITS) - 1)) << SH) + (1 << (SH - 1))]
+let boxes = [{ bins: [...counts.keys()].filter((i) => counts[i] > 0) }]
+const stat = (box) => {
+  let lo = [255, 255, 255], hi = [0, 0, 0], n = 0
+  for (const bin of box.bins) { const c = binRGB(bin); n += counts[bin]; for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], c[k]); hi[k] = Math.max(hi[k], c[k]) } }
+  const ch = [0, 1, 2].reduce((m, k) => (hi[k] - lo[k] > hi[m] - lo[m] ? k : m), 0)
+  return { n, range: hi[ch] - lo[ch], ch }
+}
+while (boxes.length < 256) {
+  let best = -1, bs = 0
+  boxes.forEach((bx, i) => { if (bx.bins.length < 2) return; const st = stat(bx); const score = st.range * Math.sqrt(st.n); if (score > bs) { bs = score; best = i } })
+  if (best < 0) break
+  const bx = boxes[best], { ch } = stat(bx)
+  bx.bins.sort((x, y) => binRGB(x)[ch] - binRGB(y)[ch])
+  const half = bx.bins.reduce((t, bin) => t + counts[bin], 0) / 2
+  let acc = 0, cut = 1
+  for (let i = 0; i < bx.bins.length - 1; i++) { acc += counts[bx.bins[i]]; cut = i + 1; if (acc >= half) break }
+  boxes.splice(best, 1, { bins: bx.bins.slice(0, cut) }, { bins: bx.bins.slice(cut) })
+}
+const pal = boxes.map((bx) => { let r = 0, g = 0, b = 0, n = 0; for (const bin of bx.bins) { const c = binRGB(bin), w = counts[bin]; r += c[0] * w; g += c[1] * w; b += c[2] * w; n += w } return [Math.round(r / n), Math.round(g / n), Math.round(b / n)] })
+while (pal.length < 256) pal.push([0, 0, 0])
+// bảng tra: mỗi ô màu -> màu gần nhất trong bảng màu
+const lut = new Uint8Array(counts.length)
+for (const bin of counts.keys()) {
+  if (!counts[bin]) continue
+  const c = binRGB(bin); let bi = 0, bd = Infinity
+  for (let i = 0; i < pal.length; i++) { const d = (pal[i][0] - c[0]) ** 2 + (pal[i][1] - c[1]) ** 2 + (pal[i][2] - c[2]) ** 2; if (d < bd) { bd = d; bi = i } }
+  lut[bin] = bi
+}
+const idxOf = (r, g, b) => lut[binOf(r, g, b)]
 function lzw(indices) {
   const out = []; let cur = 0, nbits = 0
   const put = (code, size) => { cur |= code << nbits; nbits += size; while (nbits >= 8) { out.push(cur & 255); cur >>= 8; nbits -= 8 } }
@@ -112,7 +142,7 @@ bytes.push(...Buffer.from('GIF89a')); u16(frames[0].w); u16(frames[0].h); bytes.
 for (const c of pal) bytes.push(...c)
 bytes.push(0x21, 0xff, 0x0b, ...Buffer.from('NETSCAPE2.0'), 3, 1, 0, 0, 0)
 for (const f of frames) {
-  const bmp = Buffer.from(f.bmp, 'base64'); const idx = new Uint8Array(f.w * f.h)
+  const bmp = f.px; const idx = new Uint8Array(f.w * f.h)
   for (let i = 0, p = 0; i < idx.length; i++, p += 4) idx[i] = idxOf(bmp[p + 2], bmp[p + 1], bmp[p])
   bytes.push(0x21, 0xf9, 4, 0); u16(f.delay); bytes.push(0, 0)
   bytes.push(0x2c); u16(0); u16(0); u16(f.w); u16(f.h); bytes.push(0, 8)
