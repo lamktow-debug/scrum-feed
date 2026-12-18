@@ -2,6 +2,20 @@
 
 App macOS (Electron) để học Scrum Guide 2020 bản tiếng Việt: feed thẻ vuốt dọc, quiz, tình huống ERP, ôn tập ngắt quãng (FSRS hoặc SM-2, chọn trong Cài đặt), bản đồ thành thạo, bài kiểm tra, lộ trình kiểu dự án (Bảng học, Backlog, Timeline, Tốc độ học) và panel PDF tự cuộn đúng dòng trong sách. Chạy offline, không tài khoản, không gọi mạng.
 
+![Ảnh động giới thiệu: thẻ khái niệm, quiz, sách tự mở đúng dòng, tìm kiếm, bản đồ](docs/screenshots/demo.gif)
+
+## Ảnh chụp màn hình
+
+| | |
+|---|---|
+| ![Feed thẻ khái niệm](docs/screenshots/01-feed.png)<br>**Feed**: thẻ ngắn, vuốt dọc (j/k hoặc cuộn) | ![Quiz và sách mở đúng dòng](docs/screenshots/02-quiz-pdf-highlight.png)<br>**Quiz**: trả lời xong, sách mở đúng câu căn cứ và giữ highlight |
+| ![Thẻ hiểu lầm](docs/screenshots/03-hieu-lam.png)<br>**Hiểu lầm → Sự thật** (các Scrum-but phổ biến) | ![Bản đồ thành thạo](docs/screenshots/04-ban-do.png)<br>**Bản đồ thành thạo** theo từng khái niệm |
+| ![Bảng học](docs/screenshots/05-bang-hoc.png)<br>**Bảng học** kiểu Sprint cho chính việc học | ![Chuẩn bị họp](docs/screenshots/06-chuan-bi-hop.png)<br>**Chuẩn bị họp**: ý chính theo sách + vài thẻ liên quan |
+| ![Team tôi](docs/screenshots/07-team-toi.png)<br>**Team tôi**: tự đánh giá team đang làm Scrum đến đâu | ![Tìm kiếm](docs/screenshots/08-tim-kiem.png)<br>**Tìm kiếm** (⌘K / Ctrl+K), không cần gõ dấu |
+| ![Chế độ tối](docs/screenshots/09-feed-toi.png)<br>**Chế độ tối** | |
+
+> Ảnh dùng dữ liệu tiến độ mẫu. Tạo lại bằng `npm run build && npm run readme:media`.
+
 ## Chạy và build
 
 ```bash
